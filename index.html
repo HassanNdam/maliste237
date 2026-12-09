@@ -236,15 +236,26 @@ main{flex:1;min-height:0;display:flex}
 .load.off{display:none}
 @media(max-width:1400px){.seg a small{display:none}.seg a{padding:9px 14px 9px 10px}.top{gap:14px;padding:12px 20px}.right{gap:12px}.seg a>svg{display:none}.seg a{padding:9px 14px}.pbtn{padding:0 13px}}
 @media(max-width:1180px){.pbtn .pb-l{display:none}.pbtn .pb-s{display:inline}.lk{display:none}.seg a small{display:none}.seg a{padding:9px 14px 9px 10px}.top{gap:14px}}
+@media(max-width:360px){.cd i{display:none}}
 @media(max-width:880px){
  .ck{left:10px;right:10px;bottom:78px;max-width:none}
- .top{flex-wrap:wrap;padding:8px 14px;gap:10px}
- .brand img{height:30px}
+ .top{flex-wrap:wrap;padding:8px 12px 10px;gap:8px;row-gap:8px;box-shadow:0 1px 0 var(--g2)}
+ .brand{margin-right:0;min-width:0}
+ .brand img{height:26px}
+ .right{gap:6px}
+ .lang{border-width:1px;border-radius:8px}
+ .lang button{padding:5px 0;min-width:34px;font-size:12px}
+ .lang button.on{display:none}
+ .cd{padding:6px 8px;font-size:12px;gap:5px;border-radius:8px}
+ .seg{order:3;flex-basis:100%;border-width:1.5px;border-radius:12px;padding:3px}
+ .seg a{flex:1;padding:6px 8px;gap:8px;border-radius:9px;justify-content:center}
+ .seg a>svg{width:18px;height:18px}
+ .seg a b{font-size:14.5px}
+ .seg a small{display:block;font-size:11px}
  .sea{order:4;flex-basis:100%;max-width:none}
- .seg{order:3;flex-basis:100%}
- .seg a small{display:block}
- .seg a{flex:1;padding:8px 6px}
- .seg a b{font-size:15px}
+ .sea input{height:42px;font-size:16px}
+ .top .seg,.top .sea{transition:opacity .15s}
+ .top.min .seg,.top.min .sea{display:none}
  .lk,.pbtn{display:none}
  main{overflow:auto;display:block}
  .view.on{display:block}
@@ -519,7 +530,11 @@ function kpis(items){
   (function step(now){const k=Math.min(1,(now-t0)/D),e=1-Math.pow(1-k,3);els.forEach(b=>b.textContent=fmt(Math.round(+b.dataset.n*e)));if(k<1)requestAnimationFrame(step)})(t0);
   setTimeout(()=>els.forEach(b=>b.textContent=fmt(+b.dataset.n)),D+150);
 }
+(function(){let last=0;const m=document.querySelector('main'),top=document.querySelector('.top');
+ m.addEventListener('scroll',()=>{if(innerWidth>880)return;const y=m.scrollTop;if(document.activeElement===$('q')){last=y;return}
+  if(y>120&&y>last+8)top.classList.add('min');else if(y<last-8||y<60)top.classList.remove('min');last=y},{passive:true});})();
 function route(){
+  document.querySelector('.top').classList.remove('min');
   const h=location.hash.slice(1);let v='home';
   if(h.startsWith('commune-')&&cSlug[h.slice(8)]){v='commune';E='m'}else if(h.startsWith('dep-')&&dSlug[h.slice(4)]){v='dep';E='l'}else if(h.startsWith('parti-')&&pSlug[h.slice(6)])v='parti';else if(h==='a-propos')v='apropos';else if(h==='partis')v='partis';else E=h==='legislatives'?'l':'m';
   if(E!==curE){curE=E;region=null;staticText()}
