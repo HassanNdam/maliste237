@@ -78,6 +78,18 @@ a{color:inherit}
 .lk:hover,.lk.on{color:var(--ink)}
 .pbtn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:11px;background:var(--j);color:var(--ink);font:700 15px/1 var(--t);text-decoration:none;box-shadow:inset 0 -2px 0 rgba(0,0,0,.12);white-space:nowrap}
 .pbtn:hover{background:#f3c400}
+.pbtn{position:relative;overflow:hidden;isolation:isolate}
+.pbtn .pb-s{display:none}
+.pbtn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%);transform:translateX(-120%);animation:pbShine 5s ease-in-out 1.5s infinite}
+.pbtn svg rect{transform-box:fill-box;transform-origin:center;animation:pbTile 5s ease-in-out infinite}
+.pbtn svg rect:nth-child(1){animation-delay:.0s}
+.pbtn svg rect:nth-child(2){animation-delay:.15s}
+.pbtn svg rect:nth-child(4){animation-delay:.3s}
+.pbtn svg rect:nth-child(3){animation-delay:.45s}
+@keyframes pbShine{0%,62%{transform:translateX(-120%)}82%,100%{transform:translateX(120%)}}
+@keyframes pbTile{0%,8%,100%{fill:transparent;transform:scale(1)}3%{fill:var(--v);stroke:var(--v);transform:scale(1.18)}}
+.pbtn.on::before,.pbtn.on svg rect{animation:none}
+@media(prefers-reduced-motion:reduce){.pbtn::before,.pbtn svg rect{animation:none}}
 .pbtn.on{background:var(--ink);color:var(--j)}
 .lk.on{text-decoration:underline;text-decoration-color:var(--v);text-decoration-thickness:2px;text-underline-offset:6px}
 .lang{display:flex;border:1.5px solid #c6d0cb;border-radius:9px;overflow:hidden}
@@ -116,9 +128,14 @@ main{flex:1;min-height:0;display:flex}
 .side{overflow:auto;padding:24px 28px;border-left:1px solid var(--g2);display:flex;flex-direction:column}
 .side h1{font-size:30px}
 .kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 4px}
-.kpi div{background:var(--g1);border-radius:10px;padding:10px 12px}
-.kpi b{display:block;font:700 22px/1 var(--t);font-variant-numeric:tabular-nums}
-.kpi span{font-size:12.5px;color:var(--g7)}
+.kpi div{position:relative;overflow:hidden;border-radius:12px;padding:12px 12px 11px;color:#fff;background:var(--v)}
+.kpi div:nth-child(2){background:var(--r)}
+.kpi div:nth-child(3){background:var(--j);color:var(--ink)}
+.kpi div::after{content:"";position:absolute;right:-18px;top:-18px;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.14)}
+.kpi div:nth-child(3)::after{background:rgba(255,255,255,.35)}
+.kpi svg{display:block;margin-bottom:8px;opacity:.9}
+.kpi b{display:block;font:700 24px/1 var(--t);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.kpi span{font-size:12.5px;font-weight:600;opacity:.92;line-height:1.25}
 .h3{font:700 16px/1.2 var(--t);margin:20px 0 6px}
 .rows a{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #edf1ef;text-decoration:none}
 .rows a:hover .nm{color:var(--v);text-decoration:underline}
@@ -217,7 +234,8 @@ main{flex:1;min-height:0;display:flex}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .load{position:fixed;inset:0;display:grid;place-items:center;background:#fff;z-index:20;font-weight:600;color:var(--g7)}
 .load.off{display:none}
-@media(max-width:1180px){.lk{display:none}.seg a small{display:none}.seg a{padding:9px 14px 9px 10px}.top{gap:14px}}
+@media(max-width:1400px){.seg a small{display:none}.seg a{padding:9px 14px 9px 10px}.top{gap:14px;padding:12px 20px}.right{gap:12px}.seg a>svg{display:none}.seg a{padding:9px 14px}.pbtn{padding:0 13px}}
+@media(max-width:1180px){.pbtn .pb-l{display:none}.pbtn .pb-s{display:inline}.lk{display:none}.seg a small{display:none}.seg a{padding:9px 14px 9px 10px}.top{gap:14px}}
 @media(max-width:880px){
  .ck{left:10px;right:10px;bottom:78px;max-width:none}
  .top{flex-wrap:wrap;padding:8px 14px;gap:10px}
@@ -262,7 +280,7 @@ main{flex:1;min-height:0;display:flex}
 <nav class="seg" id="seg" aria-label="Élection"><a href="#accueil" data-e="m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg><span><b data-t="muni"></b><small id="segm"></small></span></a><a href="#legislatives" data-e="l"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h18M4 21v-7a8 8 0 0 1 16 0v7M8 21v-5M12 21v-5M16 21v-5"/></svg><span><b data-t="legi"></b><small id="segl"></small></span></a></nav>
 <div class="sea"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" autocomplete="off" data-ph="search"><div class="res" id="res"></div></div>
 
-<div class="right"><a class="pbtn" href="#partis"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span data-t="parties"></span></a><a class="lk" href="#a-propos" data-t="about"></a><div class="lang" id="lang"><button data-l="fr">FR</button><button data-l="en">EN</button></div><div class="cd" id="cd"></div></div>
+<div class="right"><a class="pbtn" href="#partis"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span class="pb-l" data-t="partiesFull"></span><span class="pb-s" data-t="parties"></span></a><a class="lk" href="#a-propos" data-t="about"></a><div class="lang" id="lang"><button data-l="fr">FR</button><button data-l="en">EN</button></div><div class="cd" id="cd"></div></div>
 </header>
 <main>
 <section class="view" id="home">
@@ -296,8 +314,8 @@ main{flex:1;min-height:0;display:flex}
 {
 const ME={name:'Hassan Ndam Njoya',photo:'assets/auteur/hassan-ndam-njoya.jpg',email:'info@hassan-ndam.com',tel:'+33 7 83 58 79 28',telHref:'+33783587928',whatsapp:'33783587928',linkedin:'https://www.linkedin.com/in/hassanndam/',facebook:'https://www.facebook.com/ndam.njoya/'};
 const T={
-fr:{search:'Une commune, un parti, un candidat…',muni:'Municipales',legi:'Législatives',soon:'bientôt',about:'À propos',title:'Municipales du 7 février 2027',legend:'Listes par commune',cands:'candidats',lists:'listes',parties:'Partis',communes:'Communes',all:'Tout le pays',map:'Carte',find:'Chercher',indep:'Site indépendant, non affilié à ELECAM ni à aucun parti',upd:'Données ELECAM du 8 décembre 2026',zin:'Zoomer',zout:'Dézoomer',zfit:'Recentrer',cdt:'Ouverture des bureaux de vote le 7 février 2027 à 8 h',seats:'sièges',list1:'liste',listN:'listes',none:'Aucune liste',head:'Tête de liste',src:'Résolution ELECAM, page',share:'Partager',report:'Signaler une erreur',copied:'Lien copié',shareText:'Les listes et candidats',reportMsg:'Bonjour, je signale une erreur sur MaListe237',reportPage:'Page',reportWhat:'Erreur constatée : ',solo:'Une seule liste en lice.',empty:"Aucune liste dans la résolution ELECAM.",regions:'régions',nameTbc:'Nom complet à confirmer',itsLists:'Ses listes',commune:'Commune',region:'Région',noRes:'Aucun résultat',candidates:'Candidats',dleft:'J-',vote:'Jour du vote',role:"Ingénieur développeur d'applications",bio:"Passionné de politique, au Cameroun comme en France, j'aime lire les textes officiels et faire parler les chiffres. MaListe237 transforme les 1 005 pages de la résolution ELECAM en une carte que chacun peut consulter.",contact:'Contact',fbSoon:'Facebook, bientôt',write:'Écrire',call:'Appeler',neuT:'Neutralité',ckText:"Mesure d'audience anonyme (Google Analytics) pour savoir quelles communes sont consultées. Aucune publicité.",ckOk:'Accepter',ckNo:'Refuser',ckManage:"Mesure d'audience : modifier mon choix",neu:['Indépendant : non affilié à ELECAM ni à aucun parti.','Partis et listes toujours par ordre alphabétique.','Chaque liste renvoie à sa page dans la résolution officielle.','Une erreur ? Écrivez-nous : chaque correction est datée.'],loading:'Chargement…',top:'Les plus disputées',legTitle:'Législatives du 7 février 2027',legLegend:'Listes par département',circs:'circonscriptions',circ1:'circonscription',supp:'Suppléant',titul:'Titulaire',seats1:'siège',noLeg:'Pas de liste aux législatives.',allParties:'Tous les partis',plSub:'partis en lice · ordre alphabétique',filter:'Filtrer…',inMuni:'communes',inLeg:'circonscriptions'},
-en:{search:'A council, a party, a candidate…',muni:'Municipal',legi:'Legislative',soon:'soon',about:'About',title:'Municipal elections, 7 February 2027',legend:'Lists per council',cands:'candidates',lists:'lists',parties:'Parties',communes:'Councils',all:'Whole country',map:'Map',find:'Search',indep:'Independent site, not affiliated with ELECAM or any party',upd:'ELECAM data of 8 December 2026',zin:'Zoom in',zout:'Zoom out',zfit:'Reset view',cdt:'Polls open on 7 February 2027 at 8 am',seats:'seats',list1:'list',listN:'lists',none:'No list',head:'Head of list',src:'ELECAM resolution, page',share:'Share',report:'Report an error',copied:'Link copied',shareText:'Lists and candidates',reportMsg:'Hello, I am reporting an error on MaListe237',reportPage:'Page',reportWhat:'Error spotted: ',solo:'Only one list is running.',empty:'No list in the ELECAM resolution.',regions:'regions',nameTbc:'Full name to be confirmed',itsLists:'Its lists',commune:'Council',region:'Region',noRes:'No results',candidates:'Candidates',dleft:'D-',vote:'Election day',role:'Application developer engineer',bio:'Passionate about politics in Cameroon and France, I enjoy reading official texts and making figures speak. MaListe237 turns the 1,005 pages of the ELECAM resolution into a map anyone can use.',contact:'Contact',fbSoon:'Facebook, coming soon',write:'Email',call:'Call',neuT:'Neutrality',ckText:'Anonymous audience measurement (Google Analytics) to know which councils are viewed. No advertising.',ckOk:'Accept',ckNo:'Decline',ckManage:'Audience measurement: change my choice',neu:['Independent: not affiliated with ELECAM or any party.','Parties and lists always in alphabetical order.','Every list links to its page in the official resolution.','Spotted an error? Write to us: every correction is dated.'],loading:'Loading…',top:'Most contested',legTitle:'Legislative elections, 7 February 2027',legLegend:'Lists per division',circs:'constituencies',circ1:'constituency',supp:'Substitute',titul:'Candidate',seats1:'seat',noLeg:'No list in the legislative elections.',allParties:'All parties',plSub:'parties running · alphabetical order',filter:'Filter…',inMuni:'councils',inLeg:'constituencies'}};
+fr:{search:'Une commune, un parti, un candidat…',searchS:'Rechercher…',muni:'Municipales',legi:'Législatives',soon:'bientôt',about:'À propos',title:'Municipales du 7 février 2027',legend:'Listes par commune',cands:'candidats',lists:'listes',parties:'Partis',partiesFull:'Partis politiques',communes:'Communes',all:'Tout le pays',map:'Carte',find:'Chercher',indep:'Site indépendant, non affilié à ELECAM ni à aucun parti',upd:'Données ELECAM du 8 décembre 2026',zin:'Zoomer',zout:'Dézoomer',zfit:'Recentrer',cdt:'Ouverture des bureaux de vote le 7 février 2027 à 8 h',seats:'sièges',list1:'liste',listN:'listes',none:'Aucune liste',head:'Tête de liste',src:'Résolution ELECAM, page',share:'Partager',report:'Signaler une erreur',copied:'Lien copié',shareText:'Les listes et candidats',reportMsg:'Bonjour, je signale une erreur sur MaListe237',reportPage:'Page',reportWhat:'Erreur constatée : ',solo:'Une seule liste en lice.',empty:"Aucune liste dans la résolution ELECAM.",regions:'régions',nameTbc:'Nom complet à confirmer',itsLists:'Ses listes',commune:'Commune',region:'Région',noRes:'Aucun résultat',candidates:'Candidats',dleft:'J-',vote:'Jour du vote',role:"Ingénieur développeur d'applications",bio:"Passionné de politique, au Cameroun comme en France, j'aime lire les textes officiels et faire parler les chiffres. MaListe237 transforme les 1 005 pages de la résolution ELECAM en une carte que chacun peut consulter.",contact:'Contact',fbSoon:'Facebook, bientôt',write:'Écrire',call:'Appeler',neuT:'Neutralité',ckText:"Mesure d'audience anonyme (Google Analytics) pour savoir quelles communes sont consultées. Aucune publicité.",ckOk:'Accepter',ckNo:'Refuser',ckManage:"Mesure d'audience : modifier mon choix",neu:['Indépendant : non affilié à ELECAM ni à aucun parti.','Partis et listes toujours par ordre alphabétique.','Chaque liste renvoie à sa page dans la résolution officielle.','Une erreur ? Écrivez-nous : chaque correction est datée.'],loading:'Chargement…',top:'Les plus disputées',legTitle:'Législatives du 7 février 2027',legLegend:'Listes par département',circs:'circonscriptions',circ1:'circonscription',supp:'Suppléant',titul:'Titulaire',seats1:'siège',noLeg:'Pas de liste aux législatives.',allParties:'Tous les partis',plSub:'partis en lice · ordre alphabétique',filter:'Filtrer…',inMuni:'communes',inLeg:'circonscriptions'},
+en:{search:'A council, a party, a candidate…',searchS:'Search…',muni:'Municipal',legi:'Legislative',soon:'soon',about:'About',title:'Municipal elections, 7 February 2027',legend:'Lists per council',cands:'candidates',lists:'lists',parties:'Parties',partiesFull:'Political parties',communes:'Councils',all:'Whole country',map:'Map',find:'Search',indep:'Independent site, not affiliated with ELECAM or any party',upd:'ELECAM data of 8 December 2026',zin:'Zoom in',zout:'Zoom out',zfit:'Reset view',cdt:'Polls open on 7 February 2027 at 8 am',seats:'seats',list1:'list',listN:'lists',none:'No list',head:'Head of list',src:'ELECAM resolution, page',share:'Share',report:'Report an error',copied:'Link copied',shareText:'Lists and candidates',reportMsg:'Hello, I am reporting an error on MaListe237',reportPage:'Page',reportWhat:'Error spotted: ',solo:'Only one list is running.',empty:'No list in the ELECAM resolution.',regions:'regions',nameTbc:'Full name to be confirmed',itsLists:'Its lists',commune:'Council',region:'Region',noRes:'No results',candidates:'Candidates',dleft:'D-',vote:'Election day',role:'Application developer engineer',bio:'Passionate about politics in Cameroon and France, I enjoy reading official texts and making figures speak. MaListe237 turns the 1,005 pages of the ELECAM resolution into a map anyone can use.',contact:'Contact',fbSoon:'Facebook, coming soon',write:'Email',call:'Call',neuT:'Neutrality',ckText:'Anonymous audience measurement (Google Analytics) to know which councils are viewed. No advertising.',ckOk:'Accept',ckNo:'Decline',ckManage:'Audience measurement: change my choice',neu:['Independent: not affiliated with ELECAM or any party.','Parties and lists always in alphabetical order.','Every list links to its page in the official resolution.','Spotted an error? Write to us: every correction is dated.'],loading:'Loading…',top:'Most contested',legTitle:'Legislative elections, 7 February 2027',legLegend:'Lists per division',circs:'constituencies',circ1:'constituency',supp:'Substitute',titul:'Candidate',seats1:'seat',noLeg:'No list in the legislative elections.',allParties:'All parties',plSub:'parties running · alphabetical order',filter:'Filter…',inMuni:'councils',inLeg:'constituencies'}};
 const RNs={fr:{"ADAMAOUA":"Adamaoua","CENTRE":"Centre","EST":"Est","EXTRÊME-NORD":"Extrême-Nord","LITTORAL":"Littoral","NORD":"Nord","NORD-OUEST":"Nord-Ouest","OUEST":"Ouest","SUD":"Sud","SUD-OUEST":"Sud-Ouest"},en:{"ADAMAOUA":"Adamawa","CENTRE":"Centre","EST":"East","EXTRÊME-NORD":"Far North","LITTORAL":"Littoral","NORD":"North","NORD-OUEST":"North-West","OUEST":"West","SUD":"South","SUD-OUEST":"South-West"}};
 let L='fr';try{L=localStorage.getItem('ml237-lang')||(navigator.language||'fr').slice(0,2)}catch(_){}if(!T[L])L='fr';
 const t=k=>T[L][k];const RN=()=>RNs[L];
@@ -364,7 +382,7 @@ setInterval(tick,1000);
 function staticText(){
   document.documentElement.lang=L;
   document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
-  $('q').placeholder=t('search');
+  $('q').placeholder=innerWidth>880&&innerWidth<1500?t('searchS'):t('search');
   document.querySelectorAll('#lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===L));
   document.querySelectorAll('#seg a').forEach(a=>a.classList.toggle('on',a.dataset.e===E));
   document.querySelector('.leg [data-t]').textContent=E==='l'?t('legLegend'):t('legend');
@@ -385,7 +403,7 @@ function home(){
   $('map').querySelectorAll('.cm').forEach(p=>p.style.opacity=!ids||ids.has(p.dataset.id)?1:.25);
   $('zoomb').innerHTML=['',...Object.keys(RN())].map(k=>`<button class="chip${(region||'')===k?' on':''}" data-r="${esc(k)}">${k?RN()[k]:t('all')}</button>`).join('');
   const ls=M.filter(x=>!region||x.region===region);
-  $('kpi').innerHTML=[[ls.reduce((a,x)=>a+x.candidats.length,0),t('cands')],[ls.length,t('lists')],[new Set(ls.map(x=>x.parti)).size,t('parties').toLowerCase()]].map(([n,l])=>`<div><b>${fmt(n)}</b><span>${l}</span></div>`).join('');
+  kpis([[ls.reduce((a,x)=>a+x.candidats.length,0),t('cands')],[ls.length,t('lists')],[new Set(ls.map(x=>x.parti)).size,t('partiesFull').toLowerCase()]]);
   $('lt').textContent=region?`${t('communes')} · ${RN()[region]}`:t('top');
   const top=[...cs].sort((a,b)=>b.l-a.l||a.n.localeCompare(b.n)).slice(0,region?cs.length:8);
   $('clist').innerHTML=top.map(c=>`<a href="#commune-${slug(c.id)}"><span class="nm">${esc(nice(c.n))}</span><span class="dots">${'<i></i>'.repeat(Math.min(c.l,11))}</span><span class="mt">${nl(c.l)}</span></a>`).join('');
@@ -400,7 +418,7 @@ function homeLeg(){
   $('zoomb').innerHTML=['',...Object.keys(RN())].map(k=>`<button class="chip${(region||'')===k?' on':''}" data-r="${esc(k)}">${k?RN()[k]:t('all')}</button>`).join('');
   const ls=LG.filter(x=>!region||x.region===region);
   const cc={};ls.forEach(x=>{const k=x.departement+'|'+x.circonscription;(cc[k]??={d:x.departement,c:x.circonscription,s:x.sieges,n:0}).n++});
-  $('kpi').innerHTML=[[Object.values(cc).reduce((a,x)=>a+x.s,0),t('seats')],[ls.length,t('lists')],[new Set(ls.map(x=>x.parti)).size,t('parties').toLowerCase()]].map(([n,l])=>`<div><b>${fmt(n)}</b><span>${l}</span></div>`).join('');
+  kpis([[Object.values(cc).reduce((a,x)=>a+x.s,0),t('seats')],[ls.length,t('lists')],[new Set(ls.map(x=>x.parti)).size,t('partiesFull').toLowerCase()]]);
   $('lt').textContent=region?`${cap(t('circs'))} · ${RN()[region]}`:t('top');
   const top=Object.values(cc).sort((a,b)=>b.n-a.n||a.c.localeCompare(b.c)).slice(0,region?99:8);
   $('clist').innerHTML=top.map(c=>`<a href="#dep-${slug(c.d)}"><span class="nm">${esc(nice(c.c))}</span><span class="dots">${'<i></i>'.repeat(Math.min(c.n,11))}</span><span class="mt">${nl(c.n)}</span></a>`).join('');
@@ -490,6 +508,17 @@ async function sharePage(){
 }
 function toast(m){let el=$('toast');if(!el){el=document.createElement('div');el.id='toast';el.className='toast';document.body.appendChild(el)}el.textContent=m;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;if(b.dataset.act==='share'){e.preventDefault();sharePage()}else if(b.dataset.act==='report'){b.href=reportHref();ga('report_error',{item_id:location.hash.slice(1)||'accueil'})}});
+const KPI_IC=[
+ '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg>',
+ '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>',
+ '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>'];
+function kpis(items){
+  $('kpi').innerHTML=items.map(([n,l],i)=>`<div><span style="display:block;margin:0;opacity:1">${KPI_IC[i]}</span><b data-n="${n}">${fmt(n)}</b><span>${l}</span></div>`).join('');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const els=[...$('kpi').querySelectorAll('b[data-n]')],t0=performance.now(),D=900;
+  (function step(now){const k=Math.min(1,(now-t0)/D),e=1-Math.pow(1-k,3);els.forEach(b=>b.textContent=fmt(Math.round(+b.dataset.n*e)));if(k<1)requestAnimationFrame(step)})(t0);
+  setTimeout(()=>els.forEach(b=>b.textContent=fmt(+b.dataset.n)),D+150);
+}
 function route(){
   const h=location.hash.slice(1);let v='home';
   if(h.startsWith('commune-')&&cSlug[h.slice(8)]){v='commune';E='m'}else if(h.startsWith('dep-')&&dSlug[h.slice(4)]){v='dep';E='l'}else if(h.startsWith('parti-')&&pSlug[h.slice(6)])v='parti';else if(h==='a-propos')v='apropos';else if(h==='partis')v='partis';else E=h==='legislatives'?'l':'m';
