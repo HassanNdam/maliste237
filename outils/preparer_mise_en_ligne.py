@@ -70,7 +70,7 @@ def main():
     refs |= {r for r in re.findall(r"fetch\('([^']+)'\)", html)}
     partis = json.load(open(os.path.join(site, 'data/partis.json'), encoding='utf-8'))
     refs |= {f"assets/partis/{v['logo']}" for v in partis.values() if v.get('logo')}
-    manquants = sorted(r for r in refs if not os.path.isfile(os.path.join(site, r)))
+    manquants = sorted(r for r in refs if "${" not in r and not os.path.isfile(os.path.join(site, r)))
 
     liste, total = [], 0
     for base, _, fs in os.walk(site):
