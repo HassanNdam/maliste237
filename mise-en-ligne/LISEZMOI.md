@@ -14,4 +14,4 @@ Dans le dossier créé :
 - `site.zip` : la même chose en une archive
 - `LISEZMOI.md` : date, version Git, liste des fichiers, étapes d'envoi
 
-Les paquets ne sont pas versionnés dans Git (seul ce fichier l'est) : la version Git dans le nom du dossier permet de retrouver le code exact.
+Le script supprime les anciens paquets : il ne reste que le dernier. Les paquets ne sont pas versionnés dans Git (seul ce fichier l'est) : la version Git dans le nom du dossier permet de retrouver le code exact.

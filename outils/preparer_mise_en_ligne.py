@@ -41,7 +41,14 @@ def main():
     branche = git('rev-parse', '--abbrev-ref', 'HEAD')
     sale = git('status', '--porcelain')
     nom = f"{now:%Y-%m-%d_%Hh%M}_{commit}"
-    dest = os.path.join(ROOT, 'mise-en-ligne', nom)
+    base = os.path.join(ROOT, 'mise-en-ligne')
+    # Un seul paquet à la fois : on supprime les anciens (le code reste retrouvable dans Git)
+    for ancien in os.listdir(base) if os.path.isdir(base) else []:
+        p = os.path.join(base, ancien)
+        if os.path.isdir(p) and re.match(r'\d{4}-\d{2}-\d{2}_\d{2}h\d{2}_', ancien):
+            shutil.rmtree(p)
+            print(f'Ancien paquet supprimé : {ancien}')
+    dest = os.path.join(base, nom)
     site = os.path.join(dest, 'site')
     os.makedirs(site)
 
