@@ -1,0 +1,14 @@
+{
+  "name": "MaListe237 · Élections 2027 au Cameroun",
+  "short_name": "MaListe237",
+  "description": "Toutes les listes et candidats des municipales et législatives du 7 février 2027 au Cameroun.",
+  "lang": "fr",
+  "start_url": "app.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007A5E",
+  "icons": [
+    {"src": "../branding/favicon/icone-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "../branding/favicon/icone-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

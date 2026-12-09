@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="claude:search" content="Maquette interactive bilingue français anglais de MaListe237, annuaire neutre des listes candidates aux municipales camerounaises du 7 février 2027. Carte du Cameroun par commune, recherche de communes, partis et candidats, page commune, page parti et page à propos de l'auteur.">
+<title>Élections 2027 au Cameroun : toutes les listes et candidats | MaListe237</title>
+<meta name="description" content="Carte et annuaire des 858 listes municipales et 330 listes législatives du 7 février 2027 au Cameroun : trouvez votre commune, un parti ou un candidat. Source : ELECAM.">
+<meta name="keywords" content="élections Cameroun 2027, municipales 2027 Cameroun, législatives 2027 Cameroun, listes électorales, candidats, ELECAM, conseillers municipaux, députés, RDPC, MRC, SDF, UNDP, carte électorale Cameroun, Cameroon elections 2027">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Hassan Ndam Njoya">
+<meta name="theme-color" content="#007A5E">
+<meta name="format-detection" content="telephone=no">
+<!-- Domaine à choisir : ajouter ici <link rel="canonical"> et og:url, et passer og:image en adresse absolue (https://…/branding/og/og-image.png). -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MaListe237">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Élections 2027 au Cameroun : toutes les listes et candidats | MaListe237">
+<meta property="og:description" content="Carte et annuaire des 858 listes municipales et 330 listes législatives du 7 février 2027 au Cameroun : trouvez votre commune, un parti ou un candidat. Source : ELECAM.">
+<meta property="og:image" content="../branding/og/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MaListe237 : carte des communes du Cameroun et nombre de listes du 7 février 2027">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Élections 2027 au Cameroun : toutes les listes et candidats | MaListe237">
+<meta name="twitter:description" content="Carte et annuaire des 858 listes municipales et 330 listes législatives du 7 février 2027 au Cameroun : trouvez votre commune, un parti ou un candidat. Source : ELECAM.">
+<meta name="twitter:image" content="../branding/og/og-image.png">
+<link rel="icon" href="../branding/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../branding/favicon/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../branding/favicon/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "MaListe237", "alternateName": "Ma Liste 237", "inLanguage": ["fr", "en"], "description": "Carte et annuaire des 858 listes municipales et 330 listes législatives du 7 février 2027 au Cameroun : trouvez votre commune, un parti ou un candidat. Source : ELECAM.", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "app.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}, "author": {"@type": "Person", "name": "Hassan Ndam Njoya", "jobTitle": "Ingénieur développeur d'applications", "sameAs": ["https://www.linkedin.com/in/hassanndam/", "https://www.facebook.com/ndam.njoya/"]}}, {"@context": "https://schema.org", "@type": "Dataset", "name": "Listes candidates aux élections municipales et législatives du 7 février 2027 au Cameroun", "description": "858 listes municipales (26 204 candidats, 359 communes) et 330 listes législatives (85 circonscriptions, 180 sièges) acceptées par ELECAM, transcrites depuis les résolutions du 8 décembre 2026.", "keywords": ["Cameroun", "élections 2027", "municipales", "législatives", "ELECAM", "listes électorales", "candidats", "conseillers municipaux", "députés"], "spatialCoverage": {"@type": "Place", "name": "Cameroun"}, "temporalCoverage": "2027-02-07", "dateModified": "2026-12-08", "inLanguage": "fr", "isBasedOn": "Résolutions ELECAM du 8 décembre 2026 (listes acceptées, municipales et législatives)", "creator": {"@type": "Person", "name": "Hassan Ndam Njoya"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "../data/municipales-2027.json"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "../data/legislatives-2027.json"}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Parkinsans:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE service public sobre, rapide, neutre, bilingue
+   IDEA la carte d'électeur et le panneau d'affichage des listes devant la mairie
+   PICTURE la carte réelle des 360 communes, colorée par nombre de listes
+   COLOUR blanc, encre, vert Cameroun dominant, jaune pour la tête de liste, rouge pour le compte à rebours
+   TYPE Parkinsans + Onest
+   LAYOUT ordinateur : carte à gauche, panneau à droite ; téléphone : barre, carte, liste, navigation basse */
+:root{--v:#007A5E;--vf:#005F49;--r:#CE1126;--j:#FCD116;--ink:#121614;--g7:#56605B;--g5:#8A948F;--g2:#DFE5E2;--g1:#F4F7F5;--w:#fff;--t:"Parkinsans",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--w);color:var(--ink);font:15px/1.5 Onest,system-ui,sans-serif;display:flex;flex-direction:column;overflow-x:clip}
+h1,h2,h3{font-family:var(--t);letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:20px;padding:12px 28px;border-bottom:1px solid var(--g2);background:var(--w);position:relative;z-index:5}
+.brand{display:flex;align-items:center;text-decoration:none;flex:none;margin-right:12px}
+.brand img{height:36px;display:block}
+.sea{flex:1;max-width:520px;position:relative}
+.sea input{width:100%;height:44px;border:1.5px solid #c6d0cb;border-radius:10px;padding:0 14px 0 40px;font-size:16px;background:var(--g1)}
+.sea input:focus{outline:2px solid var(--v);outline-offset:1px;background:#fff}
+.sea svg{position:absolute;left:13px;top:13px;color:var(--g5)}
+.res{position:absolute;left:0;right:0;top:50px;background:#fff;border:1px solid var(--g2);border-radius:12px;box-shadow:0 10px 30px rgba(18,22,20,.14);max-height:420px;overflow:auto;display:none;padding:6px}
+.res.on{display:block}
+.res h4{margin:8px 10px 4px;font:600 12px/1 Onest;color:var(--g5)}
+.res a{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;text-decoration:none}
+.res a:hover,.res a:focus{background:var(--g1);outline:none}
+.res small{color:var(--g7);margin-left:auto;white-space:nowrap}
+.seg{display:flex;gap:4px;background:#fff;border:2px solid var(--v);border-radius:14px;padding:4px;flex:none}
+.seg a{display:flex;align-items:center;justify-content:center;gap:9px;padding:7px 16px 7px 12px;border-radius:10px;text-decoration:none;color:var(--vf);transition:background .15s,color .15s}
+.seg a svg{flex:none}
+.seg a b{display:block;font:700 16px/1.1 var(--t);letter-spacing:-.01em}
+.seg a small{display:block;font:500 12px/1.2 Onest;opacity:.8}
+.seg a:not(.on):hover{background:#e6f3ef}
+.seg a.on{background:var(--v);color:#fff;box-shadow:0 3px 10px rgba(0,122,94,.35)}
+.seg a.on small{opacity:.9}
+.right{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none}
+.lk{font-weight:600;font-size:14px;text-decoration:none;color:var(--g7);padding:8px 4px}
+.lk:hover,.lk.on{color:var(--ink)}
+.pbtn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:11px;background:var(--j);color:var(--ink);font:700 15px/1 var(--t);text-decoration:none;box-shadow:inset 0 -2px 0 rgba(0,0,0,.12);white-space:nowrap}
+.pbtn:hover{background:#f3c400}
+.pbtn.on{background:var(--ink);color:var(--j)}
+.lk.on{text-decoration:underline;text-decoration-color:var(--v);text-decoration-thickness:2px;text-underline-offset:6px}
+.lang{display:flex;border:1.5px solid #c6d0cb;border-radius:9px;overflow:hidden}
+.lang button{border:0;background:#fff;font-weight:700;font-size:13px;padding:7px 9px;min-width:38px;color:var(--g7)}
+.lang .on{background:var(--ink);color:#fff}
+.cd{background:var(--r);color:#fff;border-radius:8px;padding:7px 10px;font-weight:700;font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums;display:flex;gap:6px;align-items:baseline}
+.cd i{font-style:normal;font-weight:600;opacity:.92}
+main{flex:1;min-height:0;display:flex}
+.view{flex:1;min-height:0;display:none}
+.view.on{display:grid}
+#home{grid-template-columns:minmax(0,1.5fr) minmax(380px,1fr);grid-template-rows:auto minmax(0,1fr)}
+.mapw{position:relative;background:linear-gradient(#eef4f1,#f7faf8);min-height:0;overflow:hidden}
+.mapw svg{position:absolute;inset:0;width:100%;height:100%}
+#mapw{display:flex;flex-direction:column}
+#map{position:relative;inset:auto;flex:1;height:auto;min-height:0}
+.mapw svg,.mini svg{touch-action:none;cursor:grab}
+.mapw svg.drag,.mini svg.drag{cursor:grabbing}
+.zc{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.14);overflow:hidden;z-index:2}
+.zc button{width:40px;height:40px;border:0;background:#fff;font:600 20px/1 Onest;color:var(--ink);display:grid;place-items:center}
+.zc button+button{border-top:1px solid var(--g2)}
+.zc button:hover{background:var(--g1)}
+.zc button:focus-visible{outline:2px solid var(--v);outline-offset:-2px}
+.cm{stroke:#fff;stroke-width:.7;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .15s}
+.cm:hover{fill:var(--r)!important}
+.rg{fill:none;stroke:var(--ink);stroke-width:1.3;vector-effect:non-scaling-stroke;pointer-events:none;stroke-linejoin:round}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;border-radius:8px;padding:7px 10px;font-size:13px;display:none;white-space:nowrap;z-index:3}
+.tip b{display:block;font-size:14px}
+.leg{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);border-radius:10px;padding:9px 11px;font-size:12px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.leg div{display:flex;gap:3px;margin-top:5px}
+.leg span{display:grid;place-items:center;width:28px;height:18px;border-radius:4px;font-weight:600;font-size:11px}
+.zoomb{grid-column:1/-1;position:relative;flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 16px;justify-content:center;overflow-x:auto;scrollbar-width:none;background:rgba(255,255,255,.75);border-bottom:1px solid var(--g2);z-index:2}
+.zoomb::-webkit-scrollbar{display:none}
+.zoomb .chip{flex:none;padding:5px 10px;min-height:32px}
+.chip{border:1px solid #c6d0cb;background:#fff;border-radius:99px;padding:6px 11px;font-size:13px;font-weight:600;min-height:34px}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.side{overflow:auto;padding:24px 28px;border-left:1px solid var(--g2);display:flex;flex-direction:column}
+.side h1{font-size:30px}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 4px}
+.kpi div{background:var(--g1);border-radius:10px;padding:10px 12px}
+.kpi b{display:block;font:700 22px/1 var(--t);font-variant-numeric:tabular-nums}
+.kpi span{font-size:12.5px;color:var(--g7)}
+.h3{font:700 16px/1.2 var(--t);margin:20px 0 6px}
+.rows a{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #edf1ef;text-decoration:none}
+.rows a:hover .nm{color:var(--v);text-decoration:underline}
+.rows .nm{font-weight:600;flex:1}
+.rows .mt{font-size:12.5px;color:var(--g7);white-space:nowrap}
+.dots{display:flex;gap:2px}
+.dots i{width:7px;height:14px;border-radius:2px;background:var(--v)}
+.bar{flex:1;height:8px;background:#e7ecea;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--v)}
+.pb{flex:none;width:44px;height:44px;border-radius:9px;background:var(--ink);color:#fff;display:grid;place-items:center;font:700 10px/1 var(--t);text-align:center;overflow:hidden;letter-spacing:-.02em}
+.pb img{width:100%;height:100%;object-fit:contain;background:#fff}
+.pb.lg{width:72px;height:72px;font-size:16px;border-radius:14px}
+.foot{margin-top:auto;padding-top:18px;font-size:12.5px;color:var(--g5)}
+.foot a{color:var(--g7)}
+#commune,#dep,#parti{grid-template-columns:minmax(300px,.8fr) minmax(0,2fr);overflow:hidden}
+.aside{border-right:1px solid var(--g2);padding:22px 24px;overflow:auto;background:var(--g1)}
+.mini{position:relative;aspect-ratio:1/1;background:#fff;border-radius:12px;overflow:hidden;margin:14px 0}
+.mini svg{position:absolute;inset:0;width:100%;height:100%}
+.crumb{font-size:13px;color:var(--g7)}
+.crumb a{text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.big{font-size:clamp(30px,3.4vw,44px);margin:4px 0 6px}
+.sub{color:var(--g7)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:11px 16px;font-weight:700;min-height:44px;text-decoration:none}
+.btn.p{background:var(--v);color:#fff}
+.btn.p:hover{background:var(--vf)}
+.btn.s{background:#fff;border:1.5px solid #c6d0cb}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.content{overflow:auto;padding:22px 28px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;align-items:start}
+.card{border:1px solid var(--g2);border-radius:14px;background:#fff;overflow:hidden}
+.ch{display:flex;gap:12px;align-items:center;padding:14px;width:100%;border:0;background:none;text-align:left}
+.ch .t{font:700 16px/1.15 var(--t)}
+.ch .s{font-size:13px;color:var(--g7)}
+.ch .s b{color:var(--ink);font-weight:600}
+.ch .pl{margin-left:auto;width:30px;height:30px;border-radius:50%;background:var(--g1);display:grid;place-items:center;font-weight:700;flex:none}
+.names{display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;padding:4px 14px 14px;border-top:1px solid #edf1ef}
+.card.open .names{display:grid}
+.nmr{display:flex;align-items:center;gap:8px;font-size:13px;padding-top:6px}
+.nmr .rk{width:18px;color:var(--g5);font-size:12px;text-align:right;flex:none}
+.av{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font:600 11px/1 Onest}
+.nmr.head{grid-column:1/-1;background:#fffbe3;border-radius:8px;padding:6px;margin-top:6px}
+.nmr.head .av{width:34px;height:34px;box-shadow:0 0 0 3px var(--j)}
+.tag{font-size:11px;font-weight:700;background:var(--j);border-radius:4px;padding:2px 6px;margin-left:auto;white-space:nowrap}
+.src{grid-column:1/-1;font-size:12px;color:var(--g5);padding-top:6px}
+.circ{margin:0 0 26px}
+.circ h2{font-size:22px;margin:0 0 2px}
+.circ .sub{margin-bottom:10px;font-size:14px}
+.sup{display:block;font-size:12px;color:var(--g7)}
+.solo{background:#fff8d6;border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:12px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl td,.tbl th{text-align:left;padding:8px 6px;border-bottom:1px solid #edf1ef}
+.tbl th{font-size:12.5px;color:var(--g5);font-weight:600}
+.tbl .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+#apropos,#partis{overflow:auto}
+.pl-w{width:100%;max-width:1680px;margin:0 auto;padding:28px 32px 100px}
+.pl-h{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.pl-h h1{font-size:32px}
+.pl-h .sub{margin-top:4px}
+.pl-f{height:42px;border:1.5px solid #c6d0cb;border-radius:10px;padding:0 12px;font-size:15px;background:var(--g1);width:260px;max-width:100%}
+.pl-f:focus{outline:2px solid var(--v);outline-offset:1px;background:#fff}
+.pl-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:12px}
+.pl-g a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;border:1px solid var(--g2);border-radius:16px;padding:18px 12px 14px;text-decoration:none;background:#fff;transition:border-color .15s,box-shadow .15s,transform .15s}
+.pl-g a:hover{transform:translateY(-2px)}
+.pl-g a:hover{border-color:var(--v);box-shadow:0 2px 10px rgba(0,122,94,.12)}
+.pl-g .pb{width:72px;height:72px;font-size:14px;border-radius:14px}
+.pl-g b{display:block;font:700 16px/1.15 var(--t)}
+.pl-g span.n{display:block;font-size:13px;color:var(--g7);line-height:1.3;margin-top:2px}
+.pl-g small{display:block;font-size:12px;color:var(--g5);margin-top:3px}
+.ab{max-width:760px;margin:0 auto;padding:40px 24px 100px;display:grid;gap:28px}
+.me{display:flex;gap:22px;align-items:center}
+.me img{width:132px;height:132px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 4px #fff,0 0 0 6px var(--j)}
+.me h1{font-size:32px}
+.me p{margin:6px 0 0;color:var(--g7);font-size:16px}
+.ab .txt{font-size:17px;line-height:1.6;margin:0;max-width:62ch}
+.ct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ct a,.ct span{display:flex;align-items:center;gap:10px;border:1px solid var(--g2);border-radius:12px;padding:12px 14px;text-decoration:none;font-weight:600;min-height:52px;overflow-wrap:anywhere}
+.ct a:hover{border-color:var(--v)}
+.ct small{display:block;font-weight:400;font-size:12.5px;color:var(--g5)}
+.ct svg{flex:none;color:var(--v)}
+.ct span{color:var(--g5)}
+.neu{background:var(--g1);border-radius:14px;padding:18px 20px}
+.neu h2{font-size:19px;margin-bottom:8px}
+.neu ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.nav{display:none}
+.load{position:fixed;inset:0;display:grid;place-items:center;background:#fff;z-index:20;font-weight:600;color:var(--g7)}
+.load.off{display:none}
+@media(max-width:1180px){.lk{display:none}.seg a small{display:none}.seg a{padding:9px 14px 9px 10px}.top{gap:14px}}
+@media(max-width:880px){
+ .top{flex-wrap:wrap;padding:8px 14px;gap:10px}
+ .brand img{height:30px}
+ .sea{order:4;flex-basis:100%;max-width:none}
+ .seg{order:3;flex-basis:100%}
+ .seg a small{display:block}
+ .seg a{flex:1;padding:8px 6px}
+ .seg a b{font-size:15px}
+ .lk,.pbtn{display:none}
+ main{overflow:auto;display:block}
+ .view.on{display:block}
+ .mapw{height:min(62vh,440px)}
+ .side,.aside{border:0;padding:16px}
+ .side{padding-bottom:90px}
+ .content{padding:12px 14px 90px}
+ .zoomb{justify-content:flex-start;flex-wrap:nowrap;padding:9px 12px}
+ .leg{left:10px;bottom:10px}
+ .mini{aspect-ratio:16/10}
+ .grid,.names,.ct{grid-template-columns:minmax(0,1fr)}
+ .ab{padding:24px 16px 100px;gap:22px}
+ .pl-w{padding:20px 16px 100px}
+ .pl-h h1{font-size:28px}
+ .pl-f{width:100%}
+ .pl-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .pl-g a{padding:14px 8px 12px}
+ .pl-g .pb{width:60px;height:60px;font-size:12px}
+ .me img{width:96px;height:96px}
+ .me h1{font-size:26px}
+ .nav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--g2);padding:6px 0 10px;z-index:6}
+ .nav a{text-align:center;font-size:11px;color:var(--g7);text-decoration:none;padding-top:4px}
+ .nav a.on{color:var(--v);font-weight:700}
+ .nav svg{display:block;margin:0 auto 2px}
+}
+</style>
+</head>
+<body>
+<div class="load" id="load">…</div>
+<noscript><div style="padding:24px;max-width:720px"><h1>MaListe237 : élections du 7 février 2027 au Cameroun</h1><p>Carte et annuaire indépendants des listes acceptées par ELECAM : 858 listes municipales dans 359 communes (26 204 candidats) et 330 listes législatives dans 85 circonscriptions (180 sièges). Activez JavaScript pour consulter la carte, ou téléchargez les données : <a href="../data/municipales-2027.json">municipales</a>, <a href="../data/legislatives-2027.json">législatives</a>.</p></div></noscript>
+<header class="top">
+<a class="brand" href="#accueil" aria-label="MaListe237"><img src="../branding/logo/maliste237-horizontal-couleur.svg" alt="MaListe237"></a>
+<nav class="seg" id="seg" aria-label="Élection"><a href="#accueil" data-e="m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg><span><b data-t="muni"></b><small id="segm"></small></span></a><a href="#legislatives" data-e="l"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h18M4 21v-7a8 8 0 0 1 16 0v7M8 21v-5M12 21v-5M16 21v-5"/></svg><span><b data-t="legi"></b><small id="segl"></small></span></a></nav>
+<div class="sea"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" autocomplete="off" data-ph="search"><div class="res" id="res"></div></div>
+
+<div class="right"><a class="pbtn" href="#partis"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span data-t="parties"></span></a><a class="lk" href="#a-propos" data-t="about"></a><div class="lang" id="lang"><button data-l="fr">FR</button><button data-l="en">EN</button></div><div class="cd" id="cd"></div></div>
+</header>
+<main>
+<section class="view" id="home">
+<div class="zoomb" id="zoomb"></div>
+<div class="mapw" id="mapw"><svg id="map"></svg><div class="tip" id="tip"></div>
+<div class="leg"><span data-t="legend" style="all:unset"></span><div id="legend"></div></div></div>
+<div class="side">
+<h1 data-t="title"></h1>
+<div class="kpi" id="kpi"></div>
+<div class="h3" id="lt"></div>
+<div class="rows" id="clist"></div>
+<div class="h3" data-t="parties"></div>
+<div class="rows" id="plist"></div>
+<p class="foot"><span data-t="indep"></span><br><span data-t="upd"></span> · <a href="#a-propos" data-t="about"></a></p>
+</div>
+</section>
+<section class="view" id="commune"><div class="aside" id="cAside"></div><div class="content" id="cMain"></div></section>
+<section class="view" id="dep"><div class="aside" id="dAside"></div><div class="content" id="dMain"></div></section>
+<section class="view" id="parti"><div class="aside" id="pAside"></div><div class="content" id="pMain"></div></section>
+<section class="view" id="partis"><div class="pl-w" id="plw"></div></section>
+<section class="view" id="apropos"><div class="ab" id="ab"></div></section>
+</main>
+<nav class="nav" id="nav">
+<a href="#accueil" data-v="home" id="navmap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-t="map"></span></a>
+<a href="#accueil" data-f="q"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span data-t="find"></span></a>
+<a href="#partis" data-v="partis"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span data-t="parties"></span></a>
+<a href="#a-propos" data-v="apropos"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span data-t="about"></span></a>
+</nav>
+<script>
+{
+const ME={name:'Hassan Ndam Njoya',photo:'../assets/auteur/hassan-ndam-njoya.jpg',email:'info@hassan-ndam.com',tel:'+33 7 83 58 79 28',telHref:'+33783587928',linkedin:'https://www.linkedin.com/in/hassanndam/',facebook:'https://www.facebook.com/ndam.njoya/'};
+const T={
+fr:{search:'Une commune, un parti, un candidat…',muni:'Municipales',legi:'Législatives',soon:'bientôt',about:'À propos',title:'Municipales du 7 février 2027',legend:'Listes par commune',cands:'candidats',lists:'listes',parties:'Partis',communes:'Communes',all:'Tout le pays',map:'Carte',find:'Chercher',indep:'Site indépendant, non affilié à ELECAM ni à aucun parti',upd:'Données ELECAM du 8 décembre 2026',zin:'Zoomer',zout:'Dézoomer',zfit:'Recentrer',cdt:'Ouverture des bureaux de vote le 7 février 2027 à 8 h',seats:'sièges',list1:'liste',listN:'listes',none:'Aucune liste',head:'Tête de liste',src:'Résolution ELECAM, page',share:'Partager',report:'Signaler une erreur',solo:'Une seule liste en lice.',empty:"Aucune liste dans la résolution ELECAM.",regions:'régions',nameTbc:'Nom complet à confirmer',itsLists:'Ses listes',commune:'Commune',region:'Région',noRes:'Aucun résultat',candidates:'Candidats',dleft:'J-',vote:'Jour du vote',role:"Ingénieur développeur d'applications",bio:"Passionné de politique, au Cameroun comme en France, j'aime lire les textes officiels et faire parler les chiffres. MaListe237 transforme les 1 005 pages de la résolution ELECAM en une carte que chacun peut consulter.",contact:'Contact',fbSoon:'Facebook, bientôt',write:'Écrire',call:'Appeler',neuT:'Neutralité',neu:['Indépendant : non affilié à ELECAM ni à aucun parti.','Partis et listes toujours par ordre alphabétique.','Chaque liste renvoie à sa page dans la résolution officielle.','Une erreur ? Écrivez-nous : chaque correction est datée.'],loading:'Chargement…',top:'Les plus disputées',legTitle:'Législatives du 7 février 2027',legLegend:'Listes par département',circs:'circonscriptions',circ1:'circonscription',supp:'Suppléant',titul:'Titulaire',seats1:'siège',noLeg:'Pas de liste aux législatives.',allParties:'Tous les partis',plSub:'partis en lice · ordre alphabétique',filter:'Filtrer…',inMuni:'communes',inLeg:'circonscriptions'},
+en:{search:'A council, a party, a candidate…',muni:'Municipal',legi:'Legislative',soon:'soon',about:'About',title:'Municipal elections, 7 February 2027',legend:'Lists per council',cands:'candidates',lists:'lists',parties:'Parties',communes:'Councils',all:'Whole country',map:'Map',find:'Search',indep:'Independent site, not affiliated with ELECAM or any party',upd:'ELECAM data of 8 December 2026',zin:'Zoom in',zout:'Zoom out',zfit:'Reset view',cdt:'Polls open on 7 February 2027 at 8 am',seats:'seats',list1:'list',listN:'lists',none:'No list',head:'Head of list',src:'ELECAM resolution, page',share:'Share',report:'Report an error',solo:'Only one list is running.',empty:'No list in the ELECAM resolution.',regions:'regions',nameTbc:'Full name to be confirmed',itsLists:'Its lists',commune:'Council',region:'Region',noRes:'No results',candidates:'Candidates',dleft:'D-',vote:'Election day',role:'Application developer engineer',bio:'Passionate about politics in Cameroon and France, I enjoy reading official texts and making figures speak. MaListe237 turns the 1,005 pages of the ELECAM resolution into a map anyone can use.',contact:'Contact',fbSoon:'Facebook, coming soon',write:'Email',call:'Call',neuT:'Neutrality',neu:['Independent: not affiliated with ELECAM or any party.','Parties and lists always in alphabetical order.','Every list links to its page in the official resolution.','Spotted an error? Write to us: every correction is dated.'],loading:'Loading…',top:'Most contested',legTitle:'Legislative elections, 7 February 2027',legLegend:'Lists per division',circs:'constituencies',circ1:'constituency',supp:'Substitute',titul:'Candidate',seats1:'seat',noLeg:'No list in the legislative elections.',allParties:'All parties',plSub:'parties running · alphabetical order',filter:'Filter…',inMuni:'councils',inLeg:'constituencies'}};
+const RNs={fr:{"ADAMAOUA":"Adamaoua","CENTRE":"Centre","EST":"Est","EXTRÊME-NORD":"Extrême-Nord","LITTORAL":"Littoral","NORD":"Nord","NORD-OUEST":"Nord-Ouest","OUEST":"Ouest","SUD":"Sud","SUD-OUEST":"Sud-Ouest"},en:{"ADAMAOUA":"Adamawa","CENTRE":"Centre","EST":"East","EXTRÊME-NORD":"Far North","LITTORAL":"Littoral","NORD":"North","NORD-OUEST":"North-West","OUEST":"West","SUD":"South","SUD-OUEST":"South-West"}};
+let L='fr';try{L=localStorage.getItem('ml237-lang')||(navigator.language||'fr').slice(0,2)}catch(_){}if(!T[L])L='fr';
+const t=k=>T[L][k];const RN=()=>RNs[L];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n.toLocaleString(L==='fr'?'fr-FR':'en-GB');
+const nice=s=>s.toLowerCase().replace(/(^|[\s-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()).replace(/\b(Ii|Iii|Iv|Vi|Vii)\b/g,m=>m.toUpperCase()).replace(/\bEt\b/g,'et');
+const slug=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const pal=['#4b5d8a','#8a5a3c','#2f7a6b','#7a4b7d','#9a6b1f','#3d6e9c','#6b7a2f','#9c4646'];
+const hue=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return pal[h%pal.length]};
+const ini=s=>s.replace(/\b(EPSE|VVE|DIT)\b.*/,'').trim().split(/\s+/).slice(0,2).map(w=>w[0]).join('');
+const shades=['#e4e9e6','#d9cf9c','#9fd0bd','#5fb196','#2a8c6e','#006b52','#003f30'];
+const lvl=l=>l===0?0:l===1?1:l===2?2:l===3?3:l<=5?4:l<=8?5:6;
+const nl=n=>`${n} ${n>1?t('listN'):t('list1')}`;
+const ns_=n=>`${n} ${n>1?t('seats'):t('seats1')}`;
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+let E='m',LG=[],dIdx={},dSlug={},byD={},legP={};
+let G,M,P={},byC={},cIdx={},parties={},cSlug={},pSlug={},region=null;
+const plogo=s=>P[s]?.logo?`<img src="../assets/partis/${esc(P[s].logo)}" alt="">`:esc(s);
+const pname=s=>P[s]?.nom||s;
+function svgMap(el,fill,dep){
+  const items=dep?G.depts:G.communes,pre=dep?'dep-':'commune-';
+  el.setAttribute('viewBox',`0 0 ${G.w} ${G.h}`);
+  el.innerHTML=`<g>${items.map(c=>`<path class="cm" data-id="${esc(c.id)}" d="${c.path}" fill="${fill(c)}"/>`).join('')}</g><g>${G.regions.map(r=>`<path class="rg" d="${r.path}"/>`).join('')}</g>`;
+  el.onclick=e=>{if(el._moved){el._moved=false;return}const p=e.target.closest('.cm');if(p)location.hash=pre+slug(p.dataset.id)};
+  el._dep=!!dep;
+  panzoom(el);
+}
+function panzoom(el){
+  const box=el.parentElement;
+  const vb=()=>el.getAttribute('viewBox').split(' ').map(Number);
+  const set=(x,y,w,h)=>el.setAttribute('viewBox',`${x} ${y} ${w} ${h}`);
+  const pt=(cx,cy)=>{const m=el.getScreenCTM();if(!m)return[0,0];const q=new DOMPoint(cx,cy).matrixTransform(m.inverse());return[q.x,q.y]};
+  const zoom=(f,cx,cy)=>{const[x,y,w,h]=vb();const nw=w*f;if(nw<25||nw>G.w*1.4)return;let px,py;if(cx==null){px=x+w/2;py=y+h/2}else[px,py]=pt(cx,cy);set(px-(px-x)*f,py-(py-y)*f,nw,h*f)};
+  box.querySelector('.zc')?.remove();
+  const zc=document.createElement('div');zc.className='zc';
+  zc.innerHTML=`<button type="button" aria-label="${t('zin')}">+</button><button type="button" aria-label="${t('zout')}">−</button><button type="button" aria-label="${t('zfit')}" style="font-size:16px">⤢</button>`;
+  const[bi,bo,bf]=zc.querySelectorAll('button');const home0=el.getAttribute('viewBox');
+  bi.onclick=()=>zoom(1/1.5);bo.onclick=()=>zoom(1.5);bf.onclick=()=>{if(el.id==='map'){region=null;home()}else if(el._fit)el._fit();else el.setAttribute('viewBox',home0)};
+  box.appendChild(zc);
+  if(el._pz)return;el._pz=1;
+  el.addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY>0?1.2:1/1.2,e.clientX,e.clientY)},{passive:false});
+  const ps=new Map();let start=null,pinch=0;
+  el.addEventListener('pointerdown',e=>{ps.set(e.pointerId,[e.clientX,e.clientY]);start=[e.clientX,e.clientY];el._moved=false;if(ps.size===2){const[a,b]=[...ps.values()];pinch=Math.hypot(a[0]-b[0],a[1]-b[1])}});
+  el.addEventListener('pointermove',e=>{if(!ps.has(e.pointerId))return;const prev=ps.get(e.pointerId);ps.set(e.pointerId,[e.clientX,e.clientY]);
+    if(ps.size===2){const[a,b]=[...ps.values()];const d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch){zoom(pinch/d,(a[0]+b[0])/2,(a[1]+b[1])/2)}pinch=d;el._moved=true;return}
+    if(!el._moved&&Math.hypot(e.clientX-start[0],e.clientY-start[1])<5)return;
+    if(!el._moved){el._moved=true;el.classList.add('drag');el.setPointerCapture(e.pointerId)}
+    const[x0,y0]=pt(prev[0],prev[1]),[x1,y1]=pt(e.clientX,e.clientY);const[x,y,w,h]=vb();set(x-(x1-x0),y-(y1-y0),w,h);const tip=$('tip');if(tip)tip.style.display='none'});
+  const up=e=>{ps.delete(e.pointerId);if(ps.size<2)pinch=0;el.classList.remove('drag')};
+  el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);
+}
+function zoomTo(el,ids,pad){
+  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+  el.querySelectorAll('.cm').forEach(p=>{if(!ids||ids.has(p.dataset.id)){const b=p.getBBox();x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height)}});
+  const px=Math.max(x1-x0,y1-y0)*pad;el.setAttribute('viewBox',`${x0-px} ${y0-px} ${x1-x0+2*px} ${y1-y0+2*px}`);
+}
+const VOTE=Date.UTC(2027,1,7,7,0,0);// ouverture des bureaux, 8 h à Yaoundé (UTC+1)
+const p2=n=>String(n).padStart(2,'0');
+function tick(){const ms=VOTE-Date.now();const el=$('cd');if(ms<=0){el.textContent=t('vote');return}
+  const s=Math.floor(ms/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;
+  el.innerHTML=`<b>${t('dleft')}${d}</b><i>${p2(h)}:${p2(m)}:${p2(x)}</i>`;el.title=t('cdt')}
+setInterval(tick,1000);
+function staticText(){
+  document.documentElement.lang=L;
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+  $('q').placeholder=t('search');
+  document.querySelectorAll('#lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===L));
+  document.querySelectorAll('#seg a').forEach(a=>a.classList.toggle('on',a.dataset.e===E));
+  document.querySelector('.leg [data-t]').textContent=E==='l'?t('legLegend'):t('legend');
+  document.querySelector('.side h1').textContent=E==='l'?t('legTitle'):t('title');
+  $('navmap').href=E==='l'?'#legislatives':'#accueil';document.querySelector('.brand').href=$('navmap').href;
+  if(M){$('segm').textContent=`${fmt(M.length)} ${t('lists')}`;$('segl').textContent=`${fmt(LG.length)} ${t('lists')}`}
+  tick();
+  $('load').textContent=t('loading');
+  if(G)$('legend').innerHTML=[['1',1],['2',2],['3',3],['4-5',4],['6-8',6],['9+',9]].map(([x,v])=>`<span style="background:${shades[lvl(v)]};color:${v>=4?'#fff':'#121614'}">${x}</span>`).join('');
+}
+let mapMode=null;
+function home(){
+  if(mapMode!==E){mapMode=E;svgMap($('map'),E==='l'?(d=>shades[lvl(byD[d.id]?.length||0)]):(c=>shades[lvl(c.l)]),E==='l')}
+  if(E==='l')return homeLeg();
+  const cs=G.communes.filter(c=>!region||c.r===region);const ids=region?new Set(cs.map(c=>c.id)):null;
+  zoomTo($('map'),ids,region?.06:.02);
+  $('map').querySelectorAll('.cm').forEach(p=>p.style.opacity=!ids||ids.has(p.dataset.id)?1:.25);
+  $('zoomb').innerHTML=['',...Object.keys(RN())].map(k=>`<button class="chip${(region||'')===k?' on':''}" data-r="${esc(k)}">${k?RN()[k]:t('all')}</button>`).join('');
+  const ls=M.filter(x=>!region||x.region===region);
+  $('kpi').innerHTML=[[ls.reduce((a,x)=>a+x.candidats.length,0),t('cands')],[ls.length,t('lists')],[new Set(ls.map(x=>x.parti)).size,t('parties').toLowerCase()]].map(([n,l])=>`<div><b>${fmt(n)}</b><span>${l}</span></div>`).join('');
+  $('lt').textContent=region?`${t('communes')} · ${RN()[region]}`:t('top');
+  const top=[...cs].sort((a,b)=>b.l-a.l||a.n.localeCompare(b.n)).slice(0,region?cs.length:8);
+  $('clist').innerHTML=top.map(c=>`<a href="#commune-${slug(c.id)}"><span class="nm">${esc(nice(c.n))}</span><span class="dots">${'<i></i>'.repeat(Math.min(c.l,11))}</span><span class="mt">${nl(c.l)}</span></a>`).join('');
+  const pc={};ls.forEach(x=>(pc[x.parti]??=new Set()).add(x.region+'|'+x.commune));
+  const ps=Object.entries(pc).map(([k,v])=>[k,v.size]).sort((a,b)=>b[1]-a[1]).slice(0,10);const mx=ps[0]?.[1]||1;
+  $('plist').innerHTML=ps.map(([k,v])=>`<a href="#parti-${slug(k)}"><span class="pb">${plogo(k)}</span><span class="nm" style="flex:0 0 110px">${esc(k)}</span><span class="bar"><i style="width:${v/mx*100}%"></i></span><span class="mt" style="width:34px;text-align:right">${v}</span></a>`).join('');
+}
+function homeLeg(){
+  const ds=G.depts.filter(d=>!region||d.r===region);const ids=region?new Set(ds.map(d=>d.id)):null;
+  zoomTo($('map'),ids,region?.06:.02);
+  $('map').querySelectorAll('.cm').forEach(p=>p.style.opacity=!ids||ids.has(p.dataset.id)?1:.25);
+  $('zoomb').innerHTML=['',...Object.keys(RN())].map(k=>`<button class="chip${(region||'')===k?' on':''}" data-r="${esc(k)}">${k?RN()[k]:t('all')}</button>`).join('');
+  const ls=LG.filter(x=>!region||x.region===region);
+  const cc={};ls.forEach(x=>{const k=x.departement+'|'+x.circonscription;(cc[k]??={d:x.departement,c:x.circonscription,s:x.sieges,n:0}).n++});
+  $('kpi').innerHTML=[[Object.values(cc).reduce((a,x)=>a+x.s,0),t('seats')],[ls.length,t('lists')],[new Set(ls.map(x=>x.parti)).size,t('parties').toLowerCase()]].map(([n,l])=>`<div><b>${fmt(n)}</b><span>${l}</span></div>`).join('');
+  $('lt').textContent=region?`${cap(t('circs'))} · ${RN()[region]}`:t('top');
+  const top=Object.values(cc).sort((a,b)=>b.n-a.n||a.c.localeCompare(b.c)).slice(0,region?99:8);
+  $('clist').innerHTML=top.map(c=>`<a href="#dep-${slug(c.d)}"><span class="nm">${esc(nice(c.c))}</span><span class="dots">${'<i></i>'.repeat(Math.min(c.n,11))}</span><span class="mt">${nl(c.n)}</span></a>`).join('');
+  const pc={};ls.forEach(x=>(pc[x.parti]??=new Set()).add(x.departement+'|'+x.circonscription));
+  const ps=Object.entries(pc).map(([k,v])=>[k,v.size]).sort((a,b)=>b[1]-a[1]).slice(0,10);const mx=ps[0]?.[1]||1;
+  $('plist').innerHTML=ps.map(([k,v])=>`<a href="#parti-${slug(k)}"><span class="pb">${plogo(k)}</span><span class="nm" style="flex:0 0 110px">${esc(k)}</span><span class="bar"><i style="width:${v/mx*100}%"></i></span><span class="mt" style="width:34px;text-align:right">${v}</span></a>`).join('');
+}
+function legCard(x,open){
+  return `<article class="card${open?' open':''}"><button class="ch"><span class="pb">${plogo(x.parti)}</span><span><span class="t">${esc(pname(x.parti))}</span><br><span class="s">${P[x.parti]?.nom?esc(x.parti)+' · ':''}<b>${esc(x.candidats[0].t)}</b></span></span><span class="pl">${open?'−':'+'}</span></button><div class="names">${x.candidats.map((n,j)=>`<div class="nmr${j===0?' head':''}"><span class="rk">${j+1}</span><span class="av" style="background:${hue(n.t)}">${esc(ini(n.t))}</span><span>${esc(n.t)}<span class="sup">${t('supp')} : ${esc(n.s||'—')}</span></span>${j===0&&x.candidats.length>1?`<span class="tag">${t('head')}</span>`:''}</div>`).join('')}<div class="src">${t('src')} ${x.pages[0]}</div></div></article>`;
+}
+function dep(id){
+  const d=dIdx[id];const ls=byD[id]||[];
+  const cs={};ls.forEach(x=>(cs[x.circonscription]??=[]).push(x));const names=Object.keys(cs).sort((a,b)=>a.localeCompare(b));
+  const seats=names.reduce((a,c)=>a+cs[c][0].sieges,0);
+  $('dAside').innerHTML=`<div class="crumb"><a href="#legislatives">${L==='fr'?'Cameroun':'Cameroon'}</a> › ${esc(RN()[d.r])}</div><h1 class="big">${esc(nice(d.id))}</h1><div class="sub">${ns_(seats)} · ${nl(ls.length)}${names.length>1?' · '+names.length+' '+t('circs'):''}</div><div class="mini"><svg id="dmap"></svg></div><div class="acts"><a class="btn p" href="#" onclick="return false">${t('share')}</a><a class="btn s" href="mailto:${esc(ME.email)}?subject=MaListe237%20-%20${encodeURIComponent(nice(d.id))}">${t('report')}</a></div>`;
+  svgMap($('dmap'),x=>x.id===id?'#CE1126':x.r===d.r?'#9fd0bd':'#e4e9e6',true);
+  const rset=new Set(G.depts.filter(x=>x.r===d.r).map(x=>x.id));$('dmap')._fit=()=>zoomTo($('dmap'),rset,.06);$('dmap')._fit();
+  $('dMain').innerHTML=names.map(c=>{const xs=cs[c].slice().sort((a,b)=>a.parti.localeCompare(b.parti));return `<section class="circ">${names.length>1||nice(c)!==nice(d.id)?`<h2>${esc(nice(c))}</h2>`:''}<div class="sub">${ns_(xs[0].sieges)} · ${nl(xs.length)}</div>${xs.length===1?`<div class="solo">${t('solo')}</div>`:''}<div class="grid">${xs.map(x=>legCard(x,xs.length===1)).join('')}</div></section>`}).join('')||`<div class="solo">${t('empty')}</div>`;
+  $('dMain').querySelectorAll('.ch').forEach(b=>b.onclick=()=>{const a=b.closest('.card');a.classList.toggle('open');b.querySelector('.pl').textContent=a.classList.contains('open')?'−':'+'});
+}
+function commune(id){
+  const c=cIdx[id];const ls=(byC[id]||[]).slice().sort((a,b)=>a.parti.localeCompare(b.parti));
+  $('cAside').innerHTML=`<div class="crumb"><a href="#accueil">${L==='fr'?'Cameroun':'Cameroon'}</a> › ${esc(RN()[c.r])} › ${esc(nice(c.d))}</div><h1 class="big">${esc(nice(c.n))}</h1><div class="sub">${ls[0]?ls[0].sieges+' '+t('seats')+' · ':''}${nl(ls.length)} · ${fmt(c.c)} ${t('cands')}</div><div class="mini"><svg id="cmap"></svg></div><div class="acts"><a class="btn p" href="#" onclick="return false">${t('share')}</a><a class="btn s" href="mailto:${esc(ME.email)}?subject=MaListe237%20-%20${encodeURIComponent(nice(c.n))}">${t('report')}</a></div>`;
+  svgMap($('cmap'),x=>x.id===id?'#CE1126':x.d===c.d&&x.r===c.r?'#9fd0bd':'#e4e9e6');
+  const dset=new Set(G.communes.filter(x=>x.d===c.d&&x.r===c.r).map(x=>x.id));$('cmap')._fit=()=>zoomTo($('cmap'),dset,.08);$('cmap')._fit();
+  $('cMain').innerHTML=(ls.length===1?`<div class="solo">${t('solo')}</div>`:'')+(ls.length===0?`<div class="solo">${t('empty')}</div>`:'')+`<div class="grid">${ls.map((x,i)=>`<article class="card${ls.length<=2&&i===0?' open':''}"><button class="ch"><span class="pb">${plogo(x.parti)}</span><span><span class="t">${esc(pname(x.parti))}</span><br><span class="s">${P[x.parti]?.nom?esc(x.parti)+' · ':''}<b>${esc(x.candidats[0])}</b></span></span><span class="pl">${ls.length<=2&&i===0?'−':'+'}</span></button><div class="names">${x.candidats.map((n,j)=>`<div class="nmr${j===0?' head':''}"><span class="rk">${j+1}</span><span class="av" style="background:${hue(n)}">${esc(ini(n))}</span><span>${esc(n)}</span>${j===0?`<span class="tag">${t('head')}</span>`:''}</div>`).join('')}<div class="src">${t('src')} ${x.pages[0]}</div></div></article>`).join('')}</div>`;
+  $('cMain').querySelectorAll('.ch').forEach(b=>b.onclick=()=>{const a=b.closest('.card');a.classList.toggle('open');b.querySelector('.pl').textContent=a.classList.contains('open')?'−':'+'});
+}
+function parti(s){
+  const hasL=!!legP[s],hasM=M.some(x=>x.parti===s);
+  if(E==='l'&&hasL||!hasM)return partiLeg(s);
+  const ls=M.filter(x=>x.parti===s);const ids=new Set(ls.map(x=>x.region+'|'+x.commune.toUpperCase()));
+  $('pAside').innerHTML=`<div class="crumb"><a href="#accueil">${L==='fr'?'Cameroun':'Cameroon'}</a> › <a href="#partis">${t('parties')}</a></div><div style="display:flex;gap:14px;align-items:center;margin-top:10px"><span class="pb lg">${plogo(s)}</span><div><h1 class="big" style="font-size:30px">${esc(s)}</h1><div class="sub">${esc(P[s]?.nom||t('nameTbc'))}</div></div></div><div class="kpi"><div><b>${ids.size}</b><span>${t('communes').toLowerCase()}</span></div><div><b>${fmt(ls.reduce((a,x)=>a+x.candidats.length,0))}</b><span>${t('cands')}</span></div><div><b>${new Set(ls.map(x=>x.region)).size}</b><span>${t('regions')}</span></div></div><div class="mini" style="aspect-ratio:2/3"><svg id="pmap"></svg></div>`;
+  svgMap($('pmap'),x=>ids.has(x.id)?'#007A5E':'#e4e9e6');$('pmap')._fit=()=>$('pmap').setAttribute('viewBox',`0 0 ${G.w} ${G.h}`);
+  const rows=ls.slice().sort((a,b)=>a.region.localeCompare(b.region)||a.commune.localeCompare(b.commune));
+  $('pMain').innerHTML=`<h2 style="font-size:24px;margin-bottom:10px">${t('itsLists')} (${ls.length})</h2><div style="overflow-x:auto"><table class="tbl"><thead><tr><th>${t('commune')}</th><th>${t('region')}</th><th>${t('head')}</th><th class="r">${t('seats')}</th></tr></thead><tbody>${rows.map(x=>`<tr><td><a href="#commune-${slug(x.region+'|'+x.commune.toUpperCase())}">${esc(nice(x.commune))}</a></td><td>${esc(RN()[x.region])}</td><td>${esc(x.candidats[0])}</td><td class="r">${x.sieges}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function partiLeg(s){
+  const ls=LG.filter(x=>x.parti===s);const ids=new Set(ls.map(x=>x.departement));
+  $('pAside').innerHTML=`<div class="crumb"><a href="#legislatives">${L==='fr'?'Cameroun':'Cameroon'}</a> › <a href="#partis">${t('parties')}</a></div><div style="display:flex;gap:14px;align-items:center;margin-top:10px"><span class="pb lg">${plogo(s)}</span><div><h1 class="big" style="font-size:30px">${esc(s)}</h1><div class="sub">${esc(P[s]?.nom||t('nameTbc'))}</div></div></div><div class="kpi"><div><b>${ls.length}</b><span>${t('circs')}</span></div><div><b>${fmt(ls.reduce((a,x)=>a+x.candidats.length,0))}</b><span>${t('cands')}</span></div><div><b>${new Set(ls.map(x=>x.region)).size}</b><span>${t('regions')}</span></div></div><div class="mini" style="aspect-ratio:2/3"><svg id="pmap"></svg></div>`;
+  svgMap($('pmap'),x=>ids.has(x.id)?'#007A5E':'#e4e9e6',true);$('pmap')._fit=()=>$('pmap').setAttribute('viewBox',`0 0 ${G.w} ${G.h}`);
+  const rows=ls.slice().sort((a,b)=>a.region.localeCompare(b.region)||a.circonscription.localeCompare(b.circonscription));
+  $('pMain').innerHTML=`<h2 style="font-size:24px;margin-bottom:10px">${t('itsLists')} (${ls.length})</h2>${ls.length?'':`<div class="solo">${t('noLeg')}</div>`}<div style="overflow-x:auto"><table class="tbl"><thead><tr><th>${cap(t('circ1'))}</th><th>${t('region')}</th><th>${t('titul')}</th><th class="r">${t('seats')}</th></tr></thead><tbody>${rows.map(x=>`<tr><td><a href="#dep-${slug(x.departement)}">${esc(nice(x.circonscription))}</a></td><td>${esc(RN()[x.region])}</td><td>${esc(x.candidats[0].t)}</td><td class="r">${x.sieges}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function partisView(){
+  const all=[...new Set([...Object.keys(parties),...Object.keys(legP)])].sort((a,b)=>a.localeCompare(b,'fr'));
+  $('plw').innerHTML=`<div class="pl-h"><div><h1>${t('allParties')}</h1><div class="sub">${all.length} ${t('plSub')}</div></div><input class="pl-f" id="plf" type="search" placeholder="${t('filter')}" aria-label="${t('filter')}"></div><div class="pl-g" id="plg">${all.map(k=>{const m=parties[k]||0,l=legP[k]||0;const nz=(k+' '+(P[k]?.nom||'')).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();return `<a href="#parti-${slug(k)}" data-k="${esc(nz)}"><span class="pb">${plogo(k)}</span><span><b>${esc(k)}</b>${P[k]?.nom?`<span class="n">${esc(P[k].nom)}</span>`:''}<small>${[m?`${m} ${m>1?t('inMuni'):t('commune').toLowerCase()}`:'',l?`${l} ${l>1?t('inLeg'):t('circ1')}`:''].filter(Boolean).join(' · ')}</small></span></a>`}).join('')}</div>`;
+  $('plf').oninput=e=>{const q=e.target.value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().trim();$('plg').querySelectorAll('a').forEach(a=>a.style.display=!q||a.dataset.k.includes(q)?'':'none')};
+}
+const ic={m:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',p:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>',l:'<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z"/></svg>',f:'<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>'};
+function about(){
+  $('ab').innerHTML=`<div class="me"><img src="${esc(ME.photo)}" alt="${esc(ME.name)}"><div><h1>${esc(ME.name)}</h1><p>${t('role')}</p></div></div><p class="txt">${t('bio')}</p><div><div class="h3">${t('contact')}</div><div class="ct"><a href="mailto:${esc(ME.email)}">${ic.m}<span style="all:unset">${esc(ME.email)}<small>${t('write')}</small></span></a><a href="tel:${esc(ME.telHref)}">${ic.p}<span style="all:unset">${esc(ME.tel)}<small>${t('call')}</small></span></a><a href="${esc(ME.linkedin)}" target="_blank" rel="noopener">${ic.l}<span style="all:unset">LinkedIn<small>linkedin.com/in/hassanndam</small></span></a>${ME.facebook?`<a href="${esc(ME.facebook)}" target="_blank" rel="noopener">${ic.f}<span style="all:unset">Facebook<small>facebook.com/ndam.njoya</small></span></a>`:`<span>${ic.f}${t('fbSoon')}</span>`}</div></div><div class="neu"><h2>${t('neuT')}</h2><ul>${t('neu').map(x=>`<li>${x}</li>`).join('')}</ul><p class="foot" style="margin:10px 0 0">${t('upd')}</p></div>`;
+}
+const views=['home','commune','dep','parti','partis','apropos'];let curV='home',curE=null;
+function route(){
+  const h=location.hash.slice(1);let v='home';
+  if(h.startsWith('commune-')&&cSlug[h.slice(8)]){v='commune';E='m'}else if(h.startsWith('dep-')&&dSlug[h.slice(4)]){v='dep';E='l'}else if(h.startsWith('parti-')&&pSlug[h.slice(6)])v='parti';else if(h==='a-propos')v='apropos';else if(h==='partis')v='partis';else E=h==='legislatives'?'l':'m';
+  if(E!==curE){curE=E;region=null;staticText()}
+  curV=v;views.forEach(x=>$(x).classList.toggle('on',x===v));
+  if(v==='home')home();if(v==='commune')commune(cSlug[h.slice(8)]);if(v==='dep')dep(dSlug[h.slice(4)]);if(v==='parti')parti(pSlug[h.slice(6)]);if(v==='apropos')about();if(v==='partis')partisView();
+  document.querySelectorAll('.nav a[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===v||a.dataset.v==='partis'&&v==='parti'));
+  document.querySelectorAll('.lk,.pbtn').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h||a.getAttribute('href')==='#partis'&&v==='parti'));
+  $('res').classList.remove('on');document.querySelector('main').scrollTop=0;
+  seo(v,h);
+}
+const SITE_T=document.title,SITE_D=document.querySelector('meta[name=description]').content;
+function meta(title,desc){
+  const t2=title?`${title} | MaListe237`:(L==='fr'?SITE_T:'2027 elections in Cameroon: every list and candidate | MaListe237');
+  const d2=desc||(L==='fr'?SITE_D:'Map and directory of the 858 municipal and 330 legislative lists for the 7 February 2027 elections in Cameroon: find your council, a party or a candidate. Source: ELECAM.');
+  document.title=t2;
+  for(const [sel,v] of [['meta[name=description]',d2],['meta[property="og:title"]',t2],['meta[property="og:description"]',d2],['meta[name="twitter:title"]',t2],['meta[name="twitter:description"]',d2]]){const m=document.querySelector(sel);if(m)m.content=v}
+}
+function seo(v,h){
+  const fr=L==='fr',yr=fr?'2027':'2027';
+  if(v==='commune'){const c=cIdx[cSlug[h.slice(8)]],ls=byC[c.id]||[],ps=[...new Set(ls.map(x=>x.parti))].sort();
+    return meta(fr?`${nice(c.n)} : ${nl(ls.length)} aux municipales ${yr}`:`${nice(c.n)}: ${nl(ls.length)} in the ${yr} municipal elections`,
+      fr?`Les ${nl(ls.length)} et ${fmt(c.c)} candidats de ${nice(c.n)} (${RN()[c.r]}, ${nice(c.d)}) aux municipales du 7 février 2027${ps.length?' : '+ps.join(', '):''}. Têtes de liste et colistiers, source ELECAM.`:`The ${nl(ls.length)} and ${fmt(c.c)} candidates of ${nice(c.n)} (${RN()[c.r]}) for the 7 February 2027 municipal elections${ps.length?': '+ps.join(', '):''}. Source: ELECAM.`)}
+  if(v==='dep'){const id=dSlug[h.slice(4)],ls=byD[id]||[],cs=[...new Set(ls.map(x=>x.circonscription))];
+    return meta(fr?`${nice(id)} : ${nl(ls.length)} aux législatives ${yr}`:`${nice(id)}: ${nl(ls.length)} in the ${yr} legislative elections`,
+      fr?`Candidats titulaires et suppléants des ${nl(ls.length)} du département ${nice(id)} (${RN()[dIdx[id].r]}) aux législatives du 7 février 2027 : ${cs.map(nice).join(', ')}. Source ELECAM.`:`Candidates and substitutes of the ${nl(ls.length)} in ${nice(id)} (${RN()[dIdx[id].r]}) for the 7 February 2027 legislative elections. Source: ELECAM.`)}
+  if(v==='parti'){const k=pSlug[h.slice(6)],m=parties[k]||0,l=legP[k]||0,n=P[k]?.nom;
+    return meta(`${k}${n?' ('+n+')':''} : ${fr?'listes et candidats 2027':'2027 lists and candidates'}`,
+      fr?`${n||k} : ${m?m+' communes aux municipales':''}${m&&l?' et ':''}${l?l+' listes aux législatives':''} du 7 février 2027 au Cameroun. Carte de présence, têtes de liste, candidats.`:`${n||k}: ${m?m+' councils in the municipal':''}${m&&l?' and ':''}${l?l+' lists in the legislative':''} elections of 7 February 2027 in Cameroon.`)}
+  if(v==='partis')return meta(fr?'Tous les partis politiques en lice en 2027':'All political parties running in 2027',fr?'Les 94 partis politiques en lice aux municipales et législatives du 7 février 2027 au Cameroun, par ordre alphabétique, avec leurs logos et leur présence.':'The 94 political parties running in the 7 February 2027 municipal and legislative elections in Cameroon, in alphabetical order.');
+  if(v==='apropos')return meta(fr?'À propos de MaListe237':'About MaListe237',fr?'MaListe237 est un site indépendant, non affilié à ELECAM ni à aucun parti, créé par Hassan Ndam Njoya, ingénieur développeur d’applications.':'MaListe237 is an independent site, not affiliated with ELECAM or any party, created by Hassan Ndam Njoya.');
+  if(E==='l')return meta(fr?'Législatives du 7 février 2027 au Cameroun : listes et candidats':'7 February 2027 legislative elections in Cameroon: lists and candidates',fr?'Les 330 listes et candidats aux législatives du 7 février 2027 au Cameroun, par département et circonscription : 180 sièges, titulaires et suppléants. Source ELECAM.':'The 330 lists for the 7 February 2027 legislative elections in Cameroon, by division and constituency: 180 seats. Source: ELECAM.');
+  meta();
+}
+function search(q){
+  const nz=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase();q=nz(q.trim());
+  if(q.length<2){$('res').classList.remove('on');return}
+  if(E==='l'){
+    const cc={};LG.forEach(x=>{const k=x.departement+'|'+x.circonscription;if(nz(x.circonscription).includes(q)||nz(x.departement).includes(q))(cc[k]??={d:x.departement,c:x.circonscription,r:x.region,n:0}).n++});
+    const cl=Object.values(cc).slice(0,6);
+    const ps=Object.keys(legP).filter(p=>nz(p).includes(q)||nz(P[p]?.nom||'').includes(q)).slice(0,4);
+    const ns=[];if(q.length>=3)for(const x of LG){for(const n of x.candidats){if(ns.length>=8)break;if(nz(n.t).includes(q))ns.push([n.t,x]);else if(n.s&&nz(n.s).includes(q))ns.push([n.s,x,1])}if(ns.length>=8)break}
+    $('res').innerHTML=(cl.length?`<h4>${cap(t('circs'))}</h4>`+cl.map(c=>`<a href="#dep-${slug(c.d)}">${esc(nice(c.c))}<small>${esc(RN()[c.r])} · ${nl(c.n)}</small></a>`).join(''):'')+(ps.length?`<h4>${t('parties')}</h4>`+ps.map(p=>`<a href="#parti-${slug(p)}"><span class="pb" style="width:28px;height:28px;font-size:8px">${plogo(p)}</span>${esc(p)}<small>${legP[p]}</small></a>`).join(''):'')+(ns.length?`<h4>${t('candidates')}</h4>`+ns.map(([n,x,sp])=>`<a href="#dep-${slug(x.departement)}"><span class="av" style="background:${hue(n)}">${esc(ini(n))}</span>${esc(n)}<small>${sp?t('supp')+' · ':''}${esc(x.parti)} · ${esc(nice(x.circonscription))}</small></a>`).join(''):'')||`<h4>${t('noRes')}</h4>`;
+    $('res').classList.add('on');return}
+  const cs=G.communes.filter(c=>nz(c.n).includes(q)).slice(0,6);
+  const ps=Object.keys(parties).filter(p=>p.includes(q)||nz(P[p]?.nom||'').includes(q)).slice(0,4);
+  const ns=[];if(q.length>=3)for(const x of M){for(let i=0;i<x.candidats.length&&ns.length<8;i++)if(x.candidats[i].includes(q))ns.push([x.candidats[i],x,i]);if(ns.length>=8)break}
+  $('res').innerHTML=(cs.length?`<h4>${t('communes')}</h4>`+cs.map(c=>`<a href="#commune-${slug(c.id)}">${esc(nice(c.n))}<small>${esc(RN()[c.r])} · ${nl(c.l)}</small></a>`).join(''):'')+(ps.length?`<h4>${t('parties')}</h4>`+ps.map(p=>`<a href="#parti-${slug(p)}"><span class="pb" style="width:28px;height:28px;font-size:8px">${plogo(p)}</span>${esc(p)}<small>${parties[p]}</small></a>`).join(''):'')+(ns.length?`<h4>${t('candidates')}</h4>`+ns.map(([n,x,i])=>`<a href="#commune-${slug(x.region+'|'+x.commune.toUpperCase())}"><span class="av" style="background:${hue(n)}">${esc(ini(n))}</span>${esc(n)}<small>${esc(x.parti)} · ${esc(nice(x.commune))}</small></a>`).join(''):'')||`<h4>${t('noRes')}</h4>`;
+  $('res').classList.add('on');
+}
+staticText();
+async function start(){
+  const [g,m,p,lg]=await Promise.all([fetch('../assets/carte/cameroun.json').then(r=>r.json()),fetch('../data/municipales-2027.json').then(r=>r.json()),fetch('../data/partis.json').then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('../data/legislatives-2027.json').then(r=>r.ok?r.json():[]).catch(()=>[])]);
+  G=g;M=m;P=p;LG=lg;
+  G.depts.forEach(d=>{dIdx[d.id]=d;dSlug[slug(d.id)]=d.id});LG.forEach(x=>{(byD[x.departement]??=[]).push(x);legP[x.parti]=(legP[x.parti]||0)+1;pSlug[slug(x.parti)]=x.parti});
+  G.communes.forEach(c=>{cIdx[c.id]=c;cSlug[slug(c.id)]=c.id});
+  M.forEach(x=>(byC[x.region+'|'+x.commune.toUpperCase()]??=[]).push(x));
+  const pc={};M.forEach(x=>(pc[x.parti]??=new Set()).add(x.region+'|'+x.commune));for(const k in pc){parties[k]=pc[k].size;pSlug[slug(k)]=k}
+  const tip=$('tip');
+  $('map').addEventListener('mousemove',e=>{const p=e.target.closest('.cm');if(!p){tip.style.display='none';return}const r=$('mapw').getBoundingClientRect();if($('map')._dep){const id=p.dataset.id,xs=byD[id]||[],n=new Set(xs.map(x=>x.circonscription)).size;tip.innerHTML=`<b>${esc(nice(id))}</b>${xs.length?`${nl(xs.length)}${n>1?' · '+n+' '+t('circs'):''}`:t('none')}`}else{const c=cIdx[p.dataset.id];tip.innerHTML=`<b>${esc(nice(c.n))}</b>${c.l?`${nl(c.l)} · ${fmt(c.c)} ${t('cands')}`:t('none')}`}tip.style.display='block';tip.style.left=Math.min(e.clientX-r.left+14,r.width-200)+'px';tip.style.top=(e.clientY-r.top+14)+'px'});
+  $('map').addEventListener('mouseleave',()=>tip.style.display='none');
+  $('zoomb').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(b){region=b.dataset.r||null;home()}});
+  $('q').addEventListener('input',e=>search(e.target.value));
+  $('lang').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;L=b.dataset.l;try{localStorage.setItem('ml237-lang',L)}catch(_){}staticText();route();if($('q').value)search($('q').value)});
+  document.addEventListener('click',e=>{if(!e.target.closest('.sea'))$('res').classList.remove('on')});
+  document.querySelector('.nav a[data-f="q"]').addEventListener('click',()=>setTimeout(()=>$('q').focus(),0));
+  window.addEventListener('hashchange',route);
+  staticText();route();$('load').classList.add('off');
+  const q0=new URLSearchParams(location.search).get('q');if(q0){$('q').value=q0;search(q0);$('q').focus()}
+}
+start().catch(e=>{$('load').textContent='Erreur de chargement / Loading error';console.error(e)});
+}
+</script>
+</body>
+</html>

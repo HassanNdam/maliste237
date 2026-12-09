@@ -1,0 +1,460 @@
+{
+ "RDPC": {
+  "nom": "Rassemblement démocratique du peuple camerounais",
+  "logo": "RDPC.png",
+  "confiance": "haute",
+  "source_logo": "https://fr.wikipedia.org/wiki/Fichier:RDPC_Cameroun_Logo.jpg"
+ },
+ "MRC": {
+  "nom": "Mouvement pour la renaissance du Cameroun",
+  "logo": "MRC.png",
+  "confiance": "haute",
+  "source_logo": "https://fr.wikipedia.org/wiki/Fichier:MRC_Parti_Cameroun_logo.jpg"
+ },
+ "UNDP": {
+  "nom": "Union nationale pour la démocratie et le progrès",
+  "logo": "UNDP.png",
+  "confiance": "haute",
+  "source_logo": "https://fr.wikipedia.org/wiki/Fichier:UNDP_Cameroun_logo.jpg"
+ },
+ "PCRN": {
+  "nom": "Parti camerounais pour la réconciliation nationale",
+  "logo": "PCRN.png",
+  "confiance": "haute",
+  "source_logo": "https://en.wikipedia.org/wiki/File:Logo_of_the_Cameroonian_Party_for_National_Reconciliation.png",
+  "notes": "logo de la section France, à remplacer"
+ },
+ "SDF": {
+  "nom": "Social Democratic Front (Front social démocrate)",
+  "logo": "SDF.png",
+  "confiance": "haute",
+  "source_logo": "https://en.wikipedia.org/wiki/File:Logo_of_the_Social_Democratic_Front_(Cameroon).svg"
+ },
+ "ACC": {
+  "nom": "All Cameroonian Congress",
+  "logo": "ACC.png",
+  "confiance": "moyenne",
+  "source_logo": "Facebook, page « All Cameroonian Congress —ACC »"
+ },
+ "UDC": {
+  "nom": "Union démocratique du Cameroun",
+  "logo": "UDC.png",
+  "confiance": "haute",
+  "source_logo": "https://www.udc-cdu.cm/"
+ },
+ "PURS": {
+  "nom": "Peuple uni pour la rénovation sociale",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "MDR": {
+  "nom": "Mouvement pour la défense de la République",
+  "logo": "MDR.png",
+  "confiance": "haute",
+  "source_logo": "Facebook, page « Mouvement Démocratique pour la Défense de la République -MDR- »"
+ },
+ "RP": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "ANDP": {
+  "nom": "Alliance nationale pour la démocratie et le progrès",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "MDC": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "FDC": {
+  "nom": "Front des démocrates camerounais",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "MP3": {
+  "nom": "Mouvement patriotique pour la prospérité du peuple",
+  "logo": "MP3.png",
+  "confiance": "haute",
+  "source_logo": "https://commons.wikimedia.org/wiki/File:Logo_mouvement_patriotique_pour_la_prosp%C3%A9rit%C3%A9_du_peuple.png"
+ },
+ "MPC": {
+  "nom": "Mouvement populaire pour le changement",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "PSG": {
+  "nom": "Pacte social pour la gouvernance",
+  "logo": "PSG.png",
+  "confiance": "moyenne",
+  "source_logo": "Facebook, page « Pacte Social pour la Gouvernance - PSG »"
+ },
+ "UPC": {
+  "nom": "Union des populations du Cameroun",
+  "logo": "UPC.png",
+  "confiance": "haute",
+  "source_logo": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Union_of_the_Peoples_of_Cameroon.svg"
+ },
+ "UMS": {
+  "nom": "Union des mouvements socialistes",
+  "logo": "UMS.png",
+  "confiance": "haute",
+  "source_logo": "Facebook, page « UMS - Union des Mouvements Socialistes Officiel »"
+ },
+ "FC": {
+  "nom": "Front camerounais",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "PADDEC": {
+  "nom": "Patriotes démocrates pour le développement du Cameroun",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "JOUVENCE-JCP": {
+  "nom": "Jouvence – Jeunesse camerounaise en politique",
+  "logo": "JOUVENCE-JCP.png",
+  "confiance": "basse",
+  "source_logo": "https://www.facebook.com/jouvencejcpofficiel"
+ },
+ "UPP": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "MFP": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "PS": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "UNIVERS": {
+  "nom": "Univers",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "PDC": {
+  "nom": "Parti des démocrates camerounais",
+  "logo": "PDC.png",
+  "confiance": "haute",
+  "source_logo": "https://commons.wikimedia.org/wiki/File:Parti_des_Democrates_du_Cameroun.png"
+ },
+ "URA": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "ACTION": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "RDI": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "MRN": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "MDP": {
+  "nom": "Mouvement pour la Démocratie et le Progrès",
+  "logo": "MDP.png",
+  "confiance": "moyenne",
+  "source_logo": "Facebook, page « MDP Cameroun Officiel »",
+  "notes": "capture recadrée de la photo de profil, à remplacer par un fichier net"
+ },
+ "NMP": {
+  "nom": "Nouveau Mouvement Populaire",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "RCPU": {
+  "nom": "Révolution Camerounaise du Peuple Uni",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "OMP": {
+  "nom": "Organisation du Mouvement Patriotique",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "PRAC": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "UR": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "FORDAC": {
+  "nom": "Forces Démocratiques pour l'Action et le Changement",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "PAP": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "UDP": {
+  "nom": "United Democratic Party",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "BRIC": {
+  "nom": "Bloc pour la Reconstruction et l'Indépendance économique du Cameroun",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "MCNC": {
+  "nom": "Mouvement Citoyen National Camerounais",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "KUMZSE": {
+  "nom": "Rassemblement démocratique du peuple sans frontières (RDPF-Kumzse)",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "ADD": {
+  "nom": "Alliance pour la Démocratie et le Développement",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "PPC": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "ARN": {
+  "nom": "Action pour le Redressement National",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "PAL": {
+  "nom": "Parti de l'Alliance Libérale",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "PPSN": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "PRP": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "AFP": {
+  "nom": "Alliance des Forces Progressistes",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "FFR": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "FDP": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "RDDR": {
+  "nom": "Rassemblement Démocratique pour la Défense de la République",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "CRC": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "APAR": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "CPRSR": {
+  "nom": "Cameroon Party for Peace, Reconciliation, Stability and Reconstruction",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "MANIDEM": {
+  "nom": "Mouvement Africain pour la Nouvelle Indépendance et la Démocratie",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "LESDREAMERS": {
+  "nom": "Dreamers",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "LL": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "PEUPLE": {
+  "nom": "Parti Essentiellement Unifié pour la Liberté d'Expression",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "UPK": {
+  "nom": "Union des Progressistes KARTS",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "MPCC": {
+  "nom": "Mouvement Patriotique pour le Changement du Cameroun",
+  "logo": "MPCC.png",
+  "confiance": "haute",
+  "source_logo": "https://mpcc.be/wp-content/uploads/2023/05/LOGO-MPCC-1000-x600.jpg"
+ },
+ "RPRC": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "RUNC": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "ANC": {
+  "nom": "Alliance Nationale Camerounaise",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "URDR": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "DL": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "PEC": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "MCD": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "PNDC": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "FCC": {
+  "nom": "Front pour le Changement du Cameroun",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "PVDC": {
+  "nom": "Parti Vert pour la Démocratie au Cameroun",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "MNC": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "PCPRSR": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ },
+ "PRINCE": {
+  "nom": "Parti du Renforcement de l'Intégration Nationale pour un Cameroun Émergent",
+  "logo": null,
+  "confiance": "haute",
+  "source_logo": null
+ },
+ "USDP": {
+  "nom": "Union Sociale Démocrate pour le Progrès",
+  "logo": null,
+  "confiance": "moyenne",
+  "source_logo": null
+ },
+ "APF": {
+  "nom": null,
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
+ }
+}

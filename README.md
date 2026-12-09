@@ -1,0 +1,52 @@
+# MaListe237
+
+Carte et annuaire **indépendants et bilingues (FR / EN)** des listes candidates aux élections **municipales et législatives du 7 février 2027 au Cameroun**.
+
+- 858 listes municipales, 359 communes, 26 204 candidats
+- 330 listes législatives, 85 circonscriptions, 180 sièges
+- Carte des 360 communes, recherche par commune, parti ou candidat, page par parti
+
+Site **non affilié à ELECAM ni à aucun parti**. Partis et listes toujours par ordre alphabétique, chaque liste renvoie à sa page dans la résolution officielle.
+
+## Lancer en local
+
+```bash
+python -m http.server 8765
+# puis http://127.0.0.1:8765/maquettes/app.html
+```
+
+Site statique (HTML, CSS, JavaScript sans framework, JSON), pensé pour la 3G et un hébergement mutualisé.
+
+## Arborescence
+
+| Dossier | Contenu |
+|---|---|
+| `maquettes/app.html` | L'application (carte, communes, départements, partis, à propos) |
+| `proposition.html` | Proposition et vitrine des maquettes |
+| `data/` | `municipales-2027.json`, `legislatives-2027.json`, `partis.json`, sources de transcription |
+| `assets/carte/` | Carte SVG des communes (geoBoundaries) |
+| `assets/partis/` | Logos des partis (160 × 160) |
+| `branding/` | Logo, favicons, image de partage, `tokens.css`, générateurs |
+| `outils/` | Scripts de construction des données et de la carte |
+
+## Git Flow
+
+| Branche | Rôle |
+|---|---|
+| `main` | Production : ce qui est en ligne. Uniquement par fusion de `release/*` ou `hotfix/*`, avec une étiquette `vX.Y.Z` |
+| `develop` | Intégration : base de tout nouveau travail |
+| `feature/<sujet>` | Une fonctionnalité, partie de `develop`, fusionnée dans `develop` |
+| `release/<X.Y.Z>` | Préparation d'une mise en ligne, fusionnée dans `main` et `develop` |
+| `hotfix/<X.Y.Z>` | Correction urgente en production, partie de `main`, fusionnée dans `main` et `develop` |
+
+Messages de commit : `feat:`, `fix:`, `data:`, `docs:`, `style:`, `chore:`.
+
+## Sources et licences
+
+- Listes : résolutions ELECAM du 8 décembre 2026 (municipales, et n° 018 pour les législatives)
+- Contours : [geoBoundaries](https://www.geoboundaries.org/) CMR (ADM1 CC BY 3.0, ADM2 CC BY 4.0, ADM3 ODbL 1.0)
+- Polices : Parkinsans et Onest (SIL OFL)
+
+## Auteur
+
+Hassan Ndam Njoya, ingénieur développeur d'applications · [LinkedIn](https://www.linkedin.com/in/hassanndam/)

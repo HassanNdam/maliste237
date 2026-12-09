@@ -1,0 +1,40 @@
+/* MaListe237 — jetons de design
+   Polices : Parkinsans (titres, logo) + Onest (texte), Google Fonts, licence SIL OFL.
+   Vert et rouge passent 4,5:1 sur blanc ; le jaune ne porte jamais de texte blanc. */
+:root{
+  /* Marque */
+  --ml-vert:#007A5E;        /* dominant : repère, liens, boutons principaux */
+  --ml-vert-fonce:#005F49;  /* survol, bandeaux */
+  --ml-vert-nuit:#2FB58E;   /* vert sur fond sombre */
+  --ml-rouge:#CE1126;       /* action forte, compte à rebours, erreurs */
+  --ml-jaune:#FCD116;       /* tête de liste, mise en avant ; texte encre dessus */
+  /* Neutres */
+  --ml-encre:#121614;
+  --ml-gris-700:#56605B;
+  --ml-gris-500:#8A948F;
+  --ml-gris-200:#DFE5E2;
+  --ml-gris-50:#F4F7F5;
+  --ml-blanc:#FFFFFF;
+  --ml-nuit:#0C1310;
+  /* États */
+  --ml-succes:#007A5E;
+  --ml-erreur:#B00E20;
+  /* Typographie */
+  --ml-police-titre:"Parkinsans",system-ui,sans-serif;
+  --ml-police-texte:"Onest",system-ui,sans-serif;
+  --ml-t-h1:clamp(32px,4.4vw,48px);
+  --ml-t-h2:clamp(24px,2.8vw,32px);
+  --ml-t-h3:20px;
+  --ml-t-corps:17px;
+  --ml-t-petit:14px;
+  --ml-t-etiquette:13px;
+  /* Formes */
+  --ml-arrondi-s:6px;
+  --ml-arrondi:10px;
+  --ml-arrondi-l:16px;
+  --ml-ombre:0 1px 2px rgba(18,22,20,.06),0 6px 20px rgba(18,22,20,.08);
+  /* Espacements */
+  --ml-e1:4px;--ml-e2:8px;--ml-e3:12px;--ml-e4:16px;--ml-e5:24px;--ml-e6:32px;--ml-e7:48px;
+  /* Mouvement */
+  --ml-duree:180ms;
+}

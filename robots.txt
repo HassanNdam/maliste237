@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Sitemap: https://<domaine>/sitemap.xml   (à activer quand le domaine est choisi)

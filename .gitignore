@@ -1,0 +1,15 @@
+# Sources officielles volumineuses (à télécharger sur le portail ELECAM)
+*.pdf
+# Téléchargements bruts non vérifiés des logos
+assets/partis/raw/
+# Fichiers de travail
+_*.html
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.vscode/
+.idea/
