@@ -13,3 +13,6 @@ desktop.ini
 .env
 .vscode/
 .idea/
+
+# Paquets de mise en ligne (générés par outils/preparer_mise_en_ligne.py)
+mise-en-ligne/*/
