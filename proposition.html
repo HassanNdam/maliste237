@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MaListe237 proposition</title>
 <meta name="claude:search" content="Proposition et maquettes mobiles d'une plateforme web légère qui recense les listes et candidats des élections municipales et législatives du Cameroun du 7 février 2027. On y lit l'analyse des résolutions officielles, le nom proposé, l'architecture statique pour hébergement mutualisé et le planning de mise en ligne. Maquettes interactives ordinateur et téléphone : carte des communes, page commune et page parti, plus le logo et la favicon.">
@@ -163,10 +164,10 @@ footer{font-size:13px;color:var(--mute)}
 <div class="show">
 <div class="tabs" id="tabs"><button class="on" data-h="accueil">Accueil et carte</button><button data-h="commune-littoral-douala-i">Une commune : Douala I</button><button data-h="parti-undp">Un parti : UNDP</button><button data-h="a-propos">À propos</button></div>
 <div class="stage">
-<figure><figcaption>Ordinateur, 1280 px</figcaption><div class="pcw"><div class="bar3"><i></i><i></i><i></i><span>maliste237.com</span></div><div class="vp" data-w="1280" data-h="800"><iframe title="Maquette ordinateur" src="maquettes/app.html#accueil" width="1280" height="800"></iframe></div></div></figure>
-<figure class="mobf"><figcaption>Téléphone, 390 px</figcaption><div class="phw"><div class="vp" data-w="390" data-h="800"><iframe title="Maquette téléphone" src="maquettes/app.html#accueil" width="390" height="800"></iframe></div></div></figure>
+<figure><figcaption>Ordinateur, 1280 px</figcaption><div class="pcw"><div class="bar3"><i></i><i></i><i></i><span>maliste237.fr</span></div><div class="vp" data-w="1280" data-h="800"><iframe title="Maquette ordinateur" src="index.html#accueil" width="1280" height="800"></iframe></div></div></figure>
+<figure class="mobf"><figcaption>Téléphone, 390 px</figcaption><div class="phw"><div class="vp" data-w="390" data-h="800"><iframe title="Maquette téléphone" src="index.html#accueil" width="390" height="800"></iframe></div></div></figure>
 </div>
-<p class="open">Maquettes vivantes, en français et en anglais (bouton FR / EN) : touchez une commune, cherchez un nom, ouvrez une liste. <a href="maquettes/app.html" target="_blank" rel="noopener">Ouvrir la maquette en grand</a></p>
+<p class="open">Maquettes vivantes, en français et en anglais (bouton FR / EN) : touchez une commune, cherchez un nom, ouvrez une liste. <a href="index.html" target="_blank" rel="noopener">Ouvrir la maquette en grand</a></p>
 </div>
 </div>
 </header>
@@ -176,7 +177,7 @@ footer{font-size:13px;color:var(--mute)}
 <div>
 <h2>Ce que contiennent les documents</h2>
 <p>La résolution municipale (1 005 pages) est un vrai PDF texte. Je l'ai déjà convertie : <b>858 listes, 360 communes, 76 partis, 26 204 candidats</b>, chaque liste avec son nombre exact de sièges, sans une seule incohérence entre sièges et noms. Le fichier est dans <code>data/municipales-2027.json</code>, avec pour chaque liste le numéro de page d'origine.</p>
-<p>La résolution législative (71 pages) est un <b>scan pivoté à 90°</b>, sans texte : 85 partis, 419 listes, avec titulaires et suppléants par circonscription. Il faut la transcrire (OCR puis relecture). C'est la seule partie qui ne sera pas prête demain matin.</p>
+<p>La résolution législative (71 pages) est un scan pivoté à 90°, sans texte. Elle est <b>transcrite</b> : 330 listes de 66 partis, 85 circonscriptions, 180 sièges, 719 titulaires avec leurs suppléants. L'article 1 annonce 419 listes, mais les tableaux n'en contiennent que 330.</p>
 <div class="note"><b>Ce que les chiffres montrent déjà.</b> Dans 108 communes sur 360, une seule liste se présente (106 fois le RDPC, une fois le SDF, une fois le BRIC) : l'élection y est jouée d'avance. À l'inverse, Douala I compte 11 listes. Le RDPC est présent dans 358 communes, le MRC dans 79, l'UNDP dans 61. Ce genre de constat, présenté sans commentaire, fera partager le site.</div>
 </div>
 <div>
@@ -205,7 +206,7 @@ footer{font-size:13px;color:var(--mute)}
 <h2>Ce qui sort, et quand</h2>
 <ul class="steps">
 <li><time>Demain</time><span><b>Municipales complètes, en français et en anglais.</b> Recherche instantanée (commune, nom, parti), <b>carte des 360 communes</b> avec zoom par région, page par commune avec toutes les listes dépliables, page par parti avec sa présence, avatars aux initiales, partage WhatsApp, page À propos, source citée sur chaque liste.</span></li>
-<li><time>J+2</time><span><b>Législatives.</b> 419 listes, titulaires et suppléants, reliées aux communes de la circonscription. Antennes ELECAM (adresses du portail).</span></li>
+<li><time>Fait</time><span><b>Législatives.</b> 330 listes, titulaires et suppléants, carte par département, pages département et parti.</span></li>
 <li><time>J+5</time><span>Logos des partis restants, nom complet de chaque parti vérifié, formulaire « Proposer une photo / signaler une erreur ».</span></li>
 <li><time>Ensuite</time><span>Photos validées, « Autour de moi » par géolocalisation, page résultats le soir du 7 février.</span></li>
 </ul>
@@ -279,7 +280,7 @@ footer{font-size:13px;color:var(--mute)}
 <div>
 <h2>À décider avant de coder</h2>
 <ol class="q">
-<li><b>Le domaine.</b> maliste237.com, .cm ou .net : à réserver aujourd'hui chez ton hébergeur.</li>
+<li><b>Le domaine.</b> maliste237.fr, .cm ou .net : à réserver aujourd'hui chez ton hébergeur.</li>
 <li><b>Ton hébergeur mutualisé.</b> OVH, o2switch, Hostinger, IONOS : pour le .htaccess et l'accès FTP ou SSH.</li>
 
 <li><b>Les sigles douteux.</b> PAP, PPC et FDP désignent chacun deux partis légalisés ; une vingtaine de petits sigles restent sans nom complet. On affiche le sigle seul en attendant ?</li>
@@ -295,12 +296,12 @@ footer{font-size:13px;color:var(--mute)}
 const R={"ADAMAOUA":[21,63,15,1857],"CENTRE":[70,141,22,4035],"EST":[33,53,10,1405],"EXTRÊME-NORD":[47,135,18,4377],"LITTORAL":[34,122,31,3950],"NORD":[21,68,16,2306],"NORD-OUEST":[35,69,9,2159],"OUEST":[40,117,21,3547],"SUD":[29,40,8,1068],"SUD-OUEST":[30,50,9,1500]};
 const fmt=n=>n.toLocaleString('fr-FR');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('nums').innerHTML=[[26204,'candidats aux municipales'],[858,'listes municipales'],[360,'communes'],[419,'listes législatives'],[85,'partis aux législatives'],[60,'jours avant le vote']].map(([n,l])=>`<div><b>${fmt(n)}</b><span>${l}</span></div>`).join('');
+document.getElementById('nums').innerHTML=[[26204,'candidats aux municipales'],[858,'listes municipales'],[360,'communes'],[330,'listes législatives'],[180,'sièges de députés'],[60,'jours avant le vote']].map(([n,l])=>`<div><b>${fmt(n)}</b><span>${l}</span></div>`).join('');
 const pos={"EXTRÊME-NORD":'Extrême-Nord',"NORD":'Nord',"NORD-OUEST":'Nord-Ouest',"OUEST":'Ouest',"ADAMAOUA":'Adamaoua',"SUD-OUEST":'Sud-Ouest',"LITTORAL":'Littoral',"CENTRE":'Centre',"EST":'Est',"SUD":'Sud'};
 document.getElementById('rt').innerHTML=Object.entries(R).sort((a,b)=>b[1][3]-a[1][3]).map(([k,v])=>`<tr><td>${esc(pos[k])}</td><td class="r">${v[0]}</td><td class="r">${v[1]}</td><td class="r">${v[2]}</td><td class="r">${fmt(v[3])}</td></tr>`).join('');
 const fit=()=>document.querySelectorAll('.vp').forEach(v=>{const f=v.querySelector('iframe'),k=v.clientWidth/+v.dataset.w;f.style.transform=`scale(${k})`;v.style.height=(+v.dataset.h*k)+'px'});
 const ro=new ResizeObserver(fit);document.querySelectorAll('.vp').forEach(v=>ro.observe(v));fit();
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.vp iframe').forEach(f=>{try{f.contentWindow.location.hash=b.dataset.h}catch(_){f.src='maquettes/app.html#'+b.dataset.h}})});
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.vp iframe').forEach(f=>{try{f.contentWindow.location.hash=b.dataset.h}catch(_){f.src='index.html#'+b.dataset.h}})});
 }
 </script>
 </body>
