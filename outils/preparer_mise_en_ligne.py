@@ -35,6 +35,21 @@ def taille(n):
     return f'{n / 1024:.0f} Ko' if n < 1024 * 1024 else f'{n / 1024 / 1024:.1f} Mo'
 
 
+def supprimer(chemin):
+    """Supprime un dossier, en réessayant (OneDrive ou l'Explorateur peuvent le verrouiller un instant)."""
+    import stat, time
+    def forcer(fn, p, _):
+        os.chmod(p, stat.S_IWRITE)
+        fn(p)
+    for _ in range(5):
+        try:
+            shutil.rmtree(chemin, onerror=forcer)
+            return True
+        except OSError:
+            time.sleep(1)
+    return not os.path.exists(chemin)
+
+
 def main():
     now = datetime.datetime.now()
     commit = git('rev-parse', '--short', 'HEAD') or 'sans-git'
@@ -46,8 +61,10 @@ def main():
     for ancien in os.listdir(base) if os.path.isdir(base) else []:
         p = os.path.join(base, ancien)
         if os.path.isdir(p) and re.match(r'\d{4}-\d{2}-\d{2}_\d{2}h\d{2}_', ancien):
-            shutil.rmtree(p)
-            print(f'Ancien paquet supprimé : {ancien}')
+            if supprimer(p):
+                print(f'Ancien paquet supprimé : {ancien}')
+            else:
+                print(f'Impossible de supprimer {ancien} (fichier ouvert ou synchro OneDrive) : à effacer à la main.')
     dest = os.path.join(base, nom)
     site = os.path.join(dest, 'site')
     os.makedirs(site)
