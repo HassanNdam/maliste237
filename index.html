@@ -333,7 +333,7 @@ const t=k=>T[L][k];const RN=()=>RNs[L];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>n.toLocaleString(L==='fr'?'fr-FR':'en-GB');
-const nice=s=>s.toLowerCase().replace(/(^|[\s-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()).replace(/\b(Ii|Iii|Iv|Vi|Vii)\b/g,m=>m.toUpperCase()).replace(/\bEt\b/g,'et');
+const nice=s=>s.toLowerCase().replace(/(^|[\s-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()).replace(/\b(Ii|Iii|Iv|Vi|Vii)\b/g,m=>m.toUpperCase()).replace(/\bEt\b/g,'et').replace(/\bYaounde\b/g,'Yaoundé');
 const slug=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const pal=['#4b5d8a','#8a5a3c','#2f7a6b','#7a4b7d','#9a6b1f','#3d6e9c','#6b7a2f','#9c4646'];
 const hue=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return pal[h%pal.length]};
@@ -569,19 +569,28 @@ function seo(v,h){
   if(E==='l')return meta(fr?'Législatives du 7 février 2027 au Cameroun : listes et candidats':'7 February 2027 legislative elections in Cameroon: lists and candidates',fr?'Les 330 listes et candidats aux législatives du 7 février 2027 au Cameroun, par département et circonscription : 180 sièges, titulaires et suppléants. Source ELECAM.':'The 330 lists for the 7 February 2027 legislative elections in Cameroon, by division and constituency: 180 seats. Source: ELECAM.');
   meta();
 }
+// Recherche tolérante : accents, « Yaoundé 1 », « Yaoundé 1er », « Douala 3e » -> numéros romains
+const ROM=['','I','II','III','IV','V','VI','VII','VIII','IX','X'];
+function qnorm(q){
+  return q.trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase()
+    .replace(/[\s-]+/g,' ')
+    .replace(/\b(10|[1-9])\s*(ER|ERE|E|EME|ÈME)?\b/g,(m,n)=>ROM[+n]);
+}
+// Noms de ville -> département, pour les législatives (circonscriptions)
+const VILLE_DEP={YAOUNDE:'MFOUNDI',DOUALA:'WOURI'};
 let srT;
 function search(q){
   clearTimeout(srT);if(q.trim().length>=3)srT=setTimeout(()=>ga('search',{search_term:q.trim().toLowerCase(),election:E==='l'?'legislatives':'municipales'}),1500);
-  const nz=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase();q=nz(q.trim());
+  const nz=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase();q=qnorm(q);
   if(q.length<2){$('res').classList.remove('on');return}
   if(E==='l'){
-    const cc={};LG.forEach(x=>{const k=x.departement+'|'+x.circonscription;if(nz(x.circonscription).includes(q)||nz(x.departement).includes(q))(cc[k]??={d:x.departement,c:x.circonscription,r:x.region,n:0}).n++});
+    const cc={};LG.forEach(x=>{const k=x.departement+'|'+x.circonscription;if(nz(x.circonscription).includes(q)||nz(x.departement).includes(q)||Object.entries(VILLE_DEP).some(([v,d])=>q.startsWith(v)&&nz(x.departement)===d))(cc[k]??={d:x.departement,c:x.circonscription,r:x.region,n:0}).n++});
     const cl=Object.values(cc).slice(0,6);
     const ps=Object.keys(legP).filter(p=>nz(p).includes(q)||nz(P[p]?.nom||'').includes(q)).slice(0,4);
     const ns=[];if(q.length>=3)for(const x of LG){for(const n of x.candidats){if(ns.length>=8)break;if(nz(n.t).includes(q))ns.push([n.t,x]);else if(n.s&&nz(n.s).includes(q))ns.push([n.s,x,1])}if(ns.length>=8)break}
     $('res').innerHTML=(cl.length?`<h4>${cap(t('circs'))}</h4>`+cl.map(c=>`<a href="#dep-${slug(c.d)}">${esc(nice(c.c))}<small>${esc(RN()[c.r])} · ${nl(c.n)}</small></a>`).join(''):'')+(ps.length?`<h4>${t('parties')}</h4>`+ps.map(p=>`<a href="#parti-${slug(p)}"><span class="pb" style="width:28px;height:28px;font-size:8px">${plogo(p)}</span>${esc(p)}<small>${legP[p]}</small></a>`).join(''):'')+(ns.length?`<h4>${t('candidates')}</h4>`+ns.map(([n,x,sp])=>`<a href="#dep-${slug(x.departement)}"><span class="av" style="background:${hue(n)}">${esc(ini(n))}</span>${esc(n)}<small>${sp?t('supp')+' · ':''}${esc(x.parti)} · ${esc(nice(x.circonscription))}</small></a>`).join(''):'')||`<h4>${t('noRes')}</h4>`;
     $('res').classList.add('on');return}
-  const cs=G.communes.filter(c=>nz(c.n).includes(q)).slice(0,6);
+  const cs=G.communes.filter(c=>nz(c.n).includes(q)).sort((a,b)=>(nz(b.n)===q)-(nz(a.n)===q)||(nz(a.n).startsWith(q)?0:1)-(nz(b.n).startsWith(q)?0:1)||a.n.localeCompare(b.n)).slice(0,10);
   const ps=Object.keys(parties).filter(p=>p.includes(q)||nz(P[p]?.nom||'').includes(q)).slice(0,4);
   const ns=[];if(q.length>=3)for(const x of M){for(let i=0;i<x.candidats.length&&ns.length<8;i++)if(x.candidats[i].includes(q))ns.push([x.candidats[i],x,i]);if(ns.length>=8)break}
   $('res').innerHTML=(cs.length?`<h4>${t('communes')}</h4>`+cs.map(c=>`<a href="#commune-${slug(c.id)}">${esc(nice(c.n))}<small>${esc(RN()[c.r])} · ${nl(c.l)}</small></a>`).join(''):'')+(ps.length?`<h4>${t('parties')}</h4>`+ps.map(p=>`<a href="#parti-${slug(p)}"><span class="pb" style="width:28px;height:28px;font-size:8px">${plogo(p)}</span>${esc(p)}<small>${parties[p]}</small></a>`).join(''):'')+(ns.length?`<h4>${t('candidates')}</h4>`+ns.map(([n,x,i])=>`<a href="#commune-${slug(x.region+'|'+x.commune.toUpperCase())}"><span class="av" style="background:${hue(n)}">${esc(ini(n))}</span>${esc(n)}<small>${esc(x.parti)} · ${esc(nice(x.commune))}</small></a>`).join(''):'')||`<h4>${t('noRes')}</h4>`;
