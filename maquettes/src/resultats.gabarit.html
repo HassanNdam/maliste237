@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>MaListe237 · Maquettes des résultats</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="__FAVICON__">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Parkinsans:wght@600;700&display=swap">
+<style>
+/* Maquettes des écrans de résultats MaListe237.
+   Résultats FICTIFS, partis anonymisés (Parti A…F) : une capture ne doit jamais passer pour un vrai résultat.
+   Données réelles : contours des communes, nombre de listes par commune, sièges par commune. */
+:root {
+  --accent: #007A5E; --accent-fonce: #005F49; --accent-pale: #E3F2EC; --accent-texte: #007A5E;
+  --jaune: #FCD116; --rouge: #CE1126;
+  --encre: #121614; --gris: #56605B; --gris-c: #8A948F; --ligne: #DFE5E2;
+  --fond: #F4F7F5; --surface: #FFFFFF; --surface-2: #F4F7F5;
+  /* Partis : ordre fixe, attribué une fois pour l'élection (validé daltonisme, voir Charte) */
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #6a4ce2; --autre: #A7B0AB;
+  --q1: #D7EDE5; --q2: #A6D8C5; --q3: #66B99D; --q4: #2A9675; --q5: #005F49;          /* séquentiel vert */
+  --b1: #cce3fd; --b2: #84b9f3; --b3: #338ced; --b4: #1b64be; --b5: #0e3d7e;          /* séquentiel bleu (score d'un parti) */
+  --e1: #2A302D; --e2: #5E6762; --e3: #939C97; --e4: #C3CAC6; --e5: #E6EAE8;          /* écart : foncé = serré */
+  --attente: #E9EDEB; --attente-l: #CFD6D2; --absent: #EEF1EF;
+  --ombre: 0 1px 2px rgb(18 22 20 / .06), 0 6px 20px rgb(18 22 20 / .08);
+  --atelier: #0C1310; --atelier-texte: #E6EEEA;
+  --titre: "Parkinsans", system-ui, sans-serif; --texte: "Onest", system-ui, sans-serif;
+  --t: 180ms cubic-bezier(.2,.7,.3,1);
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --accent-pale: #12342A; --accent-texte: #2FB58E;
+  --encre: #EAF0EC; --gris: #A3AFA9; --gris-c: #7D8A84; --ligne: #26332D;
+  --fond: #0C1310; --surface: #141D19; --surface-2: #1A2520;
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #9887ef; --autre: #5D6863;
+  --q1: #1B3A30; --q2: #1E5C48; --q3: #1F7D60; --q4: #26A37C; --q5: #7FE0BD;
+  --b1: #16304f; --b2: #1b4f8a; --b3: #2370cd; --b4: #519ced; --b5: #b6d5f8;
+  --e1: #F1F4F2; --e2: #B9C2BD; --e3: #7F8A84; --e4: #4A544F; --e5: #2A332E;
+  --attente: #1C2722; --attente-l: #2C3832; --absent: #18211D;
+  --ombre: 0 1px 2px rgb(0 0 0 / .3), 0 12px 30px -12px rgb(0 0 0 / .6); --atelier: #050807; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --accent-pale: #12342A; --accent-texte: #2FB58E;
+  --encre: #EAF0EC; --gris: #A3AFA9; --gris-c: #7D8A84; --ligne: #26332D;
+  --fond: #0C1310; --surface: #141D19; --surface-2: #1A2520;
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #9887ef; --autre: #5D6863;
+  --q1: #1B3A30; --q2: #1E5C48; --q3: #1F7D60; --q4: #26A37C; --q5: #7FE0BD;
+  --b1: #16304f; --b2: #1b4f8a; --b3: #2370cd; --b4: #519ced; --b5: #b6d5f8;
+  --e1: #F1F4F2; --e2: #B9C2BD; --e3: #7F8A84; --e4: #4A544F; --e5: #2A332E;
+  --attente: #1C2722; --attente-l: #2C3832; --absent: #18211D;
+  --ombre: 0 1px 2px rgb(0 0 0 / .3), 0 12px 30px -12px rgb(0 0 0 / .6); --atelier: #050807; color-scheme: dark }
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0 }
+html, body { height: 100%; margin: 0; padding: 0 }
+body { background: var(--fond); color: var(--encre); font: 400 17px/1.55 var(--texte); overflow: hidden; -webkit-font-smoothing: antialiased }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--atelier) }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0 }
+h1, h2, h3 { font-family: var(--titre); margin: 0; text-wrap: balance; letter-spacing: -.02em; line-height: 1.1 }
+p { margin: 0 }
+:focus-visible { outline: 3px solid var(--accent-texte); outline-offset: 3px; border-radius: 6px }
+.num { font-variant-numeric: tabular-nums }
+
+/* ---------- Atelier ---------- */
+.racine { height: 100%; display: flex; flex-direction: column }
+.atelier { background: var(--atelier); color: var(--atelier-texte); display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-block: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+.atelier .marque { font: 600 15px/1 var(--titre) }
+.atelier .marque small { font: 500 12px/1 var(--texte); opacity: .65; margin-left: 8px }
+.atelier .esp { flex: 1 }
+.atelier select { font: 500 14px/1 var(--texte); color: var(--atelier-texte); background: rgb(255 255 255 / .08); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; height: 36px; padding: 0 14px; max-width: 220px }
+.atelier select option { color: #121614; background: #fff }
+.segment { display: flex; background: rgb(255 255 255 / .08); border-radius: 999px; padding: 3px; gap: 2px }
+.segment button { font: 600 13px/1 var(--texte); color: var(--atelier-texte); opacity: .7; height: 30px; padding: 0 14px; border-radius: 999px }
+.segment button[aria-pressed="true"] { background: #fff; color: #121614; opacity: 1 }
+@media (max-width: 760px) { .atelier .seg-appareil, .atelier .marque small { display: none } }
+.scene { flex: 1; min-height: 0; position: relative; overflow: hidden }
+.scene.mode-mobile { display: grid; place-items: center; padding: 20px; overflow: auto }
+.telephone { width: 390px; height: min(844px, calc(100dvh - 110px)); min-height: 560px; border-radius: 46px; padding: 10px; background: #0B0F0D; box-shadow: 0 30px 60px -20px rgb(18 22 20 / .45) }
+.telephone > .vp { border-radius: 36px; height: 100% }
+.scene.mode-desktop > .vp, .scene.mode-natif > .vp { height: 100%; width: 100% }
+.scene.mode-doc { overflow: auto }
+.vp { container: vp / inline-size; background: var(--fond); overflow: auto; position: relative; isolation: isolate }
+.telephone .vp .tete { padding-top: 40px }
+
+/* ---------- Composants ---------- */
+.btn { font: 600 16px/1 var(--texte); border-radius: 12px; padding: 0 22px; height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 1.5px solid transparent; transition: background var(--t), border-color var(--t) }
+.btn svg { width: 20px; height: 20px; flex: none }
+.btn-p { background: var(--accent); color: #fff } .btn-p:hover { background: var(--accent-fonce) }
+.btn-s { background: var(--surface); color: var(--encre); border-color: var(--ligne) } .btn-s:hover { border-color: var(--encre) }
+.btn-sm { height: 44px; font-size: 15px; padding: 0 16px }
+.btn-rond { width: 48px; height: 48px; border-radius: 12px; display: inline-grid; place-items: center; background: var(--surface-2); border: 1.5px solid var(--ligne); flex: none }
+.btn-rond svg { width: 22px; height: 22px }
+.carte { background: var(--surface); border: 1px solid var(--ligne); border-radius: 16px; padding: 22px }
+.carte > h2, .bloc > h2 { font-size: 22px; margin-bottom: 4px }
+.carte .sous, .bloc .sous { color: var(--gris); font-size: 15px; margin-bottom: 16px }
+.lien { color: var(--accent-texte); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer }
+.toast { position: absolute; left: 50%; bottom: 84px; translate: -50% 0; background: var(--encre); color: var(--fond); padding: 12px 18px; border-radius: 12px; font: 600 15px/1.3 var(--texte); z-index: 30; max-width: 90%; text-align: center }
+.note { color: var(--gris); font-size: 14px; line-height: 1.5 }
+
+/* Puces d'état : toujours icône + texte */
+.etat { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 11px; border-radius: 8px; font: 600 14px/1 var(--texte); white-space: nowrap }
+.etat svg { width: 16px; height: 16px }
+.etat.officiel { background: var(--accent); color: #fff }
+.etat.provisoire { background: var(--jaune); color: #121614 }
+.etat.attente { background: var(--surface-2); color: var(--gris); border: 1px solid var(--ligne) }
+.etat.fictif { background: var(--encre); color: var(--fond) }
+.etat.reel { background: var(--accent-pale); color: var(--accent-texte) }
+
+/* Pastille et sigle de parti */
+.pastille { display: inline-block; width: 12px; height: 12px; border-radius: 3px; flex: none }
+.sigle { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 14px; color: #fff; font: 700 26px/1 var(--titre); flex: none }
+
+/* Chiffres clés : texte sous un trait fin */
+.kpis { display: grid; gap: 18px 22px; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+@container vp (min-width: 900px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)) } }
+.kpi { border-top: 2px solid var(--ligne); padding-top: 10px; display: grid; gap: 2px }
+.kpi b { font: 700 clamp(26px, 3.4cqi, 34px)/1.05 var(--titre); letter-spacing: -.02em; font-variant-numeric: tabular-nums }
+.kpi b small { font-size: .55em; color: var(--gris); font-weight: 600 }
+.kpi span { color: var(--gris); font-size: 14.5px; line-height: 1.35 }
+
+/* Barres horizontales */
+.barres { display: grid; gap: 10px }
+.barre { display: grid; grid-template-columns: 112px minmax(0, 1fr) auto; align-items: center; gap: 12px }
+.b-nom { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 15.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.b-piste { height: 22px; display: block; position: relative }
+.b-piste > span { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 0 4px 4px 0; min-width: 3px }
+.b-val { font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right }
+.b-val small { color: var(--gris); margin-left: 6px }
+.b-seuil { position: absolute; top: -4px; bottom: -4px; border-left: 2px dashed var(--gris-c) }
+
+/* Tableaux */
+.tbl { width: 100%; border-collapse: collapse; font-size: 15.5px }
+.tbl th { text-align: left; font: 600 13.5px/1.2 var(--texte); color: var(--gris); padding: 0 10px 10px; border-bottom: 1px solid var(--ligne) }
+.tbl td { padding: 12px 10px; border-bottom: 1px solid var(--ligne); font-variant-numeric: tabular-nums; vertical-align: middle }
+.tbl tr[data-a] { cursor: pointer } .tbl tr[data-a]:hover td { background: var(--surface-2) }
+.tbl .r { text-align: right }
+.tbl .tete-p { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; white-space: nowrap }
+.ord { display: none }
+@container vp (min-width: 900px) { .ord { display: table-cell } }
+.mini-barre { display: inline-block; width: 64px; height: 8px; background: var(--surface-2); border-radius: 4px; vertical-align: middle; margin-right: 8px; overflow: hidden }
+.mini-barre i { display: block; height: 100% }
+
+/* Carte du Cameroun */
+.carte-w { position: relative }
+.carte-w svg.map { display: block; width: 100%; height: auto; max-height: 640px }
+.cm { stroke: var(--surface); stroke-width: .6; vector-effect: non-scaling-stroke; cursor: pointer; transition: opacity var(--t) }
+.cm:hover { opacity: .75 }
+.cm.hl { stroke: var(--encre); stroke-width: 2.5 }
+.rg { fill: none; stroke: var(--encre); stroke-width: 1.1; vector-effect: non-scaling-stroke; pointer-events: none; stroke-linejoin: round; opacity: .55 }
+.tip { position: absolute; z-index: 4; pointer-events: none; background: var(--encre); color: var(--fond); border-radius: 10px; padding: 9px 12px; font-size: 14px; line-height: 1.4; max-width: 260px; box-shadow: var(--ombre) }
+.tip b { display: block; font-size: 15px }
+.modes { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px }
+.modes button { height: 40px; padding: 0 14px; border-radius: 10px; font: 600 14.5px/1 var(--texte); color: var(--gris); background: var(--surface-2); border: 1px solid var(--ligne) }
+.modes button[aria-pressed="true"] { background: var(--encre); color: var(--fond); border-color: var(--encre) }
+.legende { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; font-size: 14px; color: var(--gris); align-items: center }
+.legende span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap }
+.legende .rampe { display: inline-flex; gap: 2px }
+.legende .rampe i { width: 26px; height: 12px; border-radius: 2px }
+
+/* ---------- Coquille de l'appli (reprend l'en-tête du site actuel) ---------- */
+.app { min-height: 100%; display: flex; flex-direction: column }
+.tete { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--ligne) }
+.tete-l { display: flex; align-items: center; gap: 14px; padding: 10px 16px }
+.logo { color: var(--encre); display: block; flex: none; cursor: pointer }
+.logo svg { height: 24px; width: auto; display: block }
+.rech { display: none; flex: 1; max-width: 420px; position: relative }
+.rech input { width: 100%; height: 46px; border: 1.5px solid var(--ligne); border-radius: 10px; padding: 0 14px 0 42px; font: 500 16px var(--texte); background: var(--surface-2); color: var(--encre) }
+.rech svg { position: absolute; left: 13px; top: 13px; width: 20px; height: 20px; color: var(--gris-c) }
+.choix-scrutin { display: flex; gap: 4px; border: 2px solid var(--accent); border-radius: 12px; padding: 3px; flex: none }
+.choix-scrutin button { height: 38px; padding: 0 14px; border-radius: 9px; font: 700 15px/1 var(--titre); color: var(--accent-texte) }
+.choix-scrutin button.on { background: var(--accent); color: #fff }
+.liens { display: none; gap: 4px; margin-left: auto }
+.liens button { height: 44px; padding: 0 12px; font: 600 15px/1 var(--texte); color: var(--gris); border-radius: 10px }
+.liens button.on { color: var(--encre); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 8px }
+.langue { display: flex; border: 1.5px solid var(--ligne); border-radius: 9px; overflow: hidden; flex: none }
+.langue span { font: 700 13px/1 var(--texte); padding: 9px 9px; color: var(--gris) }
+.langue span.on { background: var(--encre); color: var(--fond) }
+@container vp (max-width: 380px) { .tbl { font-size: 14.5px } .tbl td, .tbl th { padding-inline: 5px } .carte { padding: 18px 14px } .tete-l { gap: 8px } .logo svg { height: 20px } .langue span { padding: 9px 6px } .btn-rond.btn-recherche { width: 44px; height: 44px } }
+.tete-m { display: flex; padding: 0 16px 10px }
+.tete-m .choix-scrutin { flex: 1 } .tete-m .choix-scrutin button { flex: 1 }
+.tete-l .choix-scrutin { display: none }
+.droite { margin-left: auto; display: flex; gap: 10px; align-items: center }
+.bande { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 16px; background: var(--surface-2); border-bottom: 1px solid var(--ligne); font-size: 14.5px; color: var(--gris) }
+.avance { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: var(--encre); font-variant-numeric: tabular-nums }
+.avance .piste { width: 120px; height: 8px; border-radius: 4px; background: var(--ligne); overflow: hidden }
+.avance .piste i { display: block; height: 100%; background: var(--accent) }
+.principal { flex: 1 }
+.contenu { padding: 22px 16px 32px; display: grid; gap: 22px; max-width: 1240px; margin: 0 auto; width: 100% }
+.onglets { position: sticky; bottom: 0; z-index: 5; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--surface); border-top: 1px solid var(--ligne); padding: 6px 4px calc(8px + env(safe-area-inset-bottom, 0px)) }
+.onglets button { display: grid; justify-items: center; gap: 4px; padding: 6px 0; min-height: 52px; font: 600 12.5px/1 var(--texte); color: var(--gris) }
+.onglets button svg { width: 24px; height: 24px }
+.onglets button.on { color: var(--accent-texte) }
+@container vp (min-width: 900px) {
+  .tete-l { padding: 12px 28px; gap: 20px } .logo svg { height: 30px }
+  .rech { display: block } .tete-l .choix-scrutin { display: flex } .tete-m { display: none }
+  .liens { display: flex } .droite { margin-left: 0 } .btn-recherche { display: none }
+  .bande { padding: 10px 28px } .contenu { padding: 32px 28px 56px; gap: 28px } .onglets { display: none }
+}
+.fil { font-size: 14.5px; color: var(--gris) }
+.fil b { color: var(--encre); font-weight: 600 }
+.fil .lien { font-weight: 500 }
+.titre-ecran { display: grid; gap: 8px }
+.titre-ecran h1 { font-size: clamp(28px, 4.2cqi, 42px) }
+.titre-ecran .meta { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; color: var(--gris); font-size: 15px }
+.deux { display: grid; gap: 22px }
+@container vp (min-width: 900px) { .deux { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start } .deux.inv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) } }
+.pile { display: grid; gap: 22px }
+.pied-page { border-top: 1px solid var(--ligne); padding-top: 16px }
+
+/* Entonnoir inscrits → votants → exprimés */
+.entonnoir { display: grid; gap: 12px }
+.ent { display: grid; gap: 5px }
+.ent .l { display: flex; justify-content: space-between; gap: 10px; font-size: 15px }
+.ent .l b { font-variant-numeric: tabular-nums }
+.ent .p { height: 14px; border-radius: 0 4px 4px 0; background: var(--q3) }
+.ent:first-child .p { background: var(--ligne) }
+
+/* Sièges en carrés */
+.gaufre { display: grid; grid-template-columns: repeat(16, 1fr); gap: 3px; max-width: 420px }
+.gaufre i { aspect-ratio: 1; border-radius: 3px }
+.voix-sieges { display: grid; gap: 6px; margin-top: 14px; font-size: 15.5px }
+
+/* Élus */
+.elus { display: grid; gap: 18px }
+.elus-p h3 { font: 600 17px/1.2 var(--titre); display: flex; align-items: center; gap: 8px; margin-bottom: 8px }
+.elus-p ol { margin: 0; padding-left: 1.6em; columns: 1; column-gap: 28px; font-size: 15.5px }
+@container vp (min-width: 600px) { .elus-p ol { columns: 2 } }
+@container vp (min-width: 900px) { .elus-p ol { columns: 3 } }
+.elus-p li { padding: 3px 0; break-inside: avoid }
+.elus-p li.tl::marker { color: var(--encre); font-weight: 700 }
+.elus-p li.tl { font-weight: 600 }
+.tl-tag { display: inline-block; background: var(--jaune); color: #121614; font-size: 12px; font-weight: 700; padding: 2px 6px; border-radius: 4px; margin-left: 6px; vertical-align: 1px }
+
+/* Hémicycle */
+.hemi { display: block; width: 100%; max-width: 560px; margin: 0 auto }
+.hemi-leg { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; font-size: 15px; margin-top: 8px }
+.hemi-leg span { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap }
+.hemi-leg b { font-variant-numeric: tabular-nums }
+
+/* Haltères voix / sièges */
+.halteres { display: grid; gap: 14px }
+.halt { display: grid; grid-template-columns: 116px minmax(0, 1fr) 112px; gap: 12px; align-items: center }
+.halt .ax { position: relative; height: 22px }
+.halt .ax::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--ligne) }
+.halt .lien-h { position: absolute; top: 50%; height: 3px; translate: 0 -50%; border-radius: 2px; opacity: .45 }
+.halt .pt { position: absolute; top: 50%; width: 14px; height: 14px; border-radius: 50%; translate: -50% -50%; box-shadow: 0 0 0 2px var(--surface) }
+.halt .pt.v { background: var(--surface); border: 3px solid currentColor }
+.halt .val { font-size: 14.5px; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap }
+.halt-leg { display: flex; gap: 18px; font-size: 14px; color: var(--gris); margin-bottom: 12px; flex-wrap: wrap }
+.halt-leg span { display: inline-flex; align-items: center; gap: 7px }
+.halt-leg i { width: 12px; height: 12px; border-radius: 50%; background: var(--encre) }
+.halt-leg i.v { background: transparent; border: 2.5px solid var(--encre) }
+
+/* Histogramme vertical */
+.histo { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; align-items: end; height: 200px; padding-top: 22px }
+.histo .col { display: grid; justify-items: center; align-items: end; height: 100%; grid-template-rows: auto 1fr }
+.histo .col b { font-size: 13.5px; font-variant-numeric: tabular-nums; align-self: end; margin-bottom: 4px }
+.histo .col i { width: 100%; max-width: 46px; border-radius: 4px 4px 0 0; background: var(--q4); align-self: end }
+.histo .col.fort i { background: var(--encre) }
+.histo-ax { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; border-top: 1px solid var(--ligne); padding-top: 6px; font-size: 13.5px; color: var(--gris); text-align: center }
+.choix { display: inline-flex; gap: 4px; background: var(--surface-2); border: 1px solid var(--ligne); border-radius: 12px; padding: 3px; margin-bottom: 10px; flex-wrap: wrap }
+.choix button { height: 40px; padding: 0 14px; border-radius: 9px; font: 600 14.5px/1 var(--texte); color: var(--gris) }
+.choix button[aria-pressed="true"] { background: var(--surface); color: var(--encre); box-shadow: var(--ombre) }
+
+/* ---------- Documents : charte et planche ---------- */
+.doc { max-width: 1240px; margin: 0 auto; padding-block: 36px 72px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); display: grid; gap: 40px }
+.doc h1 { font: 700 clamp(2.2rem, 5vw, 3.2rem)/1.05 var(--titre) }
+.doc > p { color: var(--gris); max-width: 70ch; margin-top: -24px }
+.doc h2 { font: 700 1.5rem/1.2 var(--titre); margin-bottom: 16px }
+.ecrans { display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 560px), 1fr)) }
+.ecran-carte { cursor: pointer; background: var(--surface); border: 1px solid var(--ligne); border-radius: 18px; padding: 18px; display: grid; gap: 14px; min-width: 0 }
+.ecran-carte:hover { border-color: var(--accent) }
+.ecran-carte h3 { font: 600 1.1rem/1.2 var(--titre) }
+.vignettes { display: flex; gap: 14px; align-items: flex-end; overflow: hidden }
+.vign { position: relative; overflow: hidden; flex: none; border-radius: 12px; border: 1px solid var(--ligne); pointer-events: none }
+.vign.m { width: 156px; height: 338px; border-radius: 20px; border: 4px solid #0B0F0D }
+.vign.d { width: 360px; height: 225px }
+.vign > .vp { position: absolute; top: 0; left: 0; transform-origin: 0 0; overflow: hidden }
+.vign.m > .vp { width: 390px; height: 844px; scale: .38 }
+.vign.d > .vp { width: 1280px; height: 800px; scale: .28125 }
+@media (max-width: 640px) { .vign.d { display: none } }
+.palette { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) }
+.nuance { border-radius: 14px; overflow: hidden; border: 1px solid var(--ligne); background: var(--surface) }
+.nuance i { display: block; height: 72px }
+.nuance div { padding: 10px 12px; display: grid; font-size: 14.5px }
+.rangee { display: flex; flex-wrap: wrap; gap: 10px; align-items: center }
+.regles-liste { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 75ch }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } }
+</style>
+
+<div class="racine">
+  <header class="atelier">
+    <div class="marque">MaListe237<small>Maquettes des résultats · chiffres fictifs</small></div>
+    <span class="esp"></span>
+    <select id="choix-ecran" aria-label="Écran"></select>
+    <div class="segment" role="group" aria-label="Thème">
+      <button data-a="theme" data-v="light" id="btn-clair">Clair</button><button data-a="theme" data-v="dark" id="btn-sombre">Sombre</button>
+    </div>
+    <div class="segment seg-appareil" role="group" aria-label="Appareil">
+      <button data-a="appareil" data-v="mobile" id="btn-mobile">Mobile</button><button data-a="appareil" data-v="desktop" id="btn-desktop">Ordinateur</button>
+    </div>
+  </header>
+  <main class="scene" id="scene"></main>
+</div>
+
+<script>
+/* ===== Données : géographie réelle, résultats fictifs ===== */
+const D = __DATA__;
+const LOGO = `__LOGO__`;
+const REG = { "ADAMAOUA": "Adamaoua", "CENTRE": "Centre", "EST": "Est", "EXTRÊME-NORD": "Extrême-Nord", "LITTORAL": "Littoral", "NORD": "Nord", "NORD-OUEST": "Nord-Ouest", "OUEST": "Ouest", "SUD": "Sud", "SUD-OUEST": "Sud-Ouest" };
+const P = { A: { n: 'Parti A', v: '--s1' }, B: { n: 'Parti B', v: '--s2' }, C: { n: 'Parti C', v: '--s3' }, D: { n: 'Parti D', v: '--s4' }, E: { n: 'Parti E', v: '--s5' }, F: { n: 'Parti F', v: '--s6' }, Z: { n: 'Autres listes', v: '--autre' } };
+const ORDRE = ['A', 'B', 'C', 'D', 'E', 'F', 'Z'];
+const pk = k => k[0] === 'Z' ? 'Z' : k;
+const coul = k => `var(${P[pk(k)].v})`;
+const coulCarte = k => ['A', 'B', 'C'].includes(pk(k)) ? coul(k) : 'var(--autre)';   // carte : 3 couleurs + « autres »
+const fmt = n => Math.round(n).toLocaleString('fr-FR');
+const pct = (x, d = 1) => (x * 100).toFixed(d).replace('.', ',') + ' %';
+const nice = s => /[a-zà-ÿ]/.test(s) ? s : s.toLowerCase().replace(/(^|[\s\-'’])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/-Et-/g, '-et-').replace(/\b(Ii|Iii|Iv|Vi|Vii)\b/g, x => x.toUpperCase());
+
+function rngf(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const R = rngf(237);
+const AUTRES = [['B', .35], ['C', .25], ['D', .18], ['E', .12], ['F', .10]];
+function choisirAutres(k) {
+  const pool = AUTRES.slice(), out = [];
+  while (out.length < k && pool.length) { let x = R() * pool.reduce((a, p) => a + p[1], 0), i = 0; for (; i < pool.length - 1; i++) { x -= pool[i][1]; if (x <= 0) break; } out.push(pool[i][0]); pool.splice(i, 1); }
+  let z = 1; while (out.length < k) out.push('Z' + z++);
+  return out;
+}
+/* Répartition des sièges : HYPOTHÈSE À VÉRIFIER dans le code électoral.
+   Seuil 5 % ; liste à majorité absolue : moitié des sièges (arrondie au-dessus), le reste à la proportionnelle (plus forts restes). */
+function repartir(S, listes) {
+  const ex = listes.reduce((a, l) => a + l.v, 0), res = {}; listes.forEach(l => res[l.k] = 0);
+  const el = listes.filter(l => l.v / ex >= .05); if (!el.length) return res;
+  const top = el.reduce((a, b) => b.v > a.v ? b : a); let reste = S;
+  if (top.v / ex > .5) { const p = Math.ceil(S / 2); res[top.k] += p; reste = S - p; }
+  const tv = el.reduce((a, l) => a + l.v, 0), q = el.map(l => ({ k: l.k, x: reste * l.v / tv })); let pris = 0;
+  q.forEach(o => { const f = Math.floor(o.x); res[o.k] += f; pris += f; });
+  q.sort((a, b) => (b.x % 1) - (a.x % 1)).slice(0, reste - pris).forEach(o => res[o.k]++);
+  return res;
+}
+const C = D.communes.map(([n, r, d, l, s, x, y, path], i) => {
+  const id = r + '|' + n.toUpperCase(), nL = Math.max(1, l);
+  const ks = ['A', ...choisirAutres(nL - 1)];
+  const w = ks.map(k => k === 'A' ? 1.3 + R() * 2.4 : .15 + R() * 1.1); if (nL > 1 && R() < .17) w[1] += 2.2 + R() * 1.8;
+  let ins = Math.round(s * (650 + R() * 900)), part = nL === 1 ? .27 + R() * .3 : .33 + R() * .42;
+  let vot = Math.round(ins * part), nuls = Math.round(vot * (.015 + R() * .035)), ex = vot - nuls;
+  const tw = w.reduce((a, b) => a + b, 0); let listes = ks.map((k, j) => ({ k, v: Math.round(ex * w[j] / tw) }));
+  let proc = R() < .6;
+  if (id === 'ADAMAOUA|NGAOUNDAL') {   // la commune détaillée : chiffres posés à la main
+    ins = 38412; vot = 19870; nuls = 612; ex = 19258; proc = true;
+    listes = [{ k: 'A', v: 10380 }, { k: 'B', v: 5140 }, { k: 'C', v: 2890 }, { k: 'D', v: 848 }];
+  }
+  ex = listes.reduce((a, b) => a + b.v, 0); vot = ex + nuls;
+  listes.sort((a, b) => b.v - a.v);
+  const sieges = repartir(s, listes);
+  return { i, n: nice(n), id, r, d, l, s, x, y, path, ins, vot, nuls, ex, listes, sieges, proc, part: vot / ins,
+    marge: listes.length > 1 ? (listes[0].v - listes[1].v) / ex : 1, tete: listes[0].k };
+});
+const NGA = C.find(c => c.id === 'ADAMAOUA|NGAOUNDAL');
+function agg(f) {
+  const a = { n: 0, proc: 0, ins: 0, vot: 0, ex: 0, s: 0, sAttr: 0, voix: {}, sieges: {}, maj: {}, tete: {}, pres: {} };
+  C.filter(c => c.l > 0 && f(c)).forEach(c => {
+    a.n++; a.s += c.s; c.listes.forEach(l => a.pres[pk(l.k)] = (a.pres[pk(l.k)] || 0) + 1);
+    if (!c.proc) return;
+    a.proc++; a.ins += c.ins; a.vot += c.vot; a.ex += c.ex; a.sAttr += c.s;
+    c.listes.forEach(l => { const k = pk(l.k); a.voix[k] = (a.voix[k] || 0) + l.v; a.sieges[k] = (a.sieges[k] || 0) + (c.sieges[l.k] || 0); });
+    a.tete[pk(c.tete)] = (a.tete[pk(c.tete)] || 0) + 1;
+    const m = c.listes.find(l => c.sieges[l.k] > c.s / 2); if (m) a.maj[pk(m.k)] = (a.maj[pk(m.k)] || 0) + 1;
+  });
+  return a;
+}
+const NAT = agg(() => true);
+const parOrdre = o => ORDRE.filter(k => o[k]).map(k => ({ k, v: o[k] }));
+const gallagher = a => Math.sqrt(.5 * ORDRE.reduce((t, k) => t + Math.pow(100 * (a.voix[k] || 0) / a.ex - 100 * (a.sieges[k] || 0) / a.sAttr, 2), 0));
+/* Législatives : chiffres fictifs posés à la main */
+const LEG = { proc: 61, circ: 85, sieges: 180, part: .436,
+  partiel: { A: 101, B: 15, C: 7, D: 4, E: 3, F: 2 },
+  final: { A: 139, B: 19, C: 9, D: 6, E: 4, F: 3 }, voix: { A: .615, B: .172, C: .081, D: .056, E: .040, F: .036 }, prop: { A: 111, B: 31, C: 15, D: 10, E: 7, F: 6 } };
+const RL = rngf(85);
+const DEP = D.depts.map(([id, r, path]) => { const x = RL(); return { id, r, path, proc: RL() < .72, tete: x < .74 ? 'A' : x < .88 ? 'B' : x < .94 ? 'C' : 'D', marge: RL() * .6 }; });
+
+/* ===== Icônes (trait 2 px) ===== */
+const I = {
+  resultats: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  partis: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/>',
+  analyses: '<path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/>',
+  listes: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
+  loupe: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+  ok: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', horloge: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  points: '<path d="M6 12h.01M12 12h.01M18 12h.01"/>', info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+  partage: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>',
+  chevD: '<path d="M9 6l6 6-6 6"/>', chevB: '<path d="M6 9l6 6 6-6"/>',
+};
+const ic = (n, cls = '') => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
+const etat = (t, txt) => `<span class="etat ${t}">${ic({ officiel: 'ok', provisoire: 'horloge', attente: 'points', fictif: 'info', reel: 'ok' }[t])}${txt}</span>`;
+
+/* ===== État ===== */
+const CLE = 'proto-maliste237-resultats-1';
+const S = { appareil: 'desktop', theme: 'light', carte: 'tete', simu: 'actuelle', elus: false, toast: '' };
+try { Object.assign(S, JSON.parse(localStorage.getItem(CLE) || '{}')); } catch (e) {}
+const memo = () => { try { localStorage.setItem(CLE, JSON.stringify({ appareil: S.appareil, theme: S.theme })); } catch (e) {} };
+const themeEffectif = () => S.theme === 'auto' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : S.theme;
+const appliquerTheme = () => { const r = document.documentElement; if (S.theme === 'auto') delete r.dataset.theme; else r.dataset.theme = S.theme; };
+
+/* ===== Coquille ===== */
+const LIENS = [['national', 'Résultats', 'resultats'], ['parti', 'Partis', 'partis'], ['analyses', 'Analyses', 'analyses'], ['listes', 'Listes', 'listes']];
+function coquille(actif, html, o = {}) {
+  const scr = o.scrutin || 'muni';
+  const prog = scr === 'leg' ? [LEG.proc, LEG.circ, 'circonscriptions proclamées'] : [NAT.proc, NAT.n, 'communes proclamées'];
+  const choix = `<div class="choix-scrutin" role="group" aria-label="Scrutin"><button class="${scr === 'muni' ? 'on' : ''}" data-a="go" data-v="national">Municipales</button><button class="${scr === 'leg' ? 'on' : ''}" data-a="go" data-v="legislatives">Législatives</button></div>`;
+  return `<div class="app">
+ <header class="tete">
+  <div class="tete-l"><span class="logo" data-a="go" data-v="national" role="link" aria-label="MaListe237, accueil">${LOGO}</span>
+   <label class="rech">${ic('loupe')}<input type="search" placeholder="Commune, parti ou candidat" aria-label="Rechercher"></label>
+   ${choix}
+   <nav class="liens">${LIENS.map(([v, t]) => `<button class="${actif === v ? 'on' : ''}" data-a="go" data-v="${v}">${t}</button>`).join('')}</nav>
+   <div class="droite"><button class="btn-rond btn-recherche" aria-label="Rechercher">${ic('loupe')}</button><div class="langue"><span class="on">FR</span><span>EN</span></div></div>
+  </div>
+  <div class="tete-m">${choix}</div>
+ </header>
+ <div class="bande">${etat('fictif', 'Maquette · chiffres fictifs')}<span class="avance">${prog[0]} / ${prog[1]} ${prog[2]}<span class="piste"><i style="width:${prog[0] / prog[1] * 100}%"></i></span></span><span>Mis à jour le 10 févr. 2027 à 21 h 40</span></div>
+ <div class="principal"><div class="contenu">${html}
+  <p class="note pied-page">Résultats tels que proclamés par les commissions départementales de supervision (municipales) et le Conseil constitutionnel (législatives). MaListe237 est indépendant et n'est pas affilié à ELECAM.</p>
+ </div></div>
+ <nav class="onglets">${LIENS.map(([v, t, i]) => `<button class="${actif === v ? 'on' : ''}" data-a="go" data-v="${v}">${ic(i)}${t}</button>`).join('')}</nav>
+ ${S.toast ? `<div class="toast" role="status">${S.toast}</div>` : ''}
+</div>`;
+}
+
+/* ===== Composants de données ===== */
+const barres = (rows, max, val, seuil) => `<div class="barres">${rows.map(r => `<div class="barre"><span class="b-nom"><i class="pastille" style="background:${r.c || coul(r.k)}"></i>${r.t || P[pk(r.k)].n}</span><span class="b-piste"><span style="width:${r.v / max * 100}%;background:${r.c || coul(r.k)}"></span>${seuil ? `<i class="b-seuil" style="left:${seuil * 100}%"></i>` : ''}</span><span class="b-val">${val(r)}</span></div>`).join('')}</div>`;
+const rampe = (vars, a, b) => `<span>${a}</span><span class="rampe">${vars.map(v => `<i style="background:var(${v})"></i>`).join('')}</span><span>${b}</span>`;
+const pas = (x, seuils, vars) => { let i = 0; while (i < seuils.length && x >= seuils[i]) i++; return `var(${vars[i]})`; };
+const Q = ['--q1', '--q2', '--q3', '--q4', '--q5'], Bl = ['--b1', '--b2', '--b3', '--b4', '--b5'], Ec = ['--e1', '--e2', '--e3', '--e4', '--e5'];
+const HACH = `<defs><pattern id="hach" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" style="fill:var(--attente)"/><line x1="0" y1="0" x2="0" y2="7" style="stroke:var(--attente-l)" stroke-width="3"/></pattern></defs>`;
+function remplissage(c, mode, parti) {
+  if (!c.l) return 'var(--absent)';
+  if (mode === 'listes') return pas(c.l, [2, 3, 4, 6], Q);
+  if (mode === 'parti') { const l = c.listes.find(x => x.k === parti); if (!l) return 'var(--absent)'; if (!c.proc) return 'url(#hach)'; return pas(l.v / c.ex, [.2, .35, .5, .65], Bl); }
+  if (!c.proc) return 'url(#hach)';
+  if (mode === 'participation') return pas(c.part, [.4, .5, .6, .7], Q);
+  if (mode === 'ecart') return pas(c.marge, [.05, .1, .2, .4], Ec);
+  return coulCarte(c.tete);
+}
+function carteSvg({ mode = 'tete', region = null, hl = null, parti = null } = {}) {
+  let vb = '0 0 1000 1495';
+  if (region) { const [x0, y0, x1, y1] = D.bbox[region], m = 18; vb = `${x0 - m} ${y0 - m} ${x1 - x0 + 2 * m} ${y1 - y0 + 2 * m}`; }
+  const cs = C.filter(c => !region || c.r === region);
+  return `<svg class="map" viewBox="${vb}" role="img" aria-label="Carte des communes">${HACH}
+   ${cs.map(c => `<path class="cm" data-i="${c.i}" d="${c.path}" style="fill:${remplissage(c, mode, parti)}"/>`).join('')}
+   ${hl ? cs.filter(c => c.id === hl).map(c => `<path class="cm hl" data-i="${c.i}" d="${c.path}" style="fill:${remplissage(c, mode, parti)}"/>`).join('') : ''}
+   ${D.regions.filter(r => !region || r[0] === region).map(r => `<path class="rg" d="${r[1]}"/>`).join('')}</svg>`;
+}
+function legende(mode) {
+  if (mode === 'listes') return `<div class="legende">${rampe(Q, '1 liste', '6 et plus')}<span>${etat('reel', 'Donnée réelle')}</span></div>`;
+  if (mode === 'participation') return `<div class="legende">${rampe(Q, 'moins de 40 %', '70 % et plus')}${attenteLeg}</div>`;
+  if (mode === 'ecart') return `<div class="legende">${rampe(Ec, 'moins de 5 pts', 'plus de 40 pts')}<span>Foncé = élection serrée</span>${attenteLeg}</div>`;
+  if (mode === 'parti') return `<div class="legende">${rampe(Bl, 'moins de 20 %', '65 % et plus')}<span><i class="pastille" style="background:var(--absent);border:1px solid var(--ligne)"></i>Pas de liste</span>${attenteLeg}</div>`;
+  return `<div class="legende">${['A', 'B', 'C'].map(k => `<span><i class="pastille" style="background:${coul(k)}"></i>${P[k].n}</span>`).join('')}<span><i class="pastille" style="background:var(--autre)"></i>Autre parti</span>${attenteLeg}</div>`;
+}
+const attenteLeg = `<span><svg width="14" height="14" aria-hidden="true">${HACH.replace('id="hach"', 'id="hach-l"')}<rect width="14" height="14" rx="3" fill="url(#hach-l)"/></svg>Pas encore proclamée</span>`;
+const MODES = [['tete', 'Parti en tête'], ['participation', 'Participation'], ['ecart', 'Écart'], ['listes', 'Nombre de listes']];
+const blocCarte = (o = {}) => `<div class="carte-w">${o.sansModes ? '' : `<div class="modes" role="group" aria-label="Ce que montre la carte">${MODES.map(([k, t]) => `<button aria-pressed="${S.carte === k}" data-a="carte" data-v="${k}">${t}</button>`).join('')}</div>`}
+  ${carteSvg({ mode: o.mode || S.carte, ...o })}${legende(o.mode || S.carte)}<div class="tip" hidden></div></div>`;
+
+function hemicycle(groupes, total, attente = 0) {
+  const rangs = 8, r0 = .42, radii = [...Array(rangs)].map((_, i) => r0 + (1 - r0) * i / (rangs - 1)), sr = radii.reduce((a, b) => a + b, 0);
+  const par = radii.map(r => Math.round(total * r / sr)); par[rangs - 1] += total - par.reduce((a, b) => a + b, 0);
+  const pts = []; radii.forEach((r, i) => { const n = par[i]; for (let j = 0; j < n; j++) { const a = Math.PI * (1 - j / (n - 1)); pts.push({ a, x: Math.cos(a) * r, y: Math.sin(a) * r }); } });
+  pts.sort((p, q) => q.a - p.a);
+  const cols = []; groupes.forEach(g => { for (let i = 0; i < g.v; i++) cols.push(coul(g.k)); }); for (let i = 0; i < attente; i++) cols.push('url(#hachh)');
+  return `<svg class="hemi" viewBox="-1.06 -1.06 2.12 1.2" role="img" aria-label="Répartition des ${total} sièges"><defs><pattern id="hachh" width=".05" height=".05" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".05" height=".05" style="fill:var(--attente)"/><line x1="0" y1="0" x2="0" y2=".05" style="stroke:var(--attente-l)" stroke-width=".022"/></pattern></defs>
+   ${pts.map((p, i) => `<circle cx="${p.x.toFixed(4)}" cy="${(-p.y).toFixed(4)}" r=".034" style="fill:${cols[i] || 'var(--attente)'}"/>`).join('')}
+   <line x1="0" y1="-1.04" x2="0" y2="-.36" style="stroke:var(--encre)" stroke-width=".008" stroke-dasharray=".025 .02"/>
+   <text x="0" y="-.12" text-anchor="middle" style="fill:var(--encre);font:700 .2px var(--titre)">${total}</text>
+   <text x="0" y=".04" text-anchor="middle" style="fill:var(--gris);font:500 .075px var(--texte)">sièges · majorité ${Math.floor(total / 2) + 1}</text></svg>`;
+}
+const hemiLeg = (o, attente) => `<div class="hemi-leg">${parOrdre(o).map(r => `<span><i class="pastille" style="background:${coul(r.k)}"></i>${P[r.k].n} <b>${r.v}</b></span>`).join('')}${attente ? `<span><i class="pastille" style="background:var(--attente);border:1px solid var(--attente-l)"></i>En attente <b>${attente}</b></span>` : ''}</div>`;
+
+/* ===== Écrans ===== */
+const E = {};
+E.national = () => {
+  const a = NAT, sRows = parOrdre(a.sieges), maxS = Math.max(...sRows.map(r => r.v));
+  const regs = Object.keys(REG).map(r => ({ r, a: agg(c => c.r === r) }));
+  return coquille('national', `
+ <div class="titre-ecran"><h1>Résultats des municipales</h1><div class="meta">${etat('provisoire', 'Provisoire')}<span>Scrutin du 7 février 2027 · 359 communes · 10 607 sièges de conseillers</span></div></div>
+ <div class="kpis">
+  <div class="kpi"><b>${pct(a.vot / a.ins)}</b><span>participation dans les communes proclamées</span></div>
+  <div class="kpi"><b>${fmt(a.sAttr)} <small>/ ${fmt(a.s)}</small></b><span>sièges de conseillers attribués</span></div>
+  <div class="kpi"><b>${a.maj.A || 0}</b><span>communes où le Parti A a la majorité</span></div>
+  <div class="kpi"><b>${C.filter(c => c.l === 1).length}</b><span>communes avec une seule liste en lice</span></div>
+ </div>
+ <div class="deux">
+  <section class="carte"><h2>Carte des communes</h2><p class="sous">Touchez une commune pour voir son résultat.</p>${blocCarte()}</section>
+  <div class="pile">
+   <section class="carte"><h2>Conseillers élus par parti</h2><p class="sous">Sur ${fmt(a.sAttr)} sièges attribués</p>${barres(sRows, maxS, r => `${fmt(r.v)}<small>${pct(r.v / a.sAttr, 0)}</small>`)}</section>
+   <section class="carte"><h2>Communes gagnées</h2><p class="sous">Majorité absolue des sièges au conseil, ce qui permet d'élire le maire</p>
+    <table class="tbl"><thead><tr><th>Parti</th><th class="r">Majorité</th><th class="r">En tête</th></tr></thead><tbody>
+    ${parOrdre(a.tete).map(r => `<tr data-a="go" data-v="parti"><td><span class="tete-p"><i class="pastille" style="background:${coul(r.k)}"></i>${P[r.k].n}</span></td><td class="r">${a.maj[r.k] || 0}</td><td class="r">${r.v}</td></tr>`).join('')}</tbody></table></section>
+  </div>
+ </div>
+ <section class="carte"><h2>Par région</h2><p class="sous">Touchez une région pour le détail par département et par commune.</p>
+  <table class="tbl"><thead><tr><th>Région</th><th class="r">Proclamées</th><th class="r ord">Participation</th><th>En tête</th><th class="r ord">Sièges du parti en tête</th></tr></thead><tbody>
+  ${regs.map(({ r, a }) => { const t = parOrdre(a.sieges).sort((x, y) => y.v - x.v)[0]; return `<tr data-a="go" data-v="region"><td><b>${REG[r]}</b></td><td class="r">${a.proc} / ${a.n}</td><td class="r ord">${a.ins ? pct(a.vot / a.ins) : '–'}</td><td>${t ? `<span class="tete-p"><i class="pastille" style="background:${coul(t.k)}"></i>${P[t.k].n}</span>` : etat('attente', 'En attente')}</td><td class="r ord">${t ? `<span class="mini-barre"><i style="width:${t.v / a.sAttr * 100}%;background:${coul(t.k)}"></i></span>${pct(t.v / a.sAttr, 0)}` : ''}</td></tr>`; }).join('')}
+  </tbody></table></section>`);
+};
+
+E.legislatives = () => {
+  const att = LEG.sieges - Object.values(LEG.partiel).reduce((a, b) => a + b, 0);
+  return coquille('national', `
+ <div class="titre-ecran"><h1>Résultats des législatives</h1><div class="meta">${etat('provisoire', 'Provisoire')}<span>180 députés · 85 circonscriptions · proclamation par le Conseil constitutionnel</span></div></div>
+ <div class="deux">
+  <section class="carte"><h2>Assemblée nationale</h2><p class="sous">${180 - att} sièges attribués sur 180</p>${hemicycle(parOrdre(LEG.partiel), 180, att)}${hemiLeg(LEG.partiel, att)}</section>
+  <div class="pile">
+   <div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+    <div class="kpi"><b>${pct(LEG.part)}</b><span>participation nationale</span></div>
+    <div class="kpi"><b>${LEG.proc} <small>/ ${LEG.circ}</small></b><span>circonscriptions proclamées</span></div>
+    <div class="kpi"><b>10</b><span>circonscriptions avec une seule liste (21 sièges)</span></div>
+    <div class="kpi"><b>3</b><span>circonscriptions où l'écart est inférieur à 2 points</span></div>
+   </div>
+   <section class="carte"><h2>Parti en tête par département</h2><p class="sous">Une circonscription correspond le plus souvent à un département.</p>
+    <div class="carte-w"><svg class="map" viewBox="0 0 1000 1495" role="img" aria-label="Carte des départements">${HACH}${DEP.map(d => `<path class="cm" d="${d.path}" style="fill:${d.proc ? coulCarte(d.tete) : 'url(#hach)'}"/>`).join('')}${D.regions.map(r => `<path class="rg" d="${r[1]}"/>`).join('')}</svg>${legende('tete')}</div></section>
+  </div>
+ </div>
+ <section class="carte"><h2>Les circonscriptions les plus disputées</h2><p class="sous">Écart entre la première et la deuxième liste</p>
+  <table class="tbl"><thead><tr><th>Circonscription</th><th>En tête</th><th class="r">Écart</th><th class="r ord">Sièges</th></tr></thead><tbody>
+  ${DEP.filter(d => d.proc).sort((a, b) => a.marge - b.marge).slice(0, 6).map(d => `<tr><td><b>${nice(d.id)}</b><br><span class="note">${REG[d.r]}</span></td><td><span class="tete-p"><i class="pastille" style="background:${coul(d.tete)}"></i>${P[d.tete].n}</span></td><td class="r">${(d.marge * 100).toFixed(1).replace('.', ',')} pts</td><td class="r ord">${1 + (d.id.length % 4)}</td></tr>`).join('')}
+  </tbody></table></section>`, { scrutin: 'leg' });
+};
+
+E.region = () => {
+  const r = 'ADAMAOUA', a = agg(c => c.r === r), sRows = parOrdre(a.sieges), maxS = Math.max(...sRows.map(x => x.v), 1);
+  const deps = [...new Set(C.filter(c => c.r === r).map(c => c.d))].map(d => ({ d, a: agg(c => c.r === r && c.d === d) }));
+  return coquille('national', `
+ <div class="fil"><span class="lien" data-a="go" data-v="national">Cameroun</span> › <b>${REG[r]}</b></div>
+ <div class="titre-ecran"><h1>${REG[r]}</h1><div class="meta">${etat('provisoire', `Provisoire · ${a.proc} communes sur ${a.n}`)}<span>${deps.length} départements · ${fmt(a.s)} sièges de conseillers</span></div></div>
+ <div class="kpis">
+  <div class="kpi"><b>${pct(a.vot / a.ins)}</b><span>participation (national : ${pct(NAT.vot / NAT.ins)})</span></div>
+  <div class="kpi"><b>${fmt(a.sAttr)} <small>/ ${fmt(a.s)}</small></b><span>sièges attribués</span></div>
+  <div class="kpi"><b>${Object.keys(a.pres).length}</b><span>partis présents dans la région</span></div>
+  <div class="kpi"><b>${C.filter(c => c.r === r && c.l === 1).length}</b><span>communes avec une seule liste</span></div>
+ </div>
+ <div class="deux inv">
+  <section class="carte"><h2>Communes de la région</h2><p class="sous">Parti en tête</p>${blocCarte({ region: r, sansModes: true, mode: 'tete', hl: NGA.id })}</section>
+  <div class="pile">
+   <section class="carte"><h2>Conseillers élus par parti</h2><p class="sous">Communes proclamées de la région</p>${barres(sRows, maxS, x => `${fmt(x.v)}<small>${pct(x.v / a.sAttr, 0)}</small>`)}</section>
+   <section class="carte"><h2>Par département</h2>
+    <table class="tbl"><thead><tr><th>Département</th><th class="r">Proclamées</th><th class="r ord">Participation</th><th>En tête</th></tr></thead><tbody>
+    ${deps.map(({ d, a }) => { const t = parOrdre(a.sieges).sort((x, y) => y.v - x.v)[0]; return `<tr data-a="go" data-v="commune"><td><b>${nice(d)}</b></td><td class="r">${a.proc} / ${a.n}</td><td class="r ord">${a.ins ? pct(a.vot / a.ins, 0) : '–'}</td><td>${t ? `<span class="tete-p"><i class="pastille" style="background:${coul(t.k)}"></i>${P[t.k].n}</span>` : etat('attente', 'En attente')}</td></tr>`; }).join('')}
+    </tbody></table></section>
+  </div>
+ </div>`);
+};
+
+E.commune = () => {
+  const c = NGA, tot = c.listes.length, gagn = c.listes[0];
+  const sieges = c.listes.map(l => ({ k: l.k, v: c.sieges[l.k] || 0 }));
+  const carres = sieges.flatMap(s => Array(s.v).fill(coul(s.k)));
+  const elus = c.listes.filter(l => c.sieges[l.k]).map(l => {
+    const n = c.sieges[l.k], vis = S.elus ? n : Math.min(n, 6);
+    return `<div class="elus-p"><h3><i class="pastille" style="background:${coul(l.k)}"></i>${P[l.k].n} · ${n} élu${n > 1 ? 's' : ''}</h3><ol>${[...Array(vis)].map((_, j) => `<li class="${j === 0 ? 'tl' : ''}">Candidat ${l.k}${j + 1}${j === 0 ? '<span class="tl-tag">Tête de liste</span>' : ''}</li>`).join('')}</ol>${vis < n ? `<button class="lien" data-a="elus">Voir les ${n} élus</button>` : ''}</div>`;
+  }).join('');
+  return coquille('national', `
+ <div class="fil"><span class="lien" data-a="go" data-v="national">Cameroun</span> › <span class="lien" data-a="go" data-v="region">Adamaoua</span> › Djérem › <b>Ngaoundal</b></div>
+ <div class="titre-ecran"><h1>Ngaoundal</h1><div class="meta">${etat('officiel', 'Officiel')}<span>Proclamé le 10 févr. 2027 · commission départementale du Djérem</span></div></div>
+ <div class="rangee"><button class="btn btn-p" data-a="toast" data-v="Lien copié, prêt à partager sur WhatsApp">${ic('partage')}Partager ce résultat</button><button class="btn btn-s btn-sm" data-a="go" data-v="listes">Voir les ${tot} listes</button></div>
+ <div class="deux">
+  <div class="pile">
+   <section class="carte"><h2>Voix par liste</h2><p class="sous">${fmt(c.ex)} suffrages exprimés · le trait pointillé marque le seuil de 5 %</p>
+    ${barres(c.listes, gagn.v, l => `${pct(l.v / c.ex)}<small>${fmt(l.v)} voix</small>`, .05 * c.ex / gagn.v)}
+    <p class="note" style="margin-top:14px">Le Parti D reste sous 5 % des voix. Il n'obtient aucun siège.</p></section>
+   <section class="carte"><h2>${c.s} sièges au conseil municipal</h2><p class="sous">La liste en tête a la majorité absolue : elle reçoit d'abord la moitié des sièges, le reste est partagé à la proportionnelle.</p>
+    <div class="gaufre" role="img" aria-label="Répartition des ${c.s} sièges">${carres.map(x => `<i style="background:${x}"></i>`).join('')}</div>
+    <div class="voix-sieges">${sieges.filter(s => s.v).map(s => `<div><i class="pastille" style="background:${coul(s.k)}"></i> <b>${P[s.k].n}</b> : ${s.v} sièges (${pct(s.v / c.s, 0)}) pour ${pct(c.listes.find(l => l.k === s.k).v / c.ex, 0)} des voix</div>`).join('')}</div>
+    <p class="note" style="margin-top:12px">${etat('attente', 'Règle à confirmer')} Calcul à vérifier dans le code électoral avant la mise en ligne.</p></section>
+  </div>
+  <div class="pile">
+   <section class="carte"><h2>Participation</h2><p class="sous">${pct(c.vot / c.ins)} des inscrits ont voté (Adamaoua : ${pct(agg(x => x.r === 'ADAMAOUA').vot / agg(x => x.r === 'ADAMAOUA').ins)})</p>
+    <div class="entonnoir">${[['Inscrits', c.ins], ['Votants', c.vot], ['Suffrages exprimés', c.ex]].map(([t, v]) => `<div class="ent"><div class="l"><span>${t}</span><b>${fmt(v)}</b></div><div class="p" style="width:${v / c.ins * 100}%"></div></div>`).join('')}</div>
+    <p class="note" style="margin-top:12px">${fmt(c.nuls)} bulletins nuls ou blancs (${pct(c.nuls / c.vot)} des votants).</p></section>
+   <section class="carte"><h2>Situation</h2>${blocCarte({ region: 'ADAMAOUA', sansModes: true, mode: 'tete', hl: c.id })}</section>
+  </div>
+ </div>
+ <section class="carte"><h2>Les ${c.s} conseillers élus</h2><p class="sous">Les premiers de chaque liste, dans l'ordre déposé à ELECAM. Le conseil élira ensuite le maire.</p><div class="elus">${elus}</div>
+  <p class="note" style="margin-top:14px">Noms masqués dans la maquette. En production, ils viennent des listes déjà publiées sur le site.</p></section>`);
+};
+
+E.parti = () => {
+  const k = 'A', a = NAT, presents = C.filter(c => c.proc && c.listes.some(l => l.k === k));
+  const voixLa = presents.reduce((t, c) => t + c.listes.find(l => l.k === k).v, 0), exLa = presents.reduce((t, c) => t + c.ex, 0);
+  const regs = Object.keys(REG).map(r => ({ r, a: agg(c => c.r === r) }));
+  return coquille('parti', `
+ <div class="fil"><span class="lien" data-a="go" data-v="national">Cameroun</span> › <span class="lien">Partis</span> › <b>Parti A</b></div>
+ <div style="display:flex;gap:16px;align-items:center"><span class="sigle" style="background:${coul(k)}">A</span><div class="titre-ecran"><h1>Parti A</h1><div class="meta"><span>Nom fictif · présent dans ${a.pres.A} communes sur ${a.n}</span></div></div></div>
+ <div class="kpis">
+  <div class="kpi"><b>${fmt(a.sieges.A)}</b><span>conseillers élus (${pct(a.sieges.A / a.sAttr, 0)} des sièges attribués)</span></div>
+  <div class="kpi"><b>${a.maj.A}</b><span>communes où il a la majorité</span></div>
+  <div class="kpi"><b>${pct(voixLa / exLa)}</b><span>des voix là où il avait une liste</span></div>
+  <div class="kpi"><b>${C.filter(c => c.l === 1).length}</b><span>communes où il était seul en lice</span></div>
+ </div>
+ <div class="deux">
+  <section class="carte"><h2>Score du Parti A par commune</h2><p class="sous">Part des suffrages exprimés</p>${blocCarte({ sansModes: true, mode: 'parti', parti: k })}</section>
+  <section class="carte"><h2>Par région</h2><p class="sous">Part des sièges obtenus</p>
+   <table class="tbl"><thead><tr><th>Région</th><th class="r">Sièges</th><th>Part</th></tr></thead><tbody>
+   ${regs.map(({ r, a }) => `<tr data-a="go" data-v="region"><td><b>${REG[r]}</b></td><td class="r">${fmt(a.sieges.A || 0)}</td><td>${a.sAttr ? `<span class="mini-barre"><i style="width:${(a.sieges.A || 0) / a.sAttr * 100}%;background:${coul(k)}"></i></span>${pct((a.sieges.A || 0) / a.sAttr, 0)}` : etat('attente', 'En attente')}</td></tr>`).join('')}
+   </tbody></table></section>
+ </div>`);
+};
+
+E.analyses = () => {
+  const a = NAT, rows = parOrdre(a.voix).map(r => ({ k: r.k, v: r.v / a.ex, s: (a.sieges[r.k] || 0) / a.sAttr }));
+  const histo = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(n => ({ n, v: C.filter(c => c.l === n).length })), hmax = Math.max(...histo.map(h => h.v));
+  const tranches = [[1, '1 liste'], [2, '2'], [3, '3'], [4, '4'], [5, '5 et plus']].map(([n, t]) => { const cs = C.filter(c => c.proc && (n === 5 ? c.l >= 5 : c.l === n)); return { t, v: cs.reduce((x, c) => x + c.vot, 0) / cs.reduce((x, c) => x + c.ins, 0) }; });
+  const serrees = C.filter(c => c.proc && c.listes.length > 1).sort((x, y) => x.marge - y.marge).slice(0, 6);
+  const simu = S.simu === 'prop' ? LEG.prop : LEG.final;
+  return coquille('analyses', `
+ <div class="titre-ecran"><h1>Analyses</h1><div class="meta"><span>Des chiffres pour comprendre le scrutin, calculés sur les résultats proclamés</span></div></div>
+ <div class="deux">
+  <section class="carte"><h2>Part des voix et part des sièges</h2><p class="sous">Municipales, ensemble des communes proclamées</p>
+   <div class="halt-leg"><span><i class="v"></i>Voix</span><span><i></i>Sièges</span></div>
+   <div class="halteres">${rows.map(r => `<div class="halt" style="color:${coul(r.k)}"><span class="b-nom" style="color:var(--encre)"><i class="pastille" style="background:${coul(r.k)}"></i>${P[r.k].n}</span><span class="ax"><span class="lien-h" style="left:${Math.min(r.v, r.s) * 100}%;width:${Math.abs(r.s - r.v) * 100}%;background:currentColor"></span><span class="pt v" style="left:${r.v * 100}%"></span><span class="pt" style="left:${r.s * 100}%;background:currentColor"></span></span><span class="val" style="color:var(--encre)">${pct(r.v, 0)} → ${pct(r.s, 0)}</span></div>`).join('')}</div>
+   <p class="note" style="margin-top:16px">La prime à la liste majoritaire donne au parti en tête plus de sièges que sa part des voix. Indice d'écart voix / sièges (Gallagher) : <b>${gallagher(a).toFixed(1).replace('.', ',')}</b>. Plus il est élevé, plus l'écart est fort.</p></section>
+  <section class="carte"><h2>Et à la proportionnelle intégrale ?</h2><p class="sous">Législatives : l'Assemblée selon la règle actuelle, puis avec un partage des 180 sièges selon les voix nationales</p>
+   <div class="choix" role="group" aria-label="Règle"><button aria-pressed="${S.simu === 'actuelle'}" data-a="simu" data-v="actuelle">Règle actuelle</button><button aria-pressed="${S.simu === 'prop'}" data-a="simu" data-v="prop">Proportionnelle</button></div>
+   ${hemicycle(parOrdre(simu), 180)}${hemiLeg(simu)}
+   <p class="note" style="margin-top:10px">Simulation. Elle ne prédit pas le vote : les électeurs ne voteraient pas forcément de la même façon avec une autre règle.</p></section>
+ </div>
+ <div class="deux">
+  <section class="carte"><h2>Combien de listes dans chaque commune</h2><p class="sous">Nombre de communes selon le nombre de listes en lice ${etat('reel', 'Donnée réelle')}</p>
+   <div class="histo">${histo.map(h => `<div class="col${h.n === 1 ? ' fort' : ''}"><b>${h.v}</b><i style="height:${h.v / hmax * 100}%"></i></div>`).join('')}</div>
+   <div class="histo-ax">${histo.map(h => `<span>${h.n}</span>`).join('')}</div>
+   <p class="note" style="margin-top:12px">107 communes n'ont qu'une liste : 2 977 sièges de conseillers sont pourvus sans concurrence.</p></section>
+  <section class="carte"><h2>Participation selon le nombre de listes</h2><p class="sous">Vote-t-on plus quand il y a un vrai choix ?</p>
+   ${barres(tranches.map(t => ({ k: 'Z', v: t.v, t: t.t, c: 'var(--q4)' })), .75, r => pct(r.v))}
+   <p class="note" style="margin-top:12px">Participation moyenne des communes proclamées, selon le nombre de listes en lice.</p></section>
+ </div>
+ <section class="carte"><h2>Les communes les plus serrées</h2><p class="sous">Écart entre la première et la deuxième liste</p>
+  <table class="tbl"><thead><tr><th>Commune</th><th>En tête</th><th class="ord">Deuxième</th><th class="r">Écart</th></tr></thead><tbody>
+  ${serrees.map(c => `<tr data-a="go" data-v="commune"><td><b>${c.n}</b><br><span class="note">${REG[c.r]}</span></td><td><span class="tete-p"><i class="pastille" style="background:${coul(c.listes[0].k)}"></i>${P[pk(c.listes[0].k)].n}</span></td><td class="ord"><span class="tete-p"><i class="pastille" style="background:${coul(c.listes[1].k)}"></i>${P[pk(c.listes[1].k)].n}</span></td><td class="r">${fmt(c.listes[0].v - c.listes[1].v)} voix<br><span class="note">${(c.marge * 100).toFixed(1).replace('.', ',')} pts</span></td></tr>`).join('')}
+  </tbody></table></section>`);
+};
+
+E.listes = () => coquille('listes', `<div class="titre-ecran"><h1>Les listes candidates</h1><div class="meta"><span>Cet écran existe déjà sur maliste237.fr : la carte et l'annuaire des 858 listes municipales et 330 listes législatives.</span></div></div>
+ <section class="carte"><h2>Ce qui change</h2><p>Après la proclamation, chaque page de commune affiche le résultat au-dessus des listes. Les liens déjà partagés restent valables.</p></section>`);
+
+E.charte = () => `<div class="doc"><h1>Charte des écrans de résultats</h1><p>Elle complète la charte MaListe237 (Parkinsans, Onest, vert, jaune, rouge, encre).</p>
+ <section><h2>Couleurs de la marque</h2><div class="palette">${[['Vert', '#007A5E', 'liens, boutons, état officiel'], ['Jaune', '#FCD116', 'tête de liste, état provisoire'], ['Rouge', '#CE1126', 'compte à rebours, erreurs'], ['Encre', '#121614', 'texte']].map(([n, h, u]) => `<div class="nuance"><i style="background:${h}"></i><div><b>${n}</b><code>${h}</code><span class="note">${u}</span></div></div>`).join('')}</div></section>
+ <section><h2>Couleurs des partis</h2><div class="palette">${ORDRE.map(k => `<div class="nuance"><i style="background:${coul(k)}"></i><div><b>${P[k].n}</b><span class="note">${k === 'Z' ? 'toutes les autres listes' : 'couleur ' + (ORDRE.indexOf(k) + 1)}</span></div></div>`).join('')}</div>
+  <ul class="regles-liste" style="margin-top:16px">
+   <li>Aucune couleur du drapeau (vert, jaune, rouge) n'est donnée à un parti : elles restent celles du site.</li>
+   <li>Les couleurs sont attribuées une seule fois pour l'élection, dans l'ordre des sièges nationaux, puis ne bougent plus. Un parti garde sa couleur sur toutes les pages.</li>
+   <li>Sur une carte, seuls les trois premiers partis ont une couleur. Les autres sont groupés en « Autre parti », pour rester lisibles par les daltoniens.</li>
+   <li>Le nom du parti et le chiffre sont toujours écrits à côté de la couleur.</li>
+   <li>Palette vérifiée pour le daltonisme en clair et en sombre (outil de validation, toutes les vérifications passent).</li>
+  </ul></section>
+ <section><h2>États d'un résultat</h2><div class="rangee">${etat('attente', 'En attente')}${etat('provisoire', 'Provisoire')}${etat('officiel', 'Officiel')}${etat('reel', 'Donnée réelle')}${etat('fictif', 'Maquette · chiffres fictifs')}</div>
+  <p class="note" style="margin-top:10px">Chaque résultat affiché porte son état et sa source (organe, date de proclamation). Les communes non proclamées sont hachurées sur les cartes.</p></section>
+ <section><h2>Boutons</h2><div class="rangee"><button class="btn btn-p">${ic('partage')}Partager ce résultat</button><button class="btn btn-s btn-sm">Voir les 4 listes</button></div></section>
+ <section><h2>Règles</h2><ul class="regles-liste">${['Ne publier que des résultats proclamés, avec leur source. Jamais de décompte venu du terrain.', 'Mêmes adresses qu\'aujourd\'hui : le résultat s\'ajoute au-dessus des listes de la commune.', 'Une action principale par écran : partager.', 'Les partis sont présentés dans l\'ordre des résultats sur les écrans de résultats, dans l\'ordre alphabétique partout ailleurs.', 'Les simulations sont signalées comme telles, avec leur limite écrite dessous.', 'Dans la maquette, les partis sont anonymisés et les chiffres fictifs. Les contours des communes, le nombre de listes et le nombre de sièges sont réels.'].map(t => `<li>${t}</li>`).join('')}</ul></section></div>`;
+
+const GROUPES = [
+  ['Vue nationale', [['national', 'Accueil · municipales'], ['legislatives', 'Accueil · législatives']]],
+  ['Du pays à la commune', [['region', 'Région'], ['commune', 'Commune']]],
+  ['Partis et analyses', [['parti', 'Parti'], ['analyses', 'Analyses']]],
+];
+E.planche = () => `<div class="doc"><h1>Écrans des résultats</h1><p>Six écrans, en mobile et en ordinateur. Les résultats sont fictifs et les partis anonymisés. Touchez un écran pour l'ouvrir.</p>
+ ${GROUPES.map(([g, l]) => `<section><h2>${g}</h2><div class="ecrans">${l.map(([id, n]) => `<div class="ecran-carte" role="link" tabindex="0" data-a="go" data-v="${id}"><h3>${n}</h3><div class="vignettes"><div class="vign m" inert><div class="vp">${rendre(id, true)}</div></div><div class="vign d" inert><div class="vp">${rendre(id, true)}</div></div></div></div>`).join('')}</div></section>`).join('')}</div>`;
+
+const ECRANS = [['planche', 'Tous les écrans'], ['charte', 'Charte'], ...GROUPES.flatMap(g => g[1]), ['listes', 'Listes (existant)']];
+const DOCS = ['planche', 'charte'];
+function rendre(id, mini) { return (E[id] || E.planche)(mini); }
+
+/* ===== Montage et routage ===== */
+const scene = document.getElementById('scene'), choix = document.getElementById('choix-ecran');
+choix.innerHTML = ECRANS.map(([id, n]) => `<option value="${id}">${n}</option>`).join('');
+let ecran = 'planche';
+function monter(garder) {
+  ecran = ECRANS.some(e => e[0] === location.hash.slice(1)) ? location.hash.slice(1) : 'planche';
+  choix.value = ecran;
+  const mode = DOCS.includes(ecran) ? 'doc' : innerWidth < 760 ? 'natif' : S.appareil;
+  const ancien = scene.querySelector('.vp') || scene, pos = garder ? ancien.scrollTop : 0;
+  scene.className = 'scene mode-' + mode;
+  const html = rendre(ecran, false);
+  scene.innerHTML = mode === 'doc' ? html : mode === 'mobile' ? `<div class="telephone"><div class="vp">${html}</div></div>` : `<div class="vp">${html}</div>`;
+  const n = scene.querySelector('.vp') || scene; if (garder) n.scrollTop = pos;
+  [['btn-mobile', S.appareil === 'mobile'], ['btn-desktop', S.appareil === 'desktop'], ['btn-clair', themeEffectif() === 'light'], ['btn-sombre', themeEffectif() === 'dark']].forEach(([id, v]) => document.getElementById(id).setAttribute('aria-pressed', v));
+}
+const aller = id => { if (location.hash.slice(1) === id) monter(); else location.hash = id; };
+function toast(m) { S.toast = m; monter(true); setTimeout(() => { S.toast = ''; scene.querySelector('.toast')?.remove(); }, 2400); }
+document.addEventListener('click', e => {
+  if (e.target.closest('.vign')) return;
+  const cm = e.target.closest('.cm[data-i]'); if (cm) { aller('commune'); return; }
+  const el = e.target.closest('[data-a]'); if (!el) return;
+  const a = el.dataset.a, v = el.dataset.v;
+  if (a === 'go') aller(v);
+  if (a === 'appareil') { S.appareil = v; memo(); monter(); }
+  if (a === 'theme') { S.theme = v; memo(); appliquerTheme(); monter(true); }
+  if (a === 'carte') { S.carte = v; monter(true); }
+  if (a === 'simu') { S.simu = v; monter(true); }
+  if (a === 'elus') { S.elus = true; monter(true); }
+  if (a === 'toast') toast(v);
+});
+scene.addEventListener('mousemove', e => {
+  const w = e.target.closest('.carte-w'); scene.querySelectorAll('.tip').forEach(t => { if (!w || !w.contains(t)) t.hidden = true; });
+  if (!w) return; const tip = w.querySelector('.tip'); if (!tip) return;
+  const p = e.target.closest('.cm[data-i]'); if (!p) { tip.hidden = true; return; }
+  const c = C[+p.dataset.i], t = c.listes[0];
+  tip.innerHTML = `<b>${c.n}</b>${REG[c.r]} · ${c.l} liste${c.l > 1 ? 's' : ''}<br>${c.proc ? `${P[pk(t.k)].n} en tête : ${pct(t.v / c.ex)}<br>Participation ${pct(c.part)}` : 'Pas encore proclamée'}`;
+  const b = w.getBoundingClientRect(); let x = e.clientX - b.left + 14, y = e.clientY - b.top + 14;
+  tip.hidden = false; if (x + tip.offsetWidth > b.width) x = e.clientX - b.left - tip.offsetWidth - 14;
+  tip.style.left = x + 'px'; tip.style.top = y + 'px';
+});
+document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('.ecran-carte')) { e.preventDefault(); aller(e.target.dataset.v); } });
+choix.addEventListener('change', () => aller(choix.value));
+addEventListener('hashchange', () => monter());
+let etroit = innerWidth < 760; addEventListener('resize', () => { if ((innerWidth < 760) !== etroit) { etroit = !etroit; monter(true); } });
+appliquerTheme(); monter();
+</script>
