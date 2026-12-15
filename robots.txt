@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
-# Sitemap: https://<domaine>/sitemap.xml   (à activer quand le domaine est choisi)
+Disallow: /proposition.html
+Disallow: /outils/
+Disallow: /data/sources/
+
+Sitemap: https://maliste237.fr/sitemap.xml

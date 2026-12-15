@@ -7,9 +7,10 @@
  },
  "MRC": {
   "nom": "Mouvement pour la renaissance du Cameroun",
-  "logo": "MRC.png",
+  "logo": "MRC-2026.png",
   "confiance": "haute",
-  "source_logo": "https://fr.wikipedia.org/wiki/Fichier:MRC_Parti_Cameroun_logo.jpg"
+  "source_logo": null,
+  "note_logo": "Logo en vigueur fourni par l'éditeur le 2026-12-11 (remplace le logo de 2018 repris de Wikipédia, abandonné par le parti selon son chargé de communication, Data-Check, 4 mars 2026)."
  },
  "UNDP": {
   "nom": "Union nationale pour la démocratie et le progrès",

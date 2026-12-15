@@ -1,5 +1,7 @@
 # MaListe237
 
+En ligne : **https://maliste237.fr**
+
 Carte et annuaire **indépendants et bilingues (FR / EN)** des listes candidates aux élections **municipales et législatives du 7 février 2027 au Cameroun**.
 
 - 858 listes municipales, 359 communes, 26 204 candidats
@@ -12,16 +14,20 @@ Site **non affilié à ELECAM ni à aucun parti**. Partis et listes toujours par
 
 ```bash
 python -m http.server 8765
-# puis http://127.0.0.1:8765/maquettes/app.html
+# puis http://127.0.0.1:8765/
 ```
 
 Site statique (HTML, CSS, JavaScript sans framework, JSON), pensé pour la 3G et un hébergement mutualisé.
+
+## Mise en ligne
+
+Envoyer par FTP à la racine du domaine : `index.html`, `.htaccess`, `robots.txt`, `sitemap.xml`, `site.webmanifest`, `assets/`, `branding/`, `data/` (sauf `data/sources/`). Le `.htaccess` force HTTPS sans www, compresse et met en cache.
 
 ## Arborescence
 
 | Dossier | Contenu |
 |---|---|
-| `maquettes/app.html` | L'application (carte, communes, départements, partis, à propos) |
+| `index.html` | L'application (carte, communes, départements, partis, à propos) |
 | `proposition.html` | Proposition et vitrine des maquettes |
 | `data/` | `municipales-2027.json`, `legislatives-2027.json`, `partis.json`, sources de transcription |
 | `assets/carte/` | Carte SVG des communes (geoBoundaries) |
