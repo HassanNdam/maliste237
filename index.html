@@ -601,7 +601,7 @@ staticText();
 async function start(){
   const [g,m,p,lg]=await Promise.all([fetch('assets/carte/cameroun.json').then(r=>r.json()),fetch('data/municipales-2027.json').then(r=>r.json()),fetch('data/partis.json').then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('data/legislatives-2027.json').then(r=>r.ok?r.json():[]).catch(()=>[])]);
   G=g;M=m;P=p;LG=lg;
-  G.depts.forEach(d=>{dIdx[d.id]=d;dSlug[slug(d.id)]=d.id});LG.forEach(x=>{(byD[x.departement]??=[]).push(x);legP[x.parti]=(legP[x.parti]||0)+1;pSlug[slug(x.parti)]=x.parti});
+  G.depts.forEach(d=>{dIdx[d.id]=d;dSlug[slug(d.id)]=d.id});LG.forEach(x=>{if(slug(x.circonscription)===slug(x.departement))x.circonscription=x.departement;(byD[x.departement]??=[]).push(x);legP[x.parti]=(legP[x.parti]||0)+1;pSlug[slug(x.parti)]=x.parti});
   G.communes.forEach(c=>{cIdx[c.id]=c;cSlug[slug(c.id)]=c.id});
   M.forEach(x=>(byC[x.region+'|'+x.commune.toUpperCase()]??=[]).push(x));
   const pc={};M.forEach(x=>(pc[x.parti]??=new Set()).add(x.region+'|'+x.commune));for(const k in pc){parties[k]=pc[k].size;pSlug[slug(k)]=k}
