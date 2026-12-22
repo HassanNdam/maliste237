@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-22",
-  "note": "Listes retirées des données après la publication d'ELECAM du 8 décembre 2026. Une décision du Conseil constitutionnel s'applique dès sa lecture en audience publique (loi n° 2004/004, art. 4) ; aucune n'est encore publiée sur conseilconstitutionnel.cm. Les tribunaux administratifs ne publient pas leurs jugements : ils sont connus par la presse, et l'appel devant la Chambre administrative de la Cour suprême peut rétablir une liste. Les noms de circonscription et de commune sont écrits comme dans les fichiers de données. Appliquer avec : python outils/appliquer_recours.py",
+  "note": "Listes retirées des données après la publication d'ELECAM du 8 décembre 2026, par décision de justice ou parce que le document d'ELECAM les imprime en double (voir anomalies-elecam.md). Une décision du Conseil constitutionnel s'applique dès sa lecture en audience publique (loi n° 2004/004, art. 4) ; aucune n'est encore publiée sur conseilconstitutionnel.cm. Les tribunaux administratifs ne publient pas leurs jugements : ils sont connus par la presse, et l'appel devant la Chambre administrative de la Cour suprême peut rétablir une liste. Les noms de circonscription et de commune sont écrits comme dans les fichiers de données. Appliquer avec : python outils/appliquer_recours.py",
   "listes": [
     {
       "election": "legislatives",
@@ -227,6 +227,18 @@
         "https://vox237.org/#/recours",
         "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
         "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Mayo-Danay-Sud",
+      "parti": "MDC",
+      "tete": "YONGA",
+      "decision": "doublon dû à une erreur du document d'ELECAM (p. 23), le binôme YONGA / DAGUEBA VIVIANE est déjà la liste MDR de Mayo-Danay-Est (p. 21), et le MDC a une autre liste dans Mayo-Danay-Sud (NGUEDAM ALBERT), maintenue par le Conseil constitutionnel",
+      "date": "2026-12-22",
+      "sources": [
+        "https://vox237.org/#/carte-candidats",
+        "https://vox237.org/#/recours"
       ]
     }
   ],
