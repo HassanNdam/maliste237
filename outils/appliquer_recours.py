@@ -7,9 +7,12 @@ ses sources) et met à jour data/legislatives-2027.json et data/municipales-2027
   double. Elle est reconnue par sa circonscription (ou sa commune), son parti et sa tête
   de liste : il faut une correspondance exacte et unique.
 - "action": "ajouter" : ajoute la liste rétablie décrite dans "liste", au même format que
-  les fichiers de données, avec "pages": [] et une "source" {"fr": ..., "en": ...} que le
-  site affiche à la place du numéro de page de la résolution. Les noms des candidats
-  doivent venir d'une source publiée (ELECAM, Conseil constitutionnel, Journal officiel).
+  les fichiers de données. Une liste absente de la résolution a "pages": [] et une
+  "source" {"fr": ..., "en": ...} que le site affiche à la place du numéro de page ; ses
+  noms doivent venir d'une source publiée (ELECAM, Conseil constitutionnel, Journal
+  officiel). Une liste de la résolution retirée puis rétablie (en appel, par exemple)
+  garde ses "pages" d'origine : reprendre l'enregistrement dans l'historique Git et
+  changer son entrée "retirer" en "ajouter" (une même liste ne peut pas avoir les deux).
 
 Le script peut être relancé sans risque : un changement déjà fait est signalé et ignoré.
 Au moindre problème, il s'arrête sans rien écrire. À relancer après toute reconstruction
@@ -32,8 +35,8 @@ FICHIERS = {
     'municipales': ('municipales-2027.json', 'commune', dict(ensure_ascii=False)),
 }
 CHAMPS = {
-    'legislatives': ['region', 'departement', 'circonscription', 'sieges', 'parti', 'candidats', 'pages', 'source'],
-    'municipales': ['region', 'departement', 'commune', 'sieges', 'parti', 'candidats', 'pages', 'source'],
+    'legislatives': ['region', 'departement', 'circonscription', 'sieges', 'parti', 'candidats', 'pages'],
+    'municipales': ['region', 'departement', 'commune', 'sieges', 'parti', 'candidats', 'pages'],
 }
 
 
@@ -47,8 +50,9 @@ def verifier_ajout(election, champ, x, listes):
     pbs = [f"champ manquant : {k}" for k in CHAMPS[election] if k not in x]
     if pbs:
         return pbs
-    if x['pages'] or not x['source'].get('fr') or not x['source'].get('en'):
-        pbs.append('"pages" doit être vide et "source" avoir "fr" et "en"')
+    src = x.get('source') or {}
+    if not x['pages'] and not (src.get('fr') and src.get('en')):
+        pbs.append('sans "pages" de la résolution, il faut une "source" avec "fr" et "en"')
     cands = x['candidats']
     if election == 'legislatives' and not all(isinstance(c, dict) and c.get('t') for c in cands):
         pbs.append('candidats attendus sous la forme {"t": titulaire, "s": suppléant}')
@@ -70,6 +74,14 @@ def main():
         sys.stdout.reconfigure(encoding='utf-8')
     decisions = json.load(open(DECISIONS, encoding='utf-8'))['listes']
     erreurs, ecritures = [], []
+    vues = {}
+    for d in decisions:
+        x = d.get('liste', d)
+        lieu = x.get('circonscription') or x.get('commune')
+        cle = (d['election'], lieu, x['parti'], d['tete'] if 'tete' in d else tete(x))
+        if cle in vues and vues[cle] != d.get('action', 'retirer'):
+            erreurs.append(f"{cle[0]} {lieu} {x['parti']} : à la fois « retirer » et « ajouter »")
+        vues[cle] = d.get('action', 'retirer')
     for election, (nom, champ, fmt) in FICHIERS.items():
         chemin = os.path.join(DATA, nom)
         listes = json.load(open(chemin, encoding='utf-8'))
@@ -86,7 +98,7 @@ def main():
                 if pbs:
                     erreurs += [f"{election} {lieu} {parti} : {p}" for p in pbs]
                     continue
-                a_ajouter.append({k: x[k] for k in CHAMPS[election]})
+                a_ajouter.append({k: x[k] for k in CHAMPS[election] + ['source'] if k in x})
                 print(f"  ajoutée : {lieu} · {parti} ({tete(x)}), {d['decision']}")
                 continue
             if action != 'retirer':
