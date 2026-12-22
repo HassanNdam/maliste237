@@ -1,0 +1,242 @@
+{
+  "maj": "2026-12-22",
+  "note": "Listes retirées des données après la publication d'ELECAM du 8 décembre 2026. Une décision du Conseil constitutionnel s'applique dès sa lecture en audience publique (loi n° 2004/004, art. 4) ; aucune n'est encore publiée sur conseilconstitutionnel.cm. Les tribunaux administratifs ne publient pas leurs jugements : ils sont connus par la presse, et l'appel devant la Chambre administrative de la Cour suprême peut rétablir une liste. Les noms de circonscription et de commune sont écrits comme dans les fichiers de données. Appliquer avec : python outils/appliquer_recours.py",
+  "listes": [
+    {
+      "election": "legislatives",
+      "circonscription": "Diamaré-Nord",
+      "parti": "ACC",
+      "tete": "OUSMANOU",
+      "decision": "écartée par le Conseil constitutionnel (recours du RDPC : genre)",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77476-conseil-constitutionnel-le-mrc-perd-trois-listes-et-en-garde-deux-le-psg-recale-dans-quatre-circonscriptions-le-fpd-elimine-car-suspendu.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Lekie-Est",
+      "parti": "OMP",
+      "tete": "ONANA BENOIT BERTRAND",
+      "decision": "écartée par le Conseil constitutionnel (recours du RDPC : double investiture)",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77476-conseil-constitutionnel-le-mrc-perd-trois-listes-et-en-garde-deux-le-psg-recale-dans-quatre-circonscriptions-le-fpd-elimine-car-suspendu.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "MENOUA",
+      "parti": "PSG",
+      "tete": "FOTSING FIRMIN BOULER",
+      "decision": "écartée par le Conseil constitutionnel (recours du MRC : liste sans femme)",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77467-conseil-constitutionnel-66-dossiers-juges-le-rdpc-maintenu-le-mrc-perd-les-hauts-plateaux-six-listes-recalees-pour-non-respect-du-genre.html",
+        "https://www.shango.media/cameroun-actuel-legislatives-2027-le-psg-de-firmin-fotsing-bouler-ecarte-dans-la-menoua-pour-une-liste-sans-femmes-12170250",
+        "https://www.facebook.com/profile.php?id=100067911664126"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "MFOUNDI",
+      "parti": "MRC",
+      "tete": "KAMTO MAURICE",
+      "decision": "écartée par le Conseil constitutionnel (recours du MINAT et du RDPC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://fr.journalducameroun.com/cameroun-le-conseil-constitutionnel-ordonne-le-rejet-de-la-liste-du-mrc-dans-le-mfoundi/",
+        "https://cameroun24.net/article/77428-legislatives-2027-le-mrc-elimine-dans-le-mfoundi-et-le-wouri-est-kamto-et-nintcheu-hors-course.html",
+        "https://www.africaradio.com/actualite-117931-cameroun-la-candidature-de-l-opposant-maurice-kamto-invalidee-aux-legislatives"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "FORDAC",
+      "tete": "YEBCHUE SEMENOU ROMARIC",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "MP3",
+      "tete": "KOUGANG LOUIS LE GRAND",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "MRC",
+      "tete": "BONBONGUI ROSE",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "SDF",
+      "tete": "DJEUMENI BENILDE",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "UMS",
+      "tete": "MOUSSAVOU NTCHOUAYANG CYRIL",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "UNDP",
+      "tete": "ELONGUE TECLAIRE",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "NDE",
+      "parti": "PSG",
+      "tete": "MBIENOU KOUADJO RODRIGUE STEVEN",
+      "decision": "écartée par le Conseil constitutionnel (recours de J. F. Famawa, RDPC : identité d'un candidat et genre), annoncée le 22 décembre",
+      "date": "2026-12-22",
+      "sources": [
+        "https://cameroun24.net/article/77479-nde-la-liste-nbienou-rayee-mais-famawa-n-aura-pas-la-route-libre-le-mrc-de-rosange-jiemeni-est-bien-la.html",
+        "https://237actu.com/legislatives-2027-steven-mbienou-recale-pour-des-irregularites-sur-sa-liste/",
+        "https://www.facebook.com/NouraneFosterOfficiel",
+        "https://www.facebook.com/profile.php?id=100067911664126"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "NKAM",
+      "parti": "PCRN",
+      "tete": "LOMBAT DIBACK SERGE ALEXIS",
+      "decision": "écartée par le Conseil constitutionnel (recours de l'USP : genre et composante sociologique)",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77476-conseil-constitutionnel-le-mrc-perd-trois-listes-et-en-garde-deux-le-psg-recale-dans-quatre-circonscriptions-le-fpd-elimine-car-suspendu.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Wouri-Est",
+      "parti": "MRC",
+      "tete": "NINTCHEU JEAN MICHEL",
+      "decision": "écartée par le Conseil constitutionnel (recours du RDPC et du PADDEC : double appartenance MRC et FCC)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77428-legislatives-2027-le-mrc-elimine-dans-le-mfoundi-et-le-wouri-est-kamto-et-nintcheu-hors-course.html"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "Babadjou",
+      "parti": "MRC",
+      "tete": "DAGA LUDOVIE",
+      "decision": "écartée par le tribunal administratif de Bafoussam (composante sociologique), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
+        "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "Bangangte",
+      "parti": "MRC",
+      "tete": "NGABET NGONGANG ACHILLE JOEL",
+      "decision": "écartée par le tribunal administratif de Bafoussam (composante sociologique), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
+        "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "Batcham",
+      "parti": "MRC",
+      "tete": "KOUMEKA CHRETIEN",
+      "decision": "écartée par le tribunal administratif de Bafoussam (composante sociologique), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
+        "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "Fokoue",
+      "parti": "MRC",
+      "tete": "NGOULAH MAURICE",
+      "decision": "écartée par le tribunal administratif de Bafoussam (composante sociologique), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
+        "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "Kekem",
+      "parti": "MRC",
+      "tete": "NKOUDOH MBERKEP HAROLD MARONI",
+      "decision": "écartée par le tribunal administratif de Bafoussam (composante sociologique), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
+        "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    }
+  ],
+  "a_surveiller": [
+    "Législatives, en délibéré au Conseil constitutionnel : HAUT-NKAM MRC et UPP, Mayo-Danay-Est RDPC, Mayo-Sava UDC, Mayo-Tsanaga-Nord MRC, Mbam-et-Kim JOUVENCE-JCP, MENOUA KUMZSE, MRC, PADDEC et UPC, NDIAN SDF.",
+    "Municipales, DOUALA I MRC : écartée selon vox237, aucune décision trouvée dans la presse au 22 décembre. Laissée en place.",
+    "Municipales, DOUALA III MRC : écartée selon vox237, mais la presse rapporte le rejet du recours du RDPC (Yves Abama) par le tribunal administratif du Littoral le 18 décembre. Laissée en place.",
+    "Législatives, Diamaré-Nord RP : écartée selon une seule source (cameroun24, à confirmer), recours rejeté selon vox237. Laissée en place.",
+    "Législatives, Moungo-Sud PDC : recours du MRC rejeté, liste maintenue.",
+    "Municipales, MAROUA III FDP : si c'est le Front populaire pour le développement (FPD), suspendu par le MINAT (lettre reçue par ELECAM le 3 décembre), la liste pourrait être contestée. Laissée en place.",
+    "Listes rétablies par le Conseil constitutionnel ou un tribunal administratif : noms des candidats pas encore publiés, donc pas ajoutées."
+  ]
+}
