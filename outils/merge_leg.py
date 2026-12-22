@@ -41,6 +41,16 @@ for r in rows:
         lists.append({'region': r['region'], 'departement': norm(r['departement']), 'circonscription': norm(r['circonscription']),
                       'sieges': r['circ_sieges'] or r['departement_sieges'], 'parti': r['parti'],
                       'candidats': [{'t': r['titulaire'], 's': r['suppleant']}], 'pages': [r['imprimee']]})
+# Une liste réimprimée telle quelle en haut de la page suivante n'en fait qu'une
+# (ANDP, Mayo-Danay-Est, pages 21 et 22 de la résolution).
+uniques = []
+for l in lists:
+    p = uniques[-1] if uniques else None
+    if p and (p['circonscription'], p['parti'], p['candidats']) == (l['circonscription'], l['parti'], l['candidats']):
+        p['pages'] += [x for x in l['pages'] if x not in p['pages']]
+    else:
+        uniques.append(l)
+lists = uniques
 print('lignes', len(rows), 'listes', len(lists))
 print('régions', collections.Counter(l['region'] for l in lists))
 circ = {}
