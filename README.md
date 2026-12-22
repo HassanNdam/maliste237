@@ -23,6 +23,15 @@ Site statique (HTML, CSS, JavaScript sans framework, JSON), pensé pour la 3G et
 
 Envoyer par FTP à la racine du domaine : `index.html`, `.htaccess`, `robots.txt`, `sitemap.xml`, `site.webmanifest`, `assets/`, `branding/`, `data/` (sauf `data/sources/`). Le `.htaccess` force HTTPS sans www, compresse et met en cache.
 
+## Mise à jour après les recours
+
+1. Noter la décision dans `data/sources/recours-2027.json` : retrait (liste écartée, retirée ou imprimée en double) ou ajout (liste rétablie, avec les noms publiés par une source officielle), toujours avec sa date et ses sources.
+2. `python outils/appliquer_recours.py` : applique les retraits et les ajouts (`--verifier` pour voir sans écrire).
+3. `python outils/maj_chiffres.py AAAA-MM-JJ` : met à jour les chiffres et la date de mise à jour dans les textes.
+4. Vérifier en local, puis préparer le paquet de mise en ligne.
+
+Les anomalies du document d'ELECAM sont décrites dans `data/sources/anomalies-elecam.md`.
+
 ## Arborescence
 
 | Dossier | Contenu |
