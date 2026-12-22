@@ -13,6 +13,9 @@ ses sources) et met à jour data/legislatives-2027.json et data/municipales-2027
   officiel). Une liste de la résolution retirée puis rétablie (en appel, par exemple)
   garde ses "pages" d'origine : reprendre l'enregistrement dans l'historique Git et
   changer son entrée "retirer" en "ajouter" (une même liste ne peut pas avoir les deux).
+  Une liste rétablie dont les noms ne sont pas encore publiés s'ajoute avec
+  "candidats": [] : le site affiche « Noms bientôt publiés ». Quand les noms paraissent,
+  les mettre dans la même entrée : le script remplace alors la liste déjà ajoutée.
 
 Le script peut être relancé sans risque : un changement déjà fait est signalé et ignoré.
 Au moindre problème, il s'arrête sans rien écrire. À relancer après toute reconstruction
@@ -41,6 +44,8 @@ CHAMPS = {
 
 
 def tete(liste):
+    if not liste['candidats']:
+        return ''
     c = liste['candidats'][0]
     return c['t'] if isinstance(c, dict) else c
 
@@ -58,7 +63,9 @@ def verifier_ajout(election, champ, x, listes):
         pbs.append('candidats attendus sous la forme {"t": titulaire, "s": suppléant}')
     if election == 'municipales' and not all(isinstance(c, str) and c for c in cands):
         pbs.append('candidats attendus sous la forme d\'une liste de noms')
-    if len(cands) != x['sieges']:
+    if not cands and (x['pages'] or not (src.get('fr') and src.get('en'))):
+        pbs.append('une liste sans noms doit avoir "pages": [] et une "source" avec "fr" et "en"')
+    if cands and len(cands) != x['sieges']:
         pbs.append(f"{len(cands)} candidats pour {x['sieges']} sièges")
     voisines = [y for y in listes if y[champ] == x[champ]]
     if not voisines:
@@ -85,21 +92,31 @@ def main():
     for election, (nom, champ, fmt) in FICHIERS.items():
         chemin = os.path.join(DATA, nom)
         listes = json.load(open(chemin, encoding='utf-8'))
-        a_retirer, a_ajouter = set(), []
+        a_retirer, a_ajouter, a_remplacer = set(), [], {}
         for d in (d for d in decisions if d['election'] == election):
             action = d.get('action', 'retirer')
             if action == 'ajouter':
                 x = d['liste']
                 lieu, parti = x[champ], x['parti']
-                if any(y[champ] == lieu and y['parti'] == parti for y in listes):
-                    print(f"  présente : {lieu} · {parti}, déjà ajoutée ?")
-                    continue
                 pbs = verifier_ajout(election, champ, x, listes)
                 if pbs:
                     erreurs += [f"{election} {lieu} {parti} : {p}" for p in pbs]
                     continue
-                a_ajouter.append({k: x[k] for k in CHAMPS[election] + ['source'] if k in x})
-                print(f"  ajoutée : {lieu} · {parti} ({tete(x)}), {d['decision']}")
+                rec = {k: x[k] for k in CHAMPS[election] + ['source'] if k in x}
+                deja = [i for i, y in enumerate(listes) if y[champ] == lieu and y['parti'] == parti]
+                if deja:
+                    y = listes[deja[0]]
+                    # seule une liste ajoutée par ce fichier (sans noms ou avec une source) se met à jour
+                    if y == rec:
+                        print(f"  présente : {lieu} · {parti}, déjà ajoutée")
+                    elif not y['candidats'] or 'source' in y:
+                        a_remplacer[deja[0]] = rec
+                        print(f"  mise à jour : {lieu} · {parti} ({tete(x) or 'noms à venir'})")
+                    else:
+                        erreurs.append(f"{election} {lieu} {parti} : une liste de ce parti existe déjà (celle de la résolution)")
+                    continue
+                a_ajouter.append(rec)
+                print(f"  ajoutée : {lieu} · {parti} ({tete(x) or 'noms à venir'}), {d['decision']}")
                 continue
             if action != 'retirer':
                 erreurs.append(f"{election} : action inconnue « {action} »")
@@ -114,12 +131,12 @@ def main():
                 print(f"  absente : {lieu} · {d['parti']} ({d['tete']}), déjà retirée ?")
             else:
                 erreurs.append(f"{election} {lieu} {d['parti']} : {len(trouvees)} listes correspondent")
-        resultat = [x for i, x in enumerate(listes) if i not in a_retirer]
+        resultat = [a_remplacer.get(i, x) for i, x in enumerate(listes) if i not in a_retirer]
         for x in a_ajouter:  # rangée après la dernière liste du même lieu
             pos = max(i for i, y in enumerate(resultat) if y[champ] == x[champ]) + 1
             resultat.insert(pos, x)
         print(f"{nom} : {len(listes)} -> {len(resultat)} listes")
-        if a_retirer or a_ajouter:
+        if a_retirer or a_ajouter or a_remplacer:
             ecritures.append((chemin, json.dumps(resultat, **fmt)))
     if erreurs:
         print("Rien n'a été écrit :", *erreurs, sep='\n  ')

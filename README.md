@@ -4,8 +4,8 @@ En ligne : **https://maliste237.fr**
 
 Carte et annuaire **indépendants et bilingues (FR / EN)** des listes candidates aux élections **municipales et législatives du 7 février 2027 au Cameroun**.
 
-- 853 listes municipales, 359 communes, 26 047 candidats
-- 315 listes législatives, 85 circonscriptions, 180 sièges
+- 860 listes municipales, 359 communes, 26 022 candidats
+- 327 listes législatives, 85 circonscriptions, 180 sièges
 - Carte des 360 communes, recherche par commune, parti ou candidat, page par parti
 
 Site **non affilié à ELECAM ni à aucun parti**. Partis et listes toujours par ordre alphabétique, chaque liste renvoie à sa page dans la résolution officielle.
@@ -58,7 +58,7 @@ Messages de commit : `feat:`, `fix:`, `data:`, `docs:`, `style:`, `chore:`.
 
 ## Sources et licences
 
-- Listes : résolutions ELECAM du 8 décembre 2026 (municipales, et n° 018 pour les législatives), moins les listes écartées après recours : voir `data/sources/recours-2027.json`, appliqué par `outils/appliquer_recours.py`
+- Listes : résolutions ELECAM du 8 décembre 2026 (municipales, et n° 018 pour les législatives), mises à jour après les recours (listes écartées retirées, listes rétablies ajoutées, avec « Noms bientôt publiés » tant que leurs candidats ne sont pas connus) : voir `data/sources/recours-2027.json`, appliqué par `outils/appliquer_recours.py`
 - Contours : [geoBoundaries](https://www.geoboundaries.org/) CMR (ADM1 CC BY 3.0, ADM2 CC BY 4.0, ADM3 ODbL 1.0)
 - Polices : Parkinsans et Onest (SIL OFL)
 
