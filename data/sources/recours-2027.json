@@ -230,6 +230,18 @@
       ]
     },
     {
+      "election": "municipales",
+      "commune": "Kekem",
+      "parti": "UPP",
+      "tete": "KEMENI DIEUDONNE",
+      "decision": "écartée par le tribunal administratif de Bafoussam selon Cameroon Tribune (quotidien officiel), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83754/fr.html/ouest-le-verdict-tombe-louest",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html"
+      ]
+    },
+    {
       "election": "legislatives",
       "circonscription": "Mayo-Danay-Sud",
       "parti": "MDC",
@@ -791,6 +803,138 @@
       "sources": [
         "https://www.facebook.com/MimiMefoInfoFrancais"
       ]
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Bafoussam selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-19",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83754/fr.html/ouest-le-verdict-tombe-louest"
+      ],
+      "liste": {
+        "region": "OUEST",
+        "departement": "MENOUA",
+        "commune": "Fongo-Tongo",
+        "sieges": 25,
+        "parti": "PADDEC",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Bafoussam (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Bafoussam administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Bafoussam selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-19",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83754/fr.html/ouest-le-verdict-tombe-louest"
+      ],
+      "liste": {
+        "region": "OUEST",
+        "departement": "MENOUA",
+        "commune": "NKONG-ZEM",
+        "sieges": 41,
+        "parti": "UNDP",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Bafoussam (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Bafoussam administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Bafoussam selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-19",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83754/fr.html/ouest-le-verdict-tombe-louest"
+      ],
+      "liste": {
+        "region": "OUEST",
+        "departement": "NOUN",
+        "commune": "Malantouen",
+        "sieges": 35,
+        "parti": "PEUPLE",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Bafoussam (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Bafoussam administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Bafoussam selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-19",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83754/fr.html/ouest-le-verdict-tombe-louest"
+      ],
+      "liste": {
+        "region": "OUEST",
+        "departement": "NOUN",
+        "commune": "Malantouen",
+        "sieges": 35,
+        "parti": "RDC",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Bafoussam (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Bafoussam administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Bafoussam selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-19",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83754/fr.html/ouest-le-verdict-tombe-louest"
+      ],
+      "liste": {
+        "region": "OUEST",
+        "departement": "NOUN",
+        "commune": "Magba",
+        "sieges": 25,
+        "parti": "MRC",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Bafoussam (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Bafoussam administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Bafoussam selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-19",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83754/fr.html/ouest-le-verdict-tombe-louest"
+      ],
+      "liste": {
+        "region": "OUEST",
+        "departement": "HAUT-NKAM",
+        "commune": "Bana",
+        "sieges": 25,
+        "parti": "UMS",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Bafoussam (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Bafoussam administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
     }
   ],
   "a_surveiller": [
@@ -808,6 +952,9 @@
     "Législatives, Diamaré-Nord RP : écartée selon une seule source (cameroun24), recours rejeté selon vox237. Laissée en place.",
     "Municipales, MAROUA III FDP : si c'est le FPD suspendu par le MINAT, la liste pourrait être contestée. Laissée en place.",
     "Législatives, délibérés du 21 décembre : aucune décision lue en audience trouvée au 23 décembre (vox237, presse, site du Conseil). Noms des listes « Noms bientôt publiés » : toujours rien de publié au 23 décembre.",
-    "Bilan provisoire du MRC (camer.be, 23 décembre) : listes rétablies à Njinikom, Bamenda 1er, Mogode, MOZOGO et dans le Mayo-Sava ; seul le Mayo-Sava (législatives) est confirmé et affiché."
+    "Bilan provisoire du MRC (camer.be, 23 décembre) : listes rétablies à Njinikom, Bamenda 1er, Mogode, MOZOGO et dans le Mayo-Sava ; seul le Mayo-Sava (législatives) est confirmé et affiché.",
+    "Municipales, Monatélé PADDEC : le parti annonce sa liste en compétition (communiqué et carte du PADDEC, situation au 22 décembre 2026) ; recours contre le rejet d'ELECAM (candidats mineurs) plaidé au tribunal administratif de Yaoundé (Cameroon Tribune du 11 décembre, camer.be du 13 décembre), aucun jugement trouvé dans la presse au 23 décembre. Non ajoutée.",
+    "Législatives, MENOUA PADDEC : le parti se dit toujours en compétition au 22 décembre (communiqué du PADDEC) alors que la liste est en délibéré au Conseil constitutionnel. Laissée en place.",
+    "Municipales, tribunal administratif de Bafoussam : sept noms de candidats à corriger par ELECAM (erreurs matérielles), communes non citées (Cameroon Tribune, 22 décembre). À reprendre quand ELECAM publiera les listes corrigées."
   ]
 }
