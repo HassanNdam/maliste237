@@ -1,0 +1,813 @@
+{
+  "maj": "2026-12-23",
+  "note": "Listes retirées des données après la publication d'ELECAM du 8 décembre 2026, par décision de justice ou parce que le document d'ELECAM les imprime en double (voir anomalies-elecam.md). Une décision du Conseil constitutionnel s'applique dès sa lecture en audience publique (loi n° 2004/004, art. 4) ; aucune n'est encore publiée sur conseilconstitutionnel.cm. Les tribunaux administratifs ne publient pas leurs jugements : ils sont connus par la presse, et l'appel devant la Chambre administrative de la Cour suprême peut rétablir une liste. Les noms de circonscription et de commune sont écrits comme dans les fichiers de données. Appliquer avec : python outils/appliquer_recours.py",
+  "listes": [
+    {
+      "election": "legislatives",
+      "circonscription": "Diamaré-Nord",
+      "parti": "ACC",
+      "tete": "OUSMANOU",
+      "decision": "écartée par le Conseil constitutionnel (recours du RDPC : genre)",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77476-conseil-constitutionnel-le-mrc-perd-trois-listes-et-en-garde-deux-le-psg-recale-dans-quatre-circonscriptions-le-fpd-elimine-car-suspendu.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Lekie-Est",
+      "parti": "OMP",
+      "tete": "ONANA BENOIT BERTRAND",
+      "decision": "écartée par le Conseil constitutionnel (recours du RDPC : double investiture)",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77476-conseil-constitutionnel-le-mrc-perd-trois-listes-et-en-garde-deux-le-psg-recale-dans-quatre-circonscriptions-le-fpd-elimine-car-suspendu.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "MENOUA",
+      "parti": "PSG",
+      "tete": "FOTSING FIRMIN BOULER",
+      "decision": "écartée par le Conseil constitutionnel (recours du MRC : liste sans femme)",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77467-conseil-constitutionnel-66-dossiers-juges-le-rdpc-maintenu-le-mrc-perd-les-hauts-plateaux-six-listes-recalees-pour-non-respect-du-genre.html",
+        "https://www.shango.media/cameroun-actuel-legislatives-2027-le-psg-de-firmin-fotsing-bouler-ecarte-dans-la-menoua-pour-une-liste-sans-femmes-12170250",
+        "https://www.facebook.com/profile.php?id=100067911664126"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "MFOUNDI",
+      "parti": "MRC",
+      "tete": "KAMTO MAURICE",
+      "decision": "écartée par le Conseil constitutionnel (recours du MINAT et du RDPC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://fr.journalducameroun.com/cameroun-le-conseil-constitutionnel-ordonne-le-rejet-de-la-liste-du-mrc-dans-le-mfoundi/",
+        "https://cameroun24.net/article/77428-legislatives-2027-le-mrc-elimine-dans-le-mfoundi-et-le-wouri-est-kamto-et-nintcheu-hors-course.html",
+        "https://www.africaradio.com/actualite-117931-cameroun-la-candidature-de-l-opposant-maurice-kamto-invalidee-aux-legislatives"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "FORDAC",
+      "tete": "YEBCHUE SEMENOU ROMARIC",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "MP3",
+      "tete": "KOUGANG LOUIS LE GRAND",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "MRC",
+      "tete": "BONBONGUI ROSE",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "SDF",
+      "tete": "DJEUMENI BENILDE",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "UMS",
+      "tete": "MOUSSAVOU NTCHOUAYANG CYRIL",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Moungo-Sud",
+      "parti": "UNDP",
+      "tete": "ELONGUE TECLAIRE",
+      "decision": "écartée par le Conseil constitutionnel (recours d'A. Elimbi Lobè, PDC : composante sociologique)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-la-composante-sociologique-au-centre-du-contentieux-des-legislatives-de-2027_203832.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "NDE",
+      "parti": "PSG",
+      "tete": "MBIENOU KOUADJO RODRIGUE STEVEN",
+      "decision": "écartée par le Conseil constitutionnel (recours de J. F. Famawa, RDPC : identité d'un candidat et genre), annoncée le 22 décembre",
+      "date": "2026-12-22",
+      "sources": [
+        "https://cameroun24.net/article/77479-nde-la-liste-nbienou-rayee-mais-famawa-n-aura-pas-la-route-libre-le-mrc-de-rosange-jiemeni-est-bien-la.html",
+        "https://237actu.com/legislatives-2027-steven-mbienou-recale-pour-des-irregularites-sur-sa-liste/",
+        "https://www.facebook.com/NouraneFosterOfficiel",
+        "https://www.facebook.com/profile.php?id=100067911664126"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "NKAM",
+      "parti": "PCRN",
+      "tete": "LOMBAT DIBACK SERGE ALEXIS",
+      "decision": "écartée par le Conseil constitutionnel (recours de l'USP : genre et composante sociologique)",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77476-conseil-constitutionnel-le-mrc-perd-trois-listes-et-en-garde-deux-le-psg-recale-dans-quatre-circonscriptions-le-fpd-elimine-car-suspendu.html"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Wouri-Est",
+      "parti": "MRC",
+      "tete": "NINTCHEU JEAN MICHEL",
+      "decision": "écartée par le Conseil constitutionnel (recours du RDPC et du PADDEC : double appartenance MRC et FCC)",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77428-legislatives-2027-le-mrc-elimine-dans-le-mfoundi-et-le-wouri-est-kamto-et-nintcheu-hors-course.html"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "Babadjou",
+      "parti": "MRC",
+      "tete": "DAGA LUDOVIE",
+      "decision": "écartée par le tribunal administratif de Bafoussam (composante sociologique), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
+        "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "Bangangte",
+      "parti": "MRC",
+      "tete": "NGABET NGONGANG ACHILLE JOEL",
+      "decision": "écartée par le tribunal administratif de Bafoussam (composante sociologique), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
+        "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "Batcham",
+      "parti": "MRC",
+      "tete": "KOUMEKA CHRETIEN",
+      "decision": "écartée par le tribunal administratif de Bafoussam (composante sociologique), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
+        "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "Fokoue",
+      "parti": "MRC",
+      "tete": "NGOULAH MAURICE",
+      "decision": "écartée par le tribunal administratif de Bafoussam (composante sociologique), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
+        "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "Kekem",
+      "parti": "MRC",
+      "tete": "NKOUDOH MBERKEP HAROLD MARONI",
+      "decision": "écartée par le tribunal administratif de Bafoussam (composante sociologique), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-19",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77440-bafoussam-tranche-6-listes-disqualifiees-dont-5-du-mrc-bangangte-baham-et-fokoue-touchees.html",
+        "https://www.camer.be/actualites/politique/cameroun-contentieux-pre-electoral-a-louest-guerre-des-milliardaires-le-mrc-decapite-de-nuit"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Mayo-Danay-Sud",
+      "parti": "MDC",
+      "tete": "YONGA",
+      "decision": "doublon dû à une erreur du document d'ELECAM (p. 23), le binôme YONGA / DAGUEBA VIVIANE est déjà la liste MDR de Mayo-Danay-Est (p. 21), et le MDC a une autre liste dans Mayo-Danay-Sud (NGUEDAM ALBERT), maintenue par le Conseil constitutionnel",
+      "date": "2026-12-22",
+      "sources": [
+        "https://vox237.org/#/carte-candidats",
+        "https://vox237.org/#/recours"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77426-conseil-constitutionnel-remy-nama-ouvre-le-bal-rachel-yaoudam-et-le-mrc-repeches-elecam-recale-sur-plusieurs-listes.html",
+        "https://www.camer.be/index.php/amp/actualites/politique/cameroun-urgent-la-cour-constitutionnelle-valide-la-candidature-de-abdouraman-hamadou-babba",
+        "https://www.lebledparle.com/legislatives-2027-abdouraman-hamadou-babba-rehabilite-par-le-conseil-constitutionnel-dans-la-benoue-ouest/"
+      ],
+      "liste": {
+        "region": "NORD",
+        "departement": "BÉNOUÉ",
+        "circonscription": "Bénoué-Ouest",
+        "sieges": 2,
+        "parti": "PS",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 18 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 18 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77476-conseil-constitutionnel-le-mrc-perd-trois-listes-et-en-garde-deux-le-psg-recale-dans-quatre-circonscriptions-le-fpd-elimine-car-suspendu.html"
+      ],
+      "liste": {
+        "region": "NORD",
+        "departement": "BÉNOUÉ",
+        "circonscription": "Bénoué-Ouest",
+        "sieges": 2,
+        "parti": "PSG",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 21 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 21 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-18",
+      "sources": [
+        "https://cameroun24.net/article/77426-conseil-constitutionnel-remy-nama-ouvre-le-bal-rachel-yaoudam-et-le-mrc-repeches-elecam-recale-sur-plusieurs-listes.html",
+        "https://www.lebledparle.com/legislatives-2027-ce-quil-faut-retenir-de-la-journee-du-18-decembre-au-conseil-constitutionnel/"
+      ],
+      "liste": {
+        "region": "OUEST",
+        "departement": "HAUT-NKAM",
+        "circonscription": "HAUT-NKAM",
+        "sieges": 3,
+        "parti": "SDF",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 18 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 18 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77426-conseil-constitutionnel-remy-nama-ouvre-le-bal-rachel-yaoudam-et-le-mrc-repeches-elecam-recale-sur-plusieurs-listes.html"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "MAYO-TSANAGA",
+        "circonscription": "Mayo-Tsanaga-Nord",
+        "sieges": 4,
+        "parti": "UNDP",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 18 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 18 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77476-conseil-constitutionnel-le-mrc-perd-trois-listes-et-en-garde-deux-le-psg-recale-dans-quatre-circonscriptions-le-fpd-elimine-car-suspendu.html"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "MAYO-TSANAGA",
+        "circonscription": "Mayo-Tsanaga-Nord",
+        "sieges": 4,
+        "parti": "MFP",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 21 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 21 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77426-conseil-constitutionnel-remy-nama-ouvre-le-bal-rachel-yaoudam-et-le-mrc-repeches-elecam-recale-sur-plusieurs-listes.html",
+        "https://www.lebledparle.com/legislatives-2027-mamadou-mota-rehabilite-dans-le-mayo-sava-le-mrc-obtient-trois-decisions-favorables/"
+      ],
+      "liste": {
+        "region": "LITTORAL",
+        "departement": "SANAGA-MARITIME",
+        "circonscription": "SANAGA-MARITIME",
+        "sieges": 3,
+        "parti": "MRC",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 18 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 18 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77426-conseil-constitutionnel-remy-nama-ouvre-le-bal-rachel-yaoudam-et-le-mrc-repeches-elecam-recale-sur-plusieurs-listes.html",
+        "https://cameroun24.net/article/77479-nde-la-liste-nbienou-rayee-mais-famawa-n-aura-pas-la-route-libre-le-mrc-de-rosange-jiemeni-est-bien-la.html",
+        "https://www.lebledparle.com/legislatives-2027-le-conseil-constitutionnel-rehabilite-la-liste-du-mrc-dans-le-nde-video/"
+      ],
+      "liste": {
+        "region": "OUEST",
+        "departement": "NDÉ",
+        "circonscription": "NDE",
+        "sieges": 2,
+        "parti": "MRC",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 18 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 18 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77426-conseil-constitutionnel-remy-nama-ouvre-le-bal-rachel-yaoudam-et-le-mrc-repeches-elecam-recale-sur-plusieurs-listes.html",
+        "https://www.lebledparle.com/legislatives-2027-mamadou-mota-rehabilite-dans-le-mayo-sava-le-mrc-obtient-trois-decisions-favorables/"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "MAYO-SAVA",
+        "circonscription": "MAYO-SAVA",
+        "sieges": 4,
+        "parti": "MRC",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 18 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 18 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77476-conseil-constitutionnel-le-mrc-perd-trois-listes-et-en-garde-deux-le-psg-recale-dans-quatre-circonscriptions-le-fpd-elimine-car-suspendu.html"
+      ],
+      "liste": {
+        "region": "LITTORAL",
+        "departement": "NKAM",
+        "circonscription": "NKAM",
+        "sieges": 1,
+        "parti": "MRC",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 21 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 21 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77467-conseil-constitutionnel-66-dossiers-juges-le-rdpc-maintenu-le-mrc-perd-les-hauts-plateaux-six-listes-recalees-pour-non-respect-du-genre.html",
+        "https://cameroun24.net/article/77476-conseil-constitutionnel-le-mrc-perd-trois-listes-et-en-garde-deux-le-psg-recale-dans-quatre-circonscriptions-le-fpd-elimine-car-suspendu.html"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "MAYO-KANI",
+        "circonscription": "Mayo-Kani-Sud",
+        "sieges": 2,
+        "parti": "MRC",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 21 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 21 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-21",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://cameroun24.net/article/77467-conseil-constitutionnel-66-dossiers-juges-le-rdpc-maintenu-le-mrc-perd-les-hauts-plateaux-six-listes-recalees-pour-non-respect-du-genre.html"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "MAYO-DANAY",
+        "circonscription": "Mayo-Danay-Sud",
+        "sieges": 1,
+        "parti": "UNIVERS",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 21 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 21 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "legislatives",
+      "action": "ajouter",
+      "decision": "rétablie par le Conseil constitutionnel après un rejet d'ELECAM ; noms des candidats pas encore publiés",
+      "date": "2026-12-18",
+      "sources": [
+        "https://vox237.org/#/recours",
+        "https://www.cameroon-tribune.cm/articles/12362/fr/contentieux-legislatives-le-choc-arguments"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "DIAMARÉ",
+        "circonscription": "Diamaré-Centre",
+        "sieges": 2,
+        "parti": "FPD",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le Conseil constitutionnel le 18 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Constitutional Council on 18 December 2026. Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Maroua selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83807/fr.html/maroua-fortunes-diverses"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "DIAMARÉ",
+        "commune": "MAROUA I",
+        "sieges": 35,
+        "parti": "UNDP",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Maroua (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Maroua administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Maroua selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83807/fr.html/maroua-fortunes-diverses"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "DIAMARÉ",
+        "commune": "MAROUA II",
+        "sieges": 35,
+        "parti": "UNDP",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Maroua (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Maroua administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Maroua selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83807/fr.html/maroua-fortunes-diverses"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "DIAMARÉ",
+        "commune": "MAROUA III",
+        "sieges": 35,
+        "parti": "UNDP",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Maroua (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Maroua administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Maroua selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83807/fr.html/maroua-fortunes-diverses"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "MAYO-TSANAGA",
+        "commune": "Mokolo",
+        "sieges": 61,
+        "parti": "UNDP",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Maroua (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Maroua administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Maroua selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83807/fr.html/maroua-fortunes-diverses"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "MAYO-KANI",
+        "commune": "Kaele",
+        "sieges": 41,
+        "parti": "UNDP",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Maroua (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Maroua administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Maroua selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83807/fr.html/maroua-fortunes-diverses"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "MAYO-DANAY",
+        "commune": "Yagoua",
+        "sieges": 41,
+        "parti": "UNDP",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Maroua (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Maroua administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Maroua selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83807/fr.html/maroua-fortunes-diverses"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "LOGONE-ET-CHARI",
+        "commune": "Logone-Birni",
+        "sieges": 25,
+        "parti": "UNDP",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Maroua (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Maroua administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Bamenda selon Cameroon Tribune (quotidien officiel) ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83805/fr.html/north-west-parties-now-know-councils-for-competition"
+      ],
+      "liste": {
+        "region": "NORD-OUEST",
+        "departement": "MOMO",
+        "commune": "Batibo",
+        "sieges": 41,
+        "parti": "RDPC",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Bamenda (Cameroon Tribune, 22 décembre 2026). Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Bamenda administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
+        }
+      }
+    },
+    {
+      "election": "municipales",
+      "commune": "Pette",
+      "parti": "ACC",
+      "tete": "IBRAHIM ABBA",
+      "decision": "écartée par le tribunal administratif de Maroua selon Cameroon Tribune (quotidien officiel), appel possible devant la Chambre administrative de la Cour suprême",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83807/fr.html/maroua-fortunes-diverses"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "YAOUNDE I",
+      "parti": "MRC",
+      "tete": "AMBASSA ABRAHAM BIENVENU",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "date": "2026-12-23",
+      "sources": [
+        "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
+        "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
+        "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "YAOUNDE II",
+      "parti": "MRC",
+      "tete": "BILOA EFFA",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "date": "2026-12-23",
+      "sources": [
+        "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
+        "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
+        "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "YAOUNDE IV",
+      "parti": "MRC",
+      "tete": "NOAH TIRIANE BALBINE NADEGE",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "date": "2026-12-23",
+      "sources": [
+        "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
+        "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
+        "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "YAOUNDE V",
+      "parti": "MRC",
+      "tete": "BALLA ESSAMA JEAN PATRICK",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "date": "2026-12-23",
+      "sources": [
+        "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
+        "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
+        "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "YAOUNDE VII",
+      "parti": "MRC",
+      "tete": "EYENGA AYISSI MARIE PRUDENCE",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "date": "2026-12-23",
+      "sources": [
+        "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
+        "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
+        "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "NDIAN",
+      "parti": "SDF",
+      "tete": "ILLOH EMOBE INGEKE",
+      "decision": "écartée par le Conseil constitutionnel (recours du RDPC : composante sociologique, OKON ROLAND NJUMA et GEORGIANA YOTAH BEA originaires de Mudemba, Bamuso non représenté), annoncée par Mimi Mefo Info le 22 décembre",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.facebook.com/MimiMefoInfoFrancais"
+      ]
+    }
+  ],
+  "a_surveiller": [
+    "Législatives, en délibéré au Conseil constitutionnel : HAUT-NKAM MRC et UPP, Mayo-Danay-Est RDPC, MAYO-SAVA UDC, Mayo-Tsanaga-Nord MRC, Mbam-et-Kim JOUVENCE-JCP, MENOUA KUMZSE, MRC, PADDEC et UPC ; demandes de rétablissement de UNIVERS (Diamaré-Ouest, Mayo-Tsanaga-Est) et SDF (Ngo-Ketunjia-Nord).",
+    "Rétablissements annoncés par vox237 seul, sans confirmation de presse, non ajoutés : Bénoué-Est UDC, Boumba-et-Ngoko UNDP, MENOUA UNDP, Mezam-Nord SDF (la presse cite le SDF rétabli au HAUT-NKAM).",
+    "MDR rétabli au Mayo-Kani-Sud selon cameroun24 (recours 48), au Mayo-Kani-Nord selon vox237 : non ajouté tant que le lieu n'est pas sûr.",
+    "Municipales, MRC rétabli selon le parti (Mamadou Mota), RFI (non confirmé) ou vox237, non ajouté : Mogode, MAROUA III, MOZOGO (commune de Mayo-Moskota), Mora, Njinikom, DOUALA IV, Wina, Yagoua (Yagoua : vox237 et cameroun24 du 21 décembre, d'après le compte rendu de l'avocat du collectif Sylvain Souop, proche du parti ; Maroua II en attente selon vox237). Cameroon Tribune du 22 décembre parle de décisions favorables au MRC à Maroua sans citer de commune.",
+    "Municipales, Mfoundi : le tribunal administratif de Yaoundé a invalidé les listes municipales du MRC sur recours du RDPC (camer.be, 237actu, afreeque, camerounactuel, 23 décembre ; la presse parle de « sept listes », le tableau d'ELECAM en a 6). Retirées : YAOUNDE I, II, IV, V, VII. YAOUNDE VI (OKO APPOLINAIRE LEGRAND) laissée en compétition selon l'éditeur, le 23 décembre : à confirmer par une source publiée. Le MRC annonce des appels.",
+    "Municipales : UNDP à Doukoula (RFI seul), « Cameroun Uni » rétabli quelque part (koaci seul) : non ajoutés.",
+    "Municipales, DOUALA I MRC : écartée selon vox237, aucune décision trouvée dans la presse. Laissée en place.",
+    "Municipales, DOUALA III MRC : écartée selon vox237, mais le recours du RDPC (Yves Abama) a été rejeté selon la presse. Laissée en place.",
+    "Chambre administrative de la Cour suprême : 7 appels reçus au 22 décembre (surtout région de l'Est), aucune décision (Cameroon Tribune) ; toujours aucune décision trouvée au 23 décembre. Les 5 listes MRC retirées à l'Ouest peuvent revenir en appel.",
+    "FPD : liste du Diamaré-Centre rétablie par le Conseil le 18 décembre alors que le parti est suspendu par le MINAT ; ELECAM dit se conformer aux décisions de justice (Cameroon Tribune, 22 décembre).",
+    "Têtes de liste annoncées par la presse pour des listes rétablies (à vérifier quand les noms seront publiés) : Abdouraman Hamadou Babba (PS, Bénoué-Ouest), Rachel Yaoudam (UNDP, Mayo-Tsanaga-Nord), Mamadou Mota (MRC, MAYO-SAVA), Éric Tadmon ou Rosange Jiemeni (MRC, NDE), Simon Nlemba (MRC, SANAGA-MARITIME).",
+    "Législatives, Diamaré-Nord RP : écartée selon une seule source (cameroun24), recours rejeté selon vox237. Laissée en place.",
+    "Municipales, MAROUA III FDP : si c'est le FPD suspendu par le MINAT, la liste pourrait être contestée. Laissée en place.",
+    "Législatives, délibérés du 21 décembre : aucune décision lue en audience trouvée au 23 décembre (vox237, presse, site du Conseil). Noms des listes « Noms bientôt publiés » : toujours rien de publié au 23 décembre.",
+    "Bilan provisoire du MRC (camer.be, 23 décembre) : listes rétablies à Njinikom, Bamenda 1er, Mogode, MOZOGO et dans le Mayo-Sava ; seul le Mayo-Sava (législatives) est confirmé et affiché."
+  ]
+}
