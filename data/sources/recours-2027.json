@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-22",
+  "maj": "2026-12-23",
   "note": "Listes retirées des données après la publication d'ELECAM du 8 décembre 2026, par décision de justice ou parce que le document d'ELECAM les imprime en double (voir anomalies-elecam.md). Une décision du Conseil constitutionnel s'applique dès sa lecture en audience publique (loi n° 2004/004, art. 4) ; aucune n'est encore publiée sur conseilconstitutionnel.cm. Les tribunaux administratifs ne publient pas leurs jugements : ils sont connus par la presse, et l'appel devant la Chambre administrative de la Cour suprême peut rétablir une liste. Les noms de circonscription et de commune sont écrits comme dans les fichiers de données. Appliquer avec : python outils/appliquer_recours.py",
   "listes": [
     {
@@ -716,14 +716,16 @@
     "Législatives, en délibéré au Conseil constitutionnel : HAUT-NKAM MRC et UPP, Mayo-Danay-Est RDPC, MAYO-SAVA UDC, Mayo-Tsanaga-Nord MRC, Mbam-et-Kim JOUVENCE-JCP, MENOUA KUMZSE, MRC, PADDEC et UPC, NDIAN SDF ; demandes de rétablissement de UNIVERS (Diamaré-Ouest, Mayo-Tsanaga-Est) et SDF (Ngo-Ketunjia-Nord).",
     "Rétablissements annoncés par vox237 seul, sans confirmation de presse, non ajoutés : Bénoué-Est UDC, Boumba-et-Ngoko UNDP, MENOUA UNDP, Mezam-Nord SDF (la presse cite le SDF rétabli au HAUT-NKAM).",
     "MDR rétabli au Mayo-Kani-Sud selon cameroun24 (recours 48), au Mayo-Kani-Nord selon vox237 : non ajouté tant que le lieu n'est pas sûr.",
-    "Municipales, MRC rétabli selon le parti (Mamadou Mota), RFI (non confirmé) ou vox237, non ajouté : Mogode, MAROUA III, MOZOGO (commune de Mayo-Moskota), Mora, Njinikom, DOUALA IV, Wina. Cameroon Tribune du 22 décembre parle de décisions favorables au MRC à Maroua sans citer de commune.",
+    "Municipales, MRC rétabli selon le parti (Mamadou Mota), RFI (non confirmé) ou vox237, non ajouté : Mogode, MAROUA III, MOZOGO (commune de Mayo-Moskota), Mora, Njinikom, DOUALA IV, Wina, Yagoua (Yagoua : vox237 et cameroun24 du 21 décembre, d'après le compte rendu de l'avocat du collectif Sylvain Souop, proche du parti ; Maroua II en attente selon vox237). Cameroon Tribune du 22 décembre parle de décisions favorables au MRC à Maroua sans citer de commune.",
+    "Municipales, Mfoundi : le tribunal administratif de Yaoundé aurait invalidé les « sept listes municipales » du MRC sur recours du RDPC (camer.be, 23 décembre, repris par afreeque et camerounactuel ; 237actu au conditionnel, « sous réserve de confirmation officielle »). Aucune commune ni date de jugement citée, et le tableau d'ELECAM n'a que 6 listes MRC dans le Mfoundi (YAOUNDE I, II, IV, V, VI et VII). Rien chez vox237 ni Cameroon Tribune. Laissées en place.",
     "Municipales : UNDP à Doukoula (RFI seul), « Cameroun Uni » rétabli quelque part (koaci seul) : non ajoutés.",
     "Municipales, DOUALA I MRC : écartée selon vox237, aucune décision trouvée dans la presse. Laissée en place.",
     "Municipales, DOUALA III MRC : écartée selon vox237, mais le recours du RDPC (Yves Abama) a été rejeté selon la presse. Laissée en place.",
-    "Chambre administrative de la Cour suprême : 7 appels reçus au 22 décembre (surtout région de l'Est), aucune décision (Cameroon Tribune). Les 5 listes MRC retirées à l'Ouest peuvent revenir en appel.",
+    "Chambre administrative de la Cour suprême : 7 appels reçus au 22 décembre (surtout région de l'Est), aucune décision (Cameroon Tribune) ; toujours aucune décision trouvée au 23 décembre. Les 5 listes MRC retirées à l'Ouest peuvent revenir en appel.",
     "FPD : liste du Diamaré-Centre rétablie par le Conseil le 18 décembre alors que le parti est suspendu par le MINAT ; ELECAM dit se conformer aux décisions de justice (Cameroon Tribune, 22 décembre).",
     "Têtes de liste annoncées par la presse pour des listes rétablies (à vérifier quand les noms seront publiés) : Abdouraman Hamadou Babba (PS, Bénoué-Ouest), Rachel Yaoudam (UNDP, Mayo-Tsanaga-Nord), Mamadou Mota (MRC, MAYO-SAVA), Éric Tadmon ou Rosange Jiemeni (MRC, NDE), Simon Nlemba (MRC, SANAGA-MARITIME).",
     "Législatives, Diamaré-Nord RP : écartée selon une seule source (cameroun24), recours rejeté selon vox237. Laissée en place.",
-    "Municipales, MAROUA III FDP : si c'est le FPD suspendu par le MINAT, la liste pourrait être contestée. Laissée en place."
+    "Municipales, MAROUA III FDP : si c'est le FPD suspendu par le MINAT, la liste pourrait être contestée. Laissée en place.",
+    "Législatives, délibérés du 21 décembre : aucune décision lue en audience trouvée au 23 décembre (vox237, presse, site du Conseil). Noms des listes « Noms bientôt publiés » : toujours rien de publié au 23 décembre."
   ]
 }
