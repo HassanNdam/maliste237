@@ -710,14 +710,95 @@
       "sources": [
         "https://www.cameroon-tribune.cm/article.html/83807/fr.html/maroua-fortunes-diverses"
       ]
+    },
+    {
+      "election": "municipales",
+      "commune": "YAOUNDE I",
+      "parti": "MRC",
+      "tete": "AMBASSA ABRAHAM BIENVENU",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "date": "2026-12-23",
+      "sources": [
+        "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
+        "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
+        "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "YAOUNDE II",
+      "parti": "MRC",
+      "tete": "BILOA EFFA",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "date": "2026-12-23",
+      "sources": [
+        "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
+        "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
+        "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "YAOUNDE IV",
+      "parti": "MRC",
+      "tete": "NOAH TIRIANE BALBINE NADEGE",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "date": "2026-12-23",
+      "sources": [
+        "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
+        "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
+        "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "YAOUNDE V",
+      "parti": "MRC",
+      "tete": "BALLA ESSAMA JEAN PATRICK",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "date": "2026-12-23",
+      "sources": [
+        "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
+        "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
+        "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+      ]
+    },
+    {
+      "election": "municipales",
+      "commune": "YAOUNDE VII",
+      "parti": "MRC",
+      "tete": "EYENGA AYISSI MARIE PRUDENCE",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "date": "2026-12-23",
+      "sources": [
+        "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
+        "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
+        "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+      ]
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "NDIAN",
+      "parti": "SDF",
+      "tete": "ILLOH EMOBE INGEKE",
+      "decision": "écartée par le Conseil constitutionnel (recours du RDPC : composante sociologique, OKON ROLAND NJUMA et GEORGIANA YOTAH BEA originaires de Mudemba, Bamuso non représenté), annoncée par Mimi Mefo Info le 22 décembre",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.facebook.com/MimiMefoInfoFrancais"
+      ]
     }
   ],
   "a_surveiller": [
-    "Législatives, en délibéré au Conseil constitutionnel : HAUT-NKAM MRC et UPP, Mayo-Danay-Est RDPC, MAYO-SAVA UDC, Mayo-Tsanaga-Nord MRC, Mbam-et-Kim JOUVENCE-JCP, MENOUA KUMZSE, MRC, PADDEC et UPC, NDIAN SDF ; demandes de rétablissement de UNIVERS (Diamaré-Ouest, Mayo-Tsanaga-Est) et SDF (Ngo-Ketunjia-Nord).",
+    "Législatives, en délibéré au Conseil constitutionnel : HAUT-NKAM MRC et UPP, Mayo-Danay-Est RDPC, MAYO-SAVA UDC, Mayo-Tsanaga-Nord MRC, Mbam-et-Kim JOUVENCE-JCP, MENOUA KUMZSE, MRC, PADDEC et UPC ; demandes de rétablissement de UNIVERS (Diamaré-Ouest, Mayo-Tsanaga-Est) et SDF (Ngo-Ketunjia-Nord).",
     "Rétablissements annoncés par vox237 seul, sans confirmation de presse, non ajoutés : Bénoué-Est UDC, Boumba-et-Ngoko UNDP, MENOUA UNDP, Mezam-Nord SDF (la presse cite le SDF rétabli au HAUT-NKAM).",
     "MDR rétabli au Mayo-Kani-Sud selon cameroun24 (recours 48), au Mayo-Kani-Nord selon vox237 : non ajouté tant que le lieu n'est pas sûr.",
     "Municipales, MRC rétabli selon le parti (Mamadou Mota), RFI (non confirmé) ou vox237, non ajouté : Mogode, MAROUA III, MOZOGO (commune de Mayo-Moskota), Mora, Njinikom, DOUALA IV, Wina, Yagoua (Yagoua : vox237 et cameroun24 du 21 décembre, d'après le compte rendu de l'avocat du collectif Sylvain Souop, proche du parti ; Maroua II en attente selon vox237). Cameroon Tribune du 22 décembre parle de décisions favorables au MRC à Maroua sans citer de commune.",
-    "Municipales, Mfoundi : le tribunal administratif de Yaoundé aurait invalidé les « sept listes municipales » du MRC sur recours du RDPC (camer.be, 23 décembre, repris par afreeque et camerounactuel ; 237actu au conditionnel, « sous réserve de confirmation officielle »). Aucune commune ni date de jugement citée, et le tableau d'ELECAM n'a que 6 listes MRC dans le Mfoundi (YAOUNDE I, II, IV, V, VI et VII). Rien chez vox237 ni Cameroon Tribune. Laissées en place.",
+    "Municipales, Mfoundi : le tribunal administratif de Yaoundé a invalidé les listes municipales du MRC sur recours du RDPC (camer.be, 237actu, afreeque, camerounactuel, 23 décembre ; la presse parle de « sept listes », le tableau d'ELECAM en a 6). Retirées : YAOUNDE I, II, IV, V, VII. YAOUNDE VI (OKO APPOLINAIRE LEGRAND) laissée en compétition selon l'éditeur, le 23 décembre : à confirmer par une source publiée. Le MRC annonce des appels.",
     "Municipales : UNDP à Doukoula (RFI seul), « Cameroun Uni » rétabli quelque part (koaci seul) : non ajoutés.",
     "Municipales, DOUALA I MRC : écartée selon vox237, aucune décision trouvée dans la presse. Laissée en place.",
     "Municipales, DOUALA III MRC : écartée selon vox237, mais le recours du RDPC (Yves Abama) a été rejeté selon la presse. Laissée en place.",
@@ -726,6 +807,7 @@
     "Têtes de liste annoncées par la presse pour des listes rétablies (à vérifier quand les noms seront publiés) : Abdouraman Hamadou Babba (PS, Bénoué-Ouest), Rachel Yaoudam (UNDP, Mayo-Tsanaga-Nord), Mamadou Mota (MRC, MAYO-SAVA), Éric Tadmon ou Rosange Jiemeni (MRC, NDE), Simon Nlemba (MRC, SANAGA-MARITIME).",
     "Législatives, Diamaré-Nord RP : écartée selon une seule source (cameroun24), recours rejeté selon vox237. Laissée en place.",
     "Municipales, MAROUA III FDP : si c'est le FPD suspendu par le MINAT, la liste pourrait être contestée. Laissée en place.",
-    "Législatives, délibérés du 21 décembre : aucune décision lue en audience trouvée au 23 décembre (vox237, presse, site du Conseil). Noms des listes « Noms bientôt publiés » : toujours rien de publié au 23 décembre."
+    "Législatives, délibérés du 21 décembre : aucune décision lue en audience trouvée au 23 décembre (vox237, presse, site du Conseil). Noms des listes « Noms bientôt publiés » : toujours rien de publié au 23 décembre.",
+    "Bilan provisoire du MRC (camer.be, 23 décembre) : listes rétablies à Njinikom, Bamenda 1er, Mogode, MOZOGO et dans le Mayo-Sava ; seul le Mayo-Sava (législatives) est confirmé et affiché."
   ]
 }
