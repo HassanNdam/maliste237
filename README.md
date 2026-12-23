@@ -4,7 +4,7 @@ En ligne : **https://maliste237.fr**
 
 Carte et annuaire **indépendants et bilingues (FR / EN)** des listes candidates aux élections **municipales et législatives du 7 février 2027 au Cameroun**.
 
-- 855 listes municipales, 359 communes, 25 807 candidats
+- 860 listes municipales, 359 communes, 25 782 candidats
 - 326 listes législatives, 85 circonscriptions, 180 sièges
 - Carte des 360 communes, recherche par commune, parti ou candidat, page par parti
 
