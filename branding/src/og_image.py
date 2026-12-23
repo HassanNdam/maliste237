@@ -1,15 +1,11 @@
-"""Image de partage (Open Graph) 1200 x 630, dans le style des visuels de lancement :
-fond vert, la vraie carte des communes teintée par nombre de listes, une seule phrase, l'adresse en jaune.
-
-Usage : python branding/src/og_image.py
-  -> branding/og/og-image.svg, puis branding/og/og-image.png (rendu par Playwright + Chrome si disponible,
-     sinon : node branding/src/og_render.js <node_modules contenant @resvg/resvg-js>)."""
+"""Image de partage 1200 x 630 : branding/og/og-image.svg puis .png
+(Playwright si possible, sinon branding/src/og_render.js)."""
 import json, os, base64, pathlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 g = json.load(open(os.path.join(ROOT, 'assets/carte/cameroun.json'), encoding='utf-8'))
 
-# Plus une commune a de listes, plus son vert est foncé ; une seule commune en rouge, « chez toi ».
+# plus de listes = vert plus foncé ; Mbalmayo en rouge
 TEINTES = {0: '#3AA184', 1: '#2B9477', 2: '#1C8569', 3: '#10765C', 4: '#086650', 5: '#086650',
            6: '#035443', 7: '#035443', 8: '#035443'}
 ROUGE = 'Mbalmayo'

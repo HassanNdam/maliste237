@@ -1,6 +1,4 @@
-/* MaListe237 — jetons de design
-   Polices : Parkinsans (titres, logo) + Onest (texte), Google Fonts, licence SIL OFL.
-   Vert et rouge passent 4,5:1 sur blanc ; le jaune ne porte jamais de texte blanc. */
+/* Jetons MaListe237. Vert et rouge passent 4,5:1 sur blanc, pas de texte blanc sur le jaune. */
 :root{
   /* Marque */
   --ml-vert:#007A5E;        /* dominant : repère, liens, boutons principaux */
