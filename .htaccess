@@ -1,4 +1,4 @@
-# MaListe237 — hébergement mutualisé Apache
+# MaListe237, Apache mutualisé
 
 # HTTPS et adresse sans www
 RewriteEngine On

@@ -1,17 +1,12 @@
-"""Prépare un paquet daté à envoyer en FTP à la racine de maliste237.fr.
-
-Usage : python outils/preparer_mise_en_ligne.py
-Crée mise-en-ligne/AAAA-MM-JJ_HHhMM_<commit>/ avec :
-  site/        les fichiers à envoyer tels quels à la racine du domaine
-  site.zip     le même contenu en une archive (à décompresser dans le gestionnaire de fichiers de l'hébergeur)
-  LISEZMOI.md  date, version Git, liste des fichiers, étapes d'envoi
+"""Paquet daté à envoyer en FTP à la racine de maliste237.fr :
+mise-en-ligne/AAAA-MM-JJ_HHhMM_<commit>/ avec site/, site.zip et LISEZMOI.md.
 """
 import os, re, json, shutil, subprocess, zipfile, datetime, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAINE = 'https://maliste237.fr'
 
-# Ce qui part en ligne (chemins relatifs à la racine du projet)
+# ce qui part en ligne
 FICHIERS = ['index.html', '.htaccess', 'robots.txt', 'sitemap.xml', 'site.webmanifest']
 DOSSIERS = {
     'assets/carte': None,
@@ -36,7 +31,7 @@ def taille(n):
 
 
 def supprimer(chemin):
-    """Supprime un dossier, en réessayant (OneDrive ou l'Explorateur peuvent le verrouiller un instant)."""
+    # OneDrive verrouille parfois le dossier un instant, d'où les essais répétés
     import stat, time
     def forcer(fn, p, _):
         os.chmod(p, stat.S_IWRITE)
@@ -57,7 +52,7 @@ def main():
     sale = git('status', '--porcelain')
     nom = f"{now:%Y-%m-%d_%Hh%M}_{commit}"
     base = os.path.join(ROOT, 'mise-en-ligne')
-    # Un seul paquet à la fois : on supprime les anciens (le code reste retrouvable dans Git)
+    # un seul paquet à la fois, les anciens restent dans Git
     for ancien in os.listdir(base) if os.path.isdir(base) else []:
         p = os.path.join(base, ancien)
         if os.path.isdir(p) and re.match(r'\d{4}-\d{2}-\d{2}_\d{2}h\d{2}_', ancien):
@@ -88,7 +83,7 @@ def main():
         with open(d, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
 
-    # Contrôle : tout fichier local appelé par index.html et les logos de partis existent dans le paquet
+    # tout ce qu'appelle index.html doit être dans le paquet, logos de partis compris
     html = open(os.path.join(site, 'index.html'), encoding='utf-8').read()
     refs = set(re.findall(r'''(?:src|href)=["']((?:assets|branding|data)/[^"'#?]+|site\.webmanifest)["']''', html))
     refs |= {r for r in re.findall(r"fetch\('([^']+)'\)", html)}

@@ -1,10 +1,6 @@
 """Met à jour les chiffres et la date écrits en dur dans index.html et README.md.
 
-Le site calcule lui-même ses chiffres à partir des données ; seuls les textes lus sans
-JavaScript (descriptions, données structurées, <noscript>, README) les portent en dur.
-À lancer après outils/appliquer_recours.py :
-
-    python outils/maj_chiffres.py 2027-01-15   # date de la mise à jour (aujourd'hui par défaut)
+    python outils/maj_chiffres.py 2027-01-15   # aujourd'hui par défaut
 """
 import datetime
 import json

@@ -8,15 +8,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Parkinsans:wght@600;700&display=swap">
 <style>
-/* Maquettes des écrans de résultats MaListe237.
-   Résultats FICTIFS, partis anonymisés (Parti A…F) : une capture ne doit jamais passer pour un vrai résultat.
-   Données réelles : contours des communes, nombre de listes par commune, sièges par commune. */
+/* Maquette des résultats. Chiffres fictifs et partis anonymisés (A à F) : seules la carte,
+   les listes et les sièges par commune sont réels. */
 :root {
   --accent: #007A5E; --accent-fonce: #005F49; --accent-pale: #E3F2EC; --accent-texte: #007A5E;
   --jaune: #FCD116; --rouge: #CE1126;
   --encre: #121614; --gris: #56605B; --gris-c: #8A948F; --ligne: #DFE5E2;
   --fond: #F4F7F5; --surface: #FFFFFF; --surface-2: #F4F7F5;
-  /* Partis : ordre fixe, attribué une fois pour l'élection (validé daltonisme, voir Charte) */
+  /* partis : même couleur pendant toute l'élection */
   --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #6a4ce2; --autre: #A7B0AB;
   --q1: #D7EDE5; --q2: #A6D8C5; --q3: #66B99D; --q4: #2A9675; --q5: #005F49;          /* séquentiel vert */
   --b1: #cce3fd; --b2: #84b9f3; --b3: #338ced; --b4: #1b64be; --b5: #0e3d7e;          /* séquentiel bleu (score d'un parti) */
@@ -58,7 +57,7 @@ p { margin: 0 }
 :focus-visible { outline: 3px solid var(--accent-texte); outline-offset: 3px; border-radius: 6px }
 .num { font-variant-numeric: tabular-nums }
 
-/* ---------- Atelier ---------- */
+/* Atelier */
 .racine { height: 100%; display: flex; flex-direction: column }
 .atelier { background: var(--atelier); color: var(--atelier-texte); display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-block: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
 .atelier .marque { font: 600 15px/1 var(--titre) }
@@ -79,7 +78,7 @@ p { margin: 0 }
 .vp { container: vp / inline-size; background: var(--fond); overflow: auto; position: relative; isolation: isolate }
 .telephone .vp .tete { padding-top: 40px }
 
-/* ---------- Composants ---------- */
+/* Composants */
 .btn { font: 600 16px/1 var(--texte); border-radius: 12px; padding: 0 22px; height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 1.5px solid transparent; transition: background var(--t), border-color var(--t) }
 .btn svg { width: 20px; height: 20px; flex: none }
 .btn-p { background: var(--accent); color: #fff } .btn-p:hover { background: var(--accent-fonce) }
@@ -107,7 +106,7 @@ p { margin: 0 }
 .pastille { display: inline-block; width: 12px; height: 12px; border-radius: 3px; flex: none }
 .sigle { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 14px; color: #fff; font: 700 26px/1 var(--titre); flex: none }
 
-/* Chiffres clés : texte sous un trait fin */
+/* Chiffres clés */
 .kpis { display: grid; gap: 18px 22px; grid-template-columns: repeat(2, minmax(0, 1fr)) }
 @container vp (min-width: 900px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)) } }
 .kpi { border-top: 2px solid var(--ligne); padding-top: 10px; display: grid; gap: 2px }
@@ -154,7 +153,7 @@ p { margin: 0 }
 .legende .rampe { display: inline-flex; gap: 2px }
 .legende .rampe i { width: 26px; height: 12px; border-radius: 2px }
 
-/* ---------- Coquille de l'appli (reprend l'en-tête du site actuel) ---------- */
+/* Coquille : même en-tête que le site */
 .app { min-height: 100%; display: flex; flex-direction: column }
 .tete { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--ligne) }
 .tete-l { display: flex; align-items: center; gap: 14px; padding: 10px 16px }
@@ -259,7 +258,7 @@ p { margin: 0 }
 .choix button { height: 40px; padding: 0 14px; border-radius: 9px; font: 600 14.5px/1 var(--texte); color: var(--gris) }
 .choix button[aria-pressed="true"] { background: var(--surface); color: var(--encre); box-shadow: var(--ombre) }
 
-/* ---------- Documents : charte et planche ---------- */
+/* Documents : charte et planche */
 .doc { max-width: 1240px; margin: 0 auto; padding-block: 36px 72px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); display: grid; gap: 40px }
 .doc h1 { font: 700 clamp(2.2rem, 5vw, 3.2rem)/1.05 var(--titre) }
 .doc > p { color: var(--gris); max-width: 70ch; margin-top: -24px }
@@ -302,7 +301,7 @@ p { margin: 0 }
 </div>
 
 <script>
-/* ===== Données : géographie réelle, résultats fictifs ===== */
+/* Données */
 const D = __DATA__;
 const LOGO = `__LOGO__`;
 const REG = { "ADAMAOUA": "Adamaoua", "CENTRE": "Centre", "EST": "Est", "EXTRÊME-NORD": "Extrême-Nord", "LITTORAL": "Littoral", "NORD": "Nord", "NORD-OUEST": "Nord-Ouest", "OUEST": "Ouest", "SUD": "Sud", "SUD-OUEST": "Sud-Ouest" };
@@ -324,8 +323,8 @@ function choisirAutres(k) {
   let z = 1; while (out.length < k) out.push('Z' + z++);
   return out;
 }
-/* Répartition des sièges : HYPOTHÈSE À VÉRIFIER dans le code électoral.
-   Seuil 5 % ; liste à majorité absolue : moitié des sièges (arrondie au-dessus), le reste à la proportionnelle (plus forts restes). */
+/* Répartition des sièges, à vérifier dans le code électoral : seuil 5 %, la moitié des sièges
+   (arrondie au-dessus) à la liste majoritaire, le reste aux plus forts restes. */
 function repartir(S, listes) {
   const ex = listes.reduce((a, l) => a + l.v, 0), res = {}; listes.forEach(l => res[l.k] = 0);
   const el = listes.filter(l => l.v / ex >= .05); if (!el.length) return res;
@@ -377,7 +376,7 @@ const LEG = { proc: 61, circ: 85, sieges: 180, part: .436,
 const RL = rngf(85);
 const DEP = D.depts.map(([id, r, path]) => { const x = RL(); return { id, r, path, proc: RL() < .72, tete: x < .74 ? 'A' : x < .88 ? 'B' : x < .94 ? 'C' : 'D', marge: RL() * .6 }; });
 
-/* ===== Icônes (trait 2 px) ===== */
+/* Icônes */
 const I = {
   resultats: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   partis: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/>',
@@ -392,7 +391,7 @@ const I = {
 const ic = (n, cls = '') => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
 const etat = (t, txt) => `<span class="etat ${t}">${ic({ officiel: 'ok', provisoire: 'horloge', attente: 'points', fictif: 'info', reel: 'ok' }[t])}${txt}</span>`;
 
-/* ===== État ===== */
+/* État */
 const CLE = 'proto-maliste237-resultats-1';
 const S = { appareil: 'desktop', theme: 'light', carte: 'tete', simu: 'actuelle', elus: false, toast: '' };
 try { Object.assign(S, JSON.parse(localStorage.getItem(CLE) || '{}')); } catch (e) {}
@@ -400,7 +399,7 @@ const memo = () => { try { localStorage.setItem(CLE, JSON.stringify({ appareil: 
 const themeEffectif = () => S.theme === 'auto' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : S.theme;
 const appliquerTheme = () => { const r = document.documentElement; if (S.theme === 'auto') delete r.dataset.theme; else r.dataset.theme = S.theme; };
 
-/* ===== Coquille ===== */
+/* Coquille */
 const LIENS = [['national', 'Résultats', 'resultats'], ['parti', 'Partis', 'partis'], ['analyses', 'Analyses', 'analyses'], ['listes', 'Listes', 'listes']];
 function coquille(actif, html, o = {}) {
   const scr = o.scrutin || 'muni';
@@ -425,7 +424,7 @@ function coquille(actif, html, o = {}) {
 </div>`;
 }
 
-/* ===== Composants de données ===== */
+/* Composants de données */
 const barres = (rows, max, val, seuil) => `<div class="barres">${rows.map(r => `<div class="barre"><span class="b-nom"><i class="pastille" style="background:${r.c || coul(r.k)}"></i>${r.t || P[pk(r.k)].n}</span><span class="b-piste"><span style="width:${r.v / max * 100}%;background:${r.c || coul(r.k)}"></span>${seuil ? `<i class="b-seuil" style="left:${seuil * 100}%"></i>` : ''}</span><span class="b-val">${val(r)}</span></div>`).join('')}</div>`;
 const rampe = (vars, a, b) => `<span>${a}</span><span class="rampe">${vars.map(v => `<i style="background:var(${v})"></i>`).join('')}</span><span>${b}</span>`;
 const pas = (x, seuils, vars) => { let i = 0; while (i < seuils.length && x >= seuils[i]) i++; return `var(${vars[i]})`; };
@@ -475,7 +474,7 @@ function hemicycle(groupes, total, attente = 0) {
 }
 const hemiLeg = (o, attente) => `<div class="hemi-leg">${parOrdre(o).map(r => `<span><i class="pastille" style="background:${coul(r.k)}"></i>${P[r.k].n} <b>${r.v}</b></span>`).join('')}${attente ? `<span><i class="pastille" style="background:var(--attente);border:1px solid var(--attente-l)"></i>En attente <b>${attente}</b></span>` : ''}</div>`;
 
-/* ===== Écrans ===== */
+/* Écrans */
 const E = {};
 E.national = () => {
   const a = NAT, sRows = parOrdre(a.sieges), maxS = Math.max(...sRows.map(r => r.v));
@@ -668,7 +667,7 @@ const ECRANS = [['planche', 'Tous les écrans'], ['charte', 'Charte'], ...GROUPE
 const DOCS = ['planche', 'charte'];
 function rendre(id, mini) { return (E[id] || E.planche)(mini); }
 
-/* ===== Montage et routage ===== */
+/* Montage et routage */
 const scene = document.getElementById('scene'), choix = document.getElementById('choix-ecran');
 choix.innerHTML = ECRANS.map(([id, n]) => `<option value="${id}">${n}</option>`).join('');
 let ecran = 'planche';

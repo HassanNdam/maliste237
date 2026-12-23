@@ -1,11 +1,5 @@
-"""Génère le logo MaListe237 et ses déclinaisons (SVG), sans dépendre d'une police au rendu.
-
-Idée : un repère de carte (« chez moi ») dont la tête contient une liste ;
-la première ligne, la tête de liste, est en jaune.
-
-Lancer :  python branding/src/logo.py
-Sorties : branding/logo/*.svg, branding/favicon/*.svg
-Le mot est tiré de Parkinsans Bold (SIL OFL), converti en contours avec fontTools.
+"""Logo MaListe237 et ses déclinaisons en SVG (branding/logo, branding/favicon).
+Le mot vient de Parkinsans Bold, passé en contours avec fontTools.
 """
 import math
 import sys
@@ -113,8 +107,7 @@ def svg(w, h, body, bg=None, title="MaListe237"):
 
 
 def lockup_h(t, uid):
-    # Le repère va du haut des capitales à sous la ligne de base (comme un jambage) :
-    # le mot garde toute la hauteur, il reste lisible en petit.
+    # le repère descend sous la ligne de base, comme un jambage
     s = 124 / (TIP - SYM_Y0)
     pad = 4
     gap = 10

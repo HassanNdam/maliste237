@@ -1,25 +1,10 @@
-"""Applique aux données les changements intervenus après la publication d'ELECAM.
+"""Applique aux listes les décisions notées dans data/sources/recours-2027.json.
 
-Lit data/sources/recours-2027.json (une entrée par liste, avec la décision, sa date et
-ses sources) et met à jour data/legislatives-2027.json et data/municipales-2027.json :
-
-- "action": "retirer" (par défaut) : supprime la liste écartée, retirée ou imprimée en
-  double. Elle est reconnue par sa circonscription (ou sa commune), son parti et sa tête
-  de liste : il faut une correspondance exacte et unique.
-- "action": "ajouter" : ajoute la liste rétablie décrite dans "liste", au même format que
-  les fichiers de données. Une liste absente de la résolution a "pages": [] et une
-  "source" {"fr": ..., "en": ...} que le site affiche à la place du numéro de page ; ses
-  noms doivent venir d'une source publiée (ELECAM, Conseil constitutionnel, Journal
-  officiel). Une liste de la résolution retirée puis rétablie (en appel, par exemple)
-  garde ses "pages" d'origine : reprendre l'enregistrement dans l'historique Git et
-  changer son entrée "retirer" en "ajouter" (une même liste ne peut pas avoir les deux).
-  Une liste rétablie dont les noms ne sont pas encore publiés s'ajoute avec
-  "candidats": [] : le site affiche « Noms bientôt publiés ». Quand les noms paraissent,
-  les mettre dans la même entrée : le script remplace alors la liste déjà ajoutée.
-
-Le script peut être relancé sans risque : un changement déjà fait est signalé et ignoré.
-Au moindre problème, il s'arrête sans rien écrire. À relancer après toute reconstruction
-des données (merge_leg.py, parse_muni.py), puis lancer outils/maj_chiffres.py.
+Retrait : la liste est retrouvée par son lieu, son parti et sa tête de liste.
+Ajout : la liste complète, au format des données. "candidats": [] tant que les noms
+ne sont pas publiés (le site affiche « Noms bientôt publiés »), "pages": [] et une
+"source" fr/en si elle n'est pas dans la résolution. Une liste rétablie en appel garde
+ses pages : on passe son entrée de "retirer" à "ajouter", jamais les deux.
 
     python outils/appliquer_recours.py             # applique
     python outils/appliquer_recours.py --verifier  # affiche sans écrire
@@ -32,7 +17,7 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(RACINE, 'data')
 DECISIONS = os.path.join(DATA, 'sources', 'recours-2027.json')
 
-# Même mise en forme que les fichiers d'origine, pour que le diff ne montre que les changements.
+# même format que les fichiers d'origine, pour garder des diffs lisibles
 FICHIERS = {
     'legislatives': ('legislatives-2027.json', 'circonscription', dict(ensure_ascii=False, separators=(',', ':'))),
     'municipales': ('municipales-2027.json', 'commune', dict(ensure_ascii=False)),
@@ -51,7 +36,6 @@ def tete(liste):
 
 
 def verifier_ajout(election, champ, x, listes):
-    """Renvoie la liste des problèmes d'une liste à ajouter."""
     pbs = [f"champ manquant : {k}" for k in CHAMPS[election] if k not in x]
     if pbs:
         return pbs
@@ -106,7 +90,7 @@ def main():
                 deja = [i for i, y in enumerate(listes) if y[champ] == lieu and y['parti'] == parti]
                 if deja:
                     y = listes[deja[0]]
-                    # seule une liste ajoutée par ce fichier (sans noms ou avec une source) se met à jour
+                    # on ne remplace qu'une liste ajoutée ici, jamais celle de la résolution
                     if y == rec:
                         print(f"  présente : {lieu} · {parti}, déjà ajoutée")
                     elif not y['candidats'] or 'source' in y:
@@ -132,7 +116,7 @@ def main():
             else:
                 erreurs.append(f"{election} {lieu} {d['parti']} : {len(trouvees)} listes correspondent")
         resultat = [a_remplacer.get(i, x) for i, x in enumerate(listes) if i not in a_retirer]
-        for x in a_ajouter:  # rangée après la dernière liste du même lieu
+        for x in a_ajouter:  # après la dernière liste du même lieu
             pos = max(i for i, y in enumerate(resultat) if y[champ] == x[champ]) + 1
             resultat.insert(pos, x)
         print(f"{nom} : {len(listes)} -> {len(resultat)} listes")
