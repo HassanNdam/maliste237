@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-23",
+  "maj": "2026-12-24",
   "note": "Listes retirées des données après la publication d'ELECAM du 8 décembre 2026, par décision de justice ou parce que le document d'ELECAM les imprime en double (voir anomalies-elecam.md). Une décision du Conseil constitutionnel s'applique dès sa lecture en audience publique (loi n° 2004/004, art. 4) ; aucune n'est encore publiée sur conseilconstitutionnel.cm. Les tribunaux administratifs ne publient pas leurs jugements : ils sont connus par la presse, et l'appel devant la Chambre administrative de la Cour suprême peut rétablir une liste. Les noms de circonscription et de commune sont écrits comme dans les fichiers de données. Appliquer avec : python outils/appliquer_recours.py",
   "listes": [
     {
@@ -728,13 +728,15 @@
       "commune": "YAOUNDE I",
       "parti": "MRC",
       "tete": "AMBASSA ABRAHAM BIENVENU",
-      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI (OKO APPOLINAIRE LEGRAND) reste en compétition selon Le Bled Parle et Journal du Cameroun (23 décembre : six des sept listes du MRC hors course, dont YAOUNDE III déjà rejetée par ELECAM)",
       "date": "2026-12-23",
       "sources": [
         "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
         "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
         "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
-        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/",
+        "https://www.lebledparle.com/legislatives-et-municipales-2027-decime-dans-le-mfoundi-le-mrc-sauve-lhonneur-a-yaounde-vi/",
+        "https://fr.journalducameroun.com/municipales-2027-les-listes-du-mrc-rejetees-dans-six-communes-de-yaounde/"
       ]
     },
     {
@@ -742,13 +744,15 @@
       "commune": "YAOUNDE II",
       "parti": "MRC",
       "tete": "BILOA EFFA",
-      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI (OKO APPOLINAIRE LEGRAND) reste en compétition selon Le Bled Parle et Journal du Cameroun (23 décembre : six des sept listes du MRC hors course, dont YAOUNDE III déjà rejetée par ELECAM)",
       "date": "2026-12-23",
       "sources": [
         "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
         "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
         "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
-        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/",
+        "https://www.lebledparle.com/legislatives-et-municipales-2027-decime-dans-le-mfoundi-le-mrc-sauve-lhonneur-a-yaounde-vi/",
+        "https://fr.journalducameroun.com/municipales-2027-les-listes-du-mrc-rejetees-dans-six-communes-de-yaounde/"
       ]
     },
     {
@@ -756,13 +760,15 @@
       "commune": "YAOUNDE IV",
       "parti": "MRC",
       "tete": "NOAH TIRIANE BALBINE NADEGE",
-      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI (OKO APPOLINAIRE LEGRAND) reste en compétition selon Le Bled Parle et Journal du Cameroun (23 décembre : six des sept listes du MRC hors course, dont YAOUNDE III déjà rejetée par ELECAM)",
       "date": "2026-12-23",
       "sources": [
         "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
         "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
         "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
-        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/",
+        "https://www.lebledparle.com/legislatives-et-municipales-2027-decime-dans-le-mfoundi-le-mrc-sauve-lhonneur-a-yaounde-vi/",
+        "https://fr.journalducameroun.com/municipales-2027-les-listes-du-mrc-rejetees-dans-six-communes-de-yaounde/"
       ]
     },
     {
@@ -770,13 +776,15 @@
       "commune": "YAOUNDE V",
       "parti": "MRC",
       "tete": "BALLA ESSAMA JEAN PATRICK",
-      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI (OKO APPOLINAIRE LEGRAND) reste en compétition selon Le Bled Parle et Journal du Cameroun (23 décembre : six des sept listes du MRC hors course, dont YAOUNDE III déjà rejetée par ELECAM)",
       "date": "2026-12-23",
       "sources": [
         "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
         "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
         "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
-        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/",
+        "https://www.lebledparle.com/legislatives-et-municipales-2027-decime-dans-le-mfoundi-le-mrc-sauve-lhonneur-a-yaounde-vi/",
+        "https://fr.journalducameroun.com/municipales-2027-les-listes-du-mrc-rejetees-dans-six-communes-de-yaounde/"
       ]
     },
     {
@@ -784,13 +792,15 @@
       "commune": "YAOUNDE VII",
       "parti": "MRC",
       "tete": "EYENGA AYISSI MARIE PRUDENCE",
-      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI reste en compétition selon l'éditeur",
+      "decision": "écartée par le tribunal administratif de Yaoundé sur recours du RDPC (listes municipales du MRC dans le Mfoundi), appel possible devant la Chambre administrative de la Cour suprême ; la liste de YAOUNDE VI (OKO APPOLINAIRE LEGRAND) reste en compétition selon Le Bled Parle et Journal du Cameroun (23 décembre : six des sept listes du MRC hors course, dont YAOUNDE III déjà rejetée par ELECAM)",
       "date": "2026-12-23",
       "sources": [
         "https://camer.be/actualites/legislatives-et-municipales/contentieux-electoral-au-cameroun-comment-le-rdpc-a-fait-tomber-les-listes-du-mrc-a-yaounde",
         "https://237actu.com/mfoundi-apres-maurice-kamto-le-mrc-perd-aussi-ses-sept-listes-municipales/",
         "https://afreeque.com/fr/news/le-tribunal-administratif-de-yaounde-invalide-sept-listes-municipales-du-mrc",
-        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/"
+        "https://camerounactuel.com/cameroun-le-tribunal-administratif-invalide-les-7-listes-municipales-du-mrc-dans-le-mfoundi/",
+        "https://www.lebledparle.com/legislatives-et-municipales-2027-decime-dans-le-mfoundi-le-mrc-sauve-lhonneur-a-yaounde-vi/",
+        "https://fr.journalducameroun.com/municipales-2027-les-listes-du-mrc-rejetees-dans-six-communes-de-yaounde/"
       ]
     },
     {
@@ -935,26 +945,42 @@
           "en": "Reinstated by the Bafoussam administrative court (Cameroon Tribune, 22 December 2026). Candidate names coming soon."
         }
       }
+    },
+    {
+      "election": "legislatives",
+      "circonscription": "Mayo-Danay-Est",
+      "parti": "RDPC",
+      "tete": "MOUSSOUS LISSISSOU",
+      "decision": "écartée par le Conseil constitutionnel sur recours du CRC (composante sociologique, art. 151 du Code électoral), décision rendue au plus tard le 22 décembre, jour où le Conseil a clos ses travaux (RFI) ; rapportée par Koaci le 23 décembre et par Boris Bertolt",
+      "date": "2026-12-22",
+      "sources": [
+        "https://www.koaci.com/article/2026/12/23/cameroun/politique/cameroun-invalidation-de-la-liste-du-rdpc-au-pouvoir-dans-le-mayo-danay-est-pour-non-respect-de-la-composante-sociologique_203962.html",
+        "https://www.facebook.com/borisbertolt1",
+        "https://fr.allafrica.com/stories/202612230417.html"
+      ]
     }
   ],
   "a_surveiller": [
-    "Législatives, en délibéré au Conseil constitutionnel : HAUT-NKAM MRC et UPP, Mayo-Danay-Est RDPC, MAYO-SAVA UDC, Mayo-Tsanaga-Nord MRC, Mbam-et-Kim JOUVENCE-JCP, MENOUA KUMZSE, MRC, PADDEC et UPC ; demandes de rétablissement de UNIVERS (Diamaré-Ouest, Mayo-Tsanaga-Est) et SDF (Ngo-Ketunjia-Nord).",
+    "Législatives, mis en délibéré par le Conseil constitutionnel : HAUT-NKAM MRC et UPP, MAYO-SAVA UDC, Mayo-Tsanaga-Nord MRC, Mbam-et-Kim JOUVENCE-JCP, MENOUA KUMZSE, MRC, PADDEC et UPC ; demandes de rétablissement de UNIVERS (Diamaré-Ouest, Mayo-Tsanaga-Est) et SDF (Ngo-Ketunjia-Nord). Le Conseil a clos ses travaux le 22 décembre avec 124 décisions (RFI, 23 décembre) : ces décisions sont donc rendues, mais au 24 décembre la presse n'en nomme que deux (NDIAN SDF et Mayo-Danay-Est RDPC, écartées). vox237 les affiche toujours en délibéré.",
     "Rétablissements annoncés par vox237 seul, sans confirmation de presse, non ajoutés : Bénoué-Est UDC, Boumba-et-Ngoko UNDP, MENOUA UNDP, Mezam-Nord SDF (la presse cite le SDF rétabli au HAUT-NKAM).",
     "MDR rétabli au Mayo-Kani-Sud selon cameroun24 (recours 48), au Mayo-Kani-Nord selon vox237 : non ajouté tant que le lieu n'est pas sûr.",
     "Municipales, MRC rétabli selon le parti (Mamadou Mota), RFI (non confirmé) ou vox237, non ajouté : Mogode, MAROUA III, MOZOGO (commune de Mayo-Moskota), Mora, Njinikom, DOUALA IV, Wina, Yagoua (Yagoua : vox237 et cameroun24 du 21 décembre, d'après le compte rendu de l'avocat du collectif Sylvain Souop, proche du parti ; Maroua II en attente selon vox237). Cameroon Tribune du 22 décembre parle de décisions favorables au MRC à Maroua sans citer de commune.",
-    "Municipales, Mfoundi : le tribunal administratif de Yaoundé a invalidé les listes municipales du MRC sur recours du RDPC (camer.be, 237actu, afreeque, camerounactuel, 23 décembre ; la presse parle de « sept listes », le tableau d'ELECAM en a 6). Retirées : YAOUNDE I, II, IV, V, VII. YAOUNDE VI (OKO APPOLINAIRE LEGRAND) laissée en compétition selon l'éditeur, le 23 décembre : à confirmer par une source publiée. Le MRC annonce des appels.",
+    "Municipales, Mfoundi : le tribunal administratif de Yaoundé a invalidé le 22 décembre les listes municipales du MRC sur recours du RDPC (retirées : YAOUNDE I, II, IV, V, VII ; rejet de YAOUNDE III par ELECAM confirmé). YAOUNDE VI (OKO APPOLINAIRE LEGRAND) reste en compétition selon Le Bled Parle et Journal du Cameroun (23 décembre) ; selon une source interne au MRC citée par Journal du Cameroun, elle est aussi attaquée par une personne physique, aucune décision connue. Le MRC annonce des appels.",
     "Municipales : UNDP à Doukoula (RFI seul), « Cameroun Uni » rétabli quelque part (koaci seul) : non ajoutés.",
-    "Municipales, DOUALA I MRC : écartée selon vox237, aucune décision trouvée dans la presse. Laissée en place.",
-    "Municipales, DOUALA III MRC : écartée selon vox237, mais le recours du RDPC (Yves Abama) a été rejeté selon la presse. Laissée en place.",
-    "Chambre administrative de la Cour suprême : 7 appels reçus au 22 décembre (surtout région de l'Est), aucune décision (Cameroon Tribune) ; toujours aucune décision trouvée au 23 décembre. Les 5 listes MRC retirées à l'Ouest peuvent revenir en appel.",
+    "Municipales, DOUALA I MRC : écartée selon vox237 et Boris Bertolt (Facebook : tribunal administratif de Douala-Bonanjo), aucun article de presse trouvé. Laissée en place.",
+    "Municipales, DOUALA III MRC : écartée selon vox237 et Boris Bertolt (Facebook), mais le recours du RDPC (Yves Abama) a été rejeté selon la presse. Laissée en place.",
+    "Chambre administrative de la Cour suprême : 7 appels reçus au 22 décembre (surtout région de l'Est), aucune décision (Cameroon Tribune) ; toujours aucune décision trouvée au 24 décembre (le site de Cameroon Tribune n'a rien publié depuis le 22). Les 5 listes MRC retirées à l'Ouest peuvent revenir en appel.",
     "FPD : liste du Diamaré-Centre rétablie par le Conseil le 18 décembre alors que le parti est suspendu par le MINAT ; ELECAM dit se conformer aux décisions de justice (Cameroon Tribune, 22 décembre).",
     "Têtes de liste annoncées par la presse pour des listes rétablies (à vérifier quand les noms seront publiés) : Abdouraman Hamadou Babba (PS, Bénoué-Ouest), Rachel Yaoudam (UNDP, Mayo-Tsanaga-Nord), Mamadou Mota (MRC, MAYO-SAVA), Éric Tadmon ou Rosange Jiemeni (MRC, NDE), Simon Nlemba (MRC, SANAGA-MARITIME).",
     "Législatives, Diamaré-Nord RP : écartée selon une seule source (cameroun24), recours rejeté selon vox237. Laissée en place.",
     "Municipales, MAROUA III FDP : si c'est le FPD suspendu par le MINAT, la liste pourrait être contestée. Laissée en place.",
-    "Législatives, délibérés du 21 décembre : aucune décision lue en audience trouvée au 23 décembre (vox237, presse, site du Conseil). Noms des listes « Noms bientôt publiés » : toujours rien de publié au 23 décembre.",
+    "Noms des listes « Noms bientôt publiés » : toujours rien de publié au 24 décembre (ELECAM, site du Conseil constitutionnel).",
     "Bilan provisoire du MRC (camer.be, 23 décembre) : listes rétablies à Njinikom, Bamenda 1er, Mogode, MOZOGO et dans le Mayo-Sava ; seul le Mayo-Sava (législatives) est confirmé et affiché.",
-    "Municipales, Monatélé PADDEC : le parti annonce sa liste en compétition (communiqué et carte du PADDEC, situation au 22 décembre 2026) ; recours contre le rejet d'ELECAM (candidats mineurs) plaidé au tribunal administratif de Yaoundé (Cameroon Tribune du 11 décembre, camer.be du 13 décembre), aucun jugement trouvé dans la presse au 23 décembre. Non ajoutée.",
-    "Législatives, MENOUA PADDEC : le parti se dit toujours en compétition au 22 décembre (communiqué du PADDEC) alors que la liste est en délibéré au Conseil constitutionnel. Laissée en place.",
-    "Municipales, tribunal administratif de Bafoussam : sept noms de candidats à corriger par ELECAM (erreurs matérielles), communes non citées (Cameroon Tribune, 22 décembre). À reprendre quand ELECAM publiera les listes corrigées."
+    "Municipales, Monatélé PADDEC : le parti annonce sa liste en compétition (communiqué et carte du PADDEC, situation au 22 décembre 2026) ; recours contre le rejet d'ELECAM (candidats mineurs) plaidé au tribunal administratif de Yaoundé (Cameroon Tribune du 11 décembre, camer.be du 13 décembre). camer.be (16 décembre) écrit que le tribunal a « réhabilité » le 14 décembre les listes de Sauver le Cameroun et du PADDEC, sans citer la commune. Ni Cameroon Tribune ni deux sources ne nomment Monatélé au 24 décembre : non ajoutée.",
+    "Législatives, MENOUA : selon 237online (23 décembre, article d'opinion sur le député RDPC), le Conseil constitutionnel a éliminé les listes MRC, KUMZSE, UPC et PADDEC « pour des questions de parité ». Seule source, motif différent de celui du recours du RDPC (composante sociologique, exclusion des Mbo), vox237 toujours en délibéré, et le PADDEC se disait en compétition le 22 décembre : listes laissées en place jusqu'à une seconde source.",
+    "Municipales, tribunal administratif de Bafoussam : sept noms de candidats à corriger par ELECAM (erreurs matérielles), communes non citées (Cameroon Tribune, 22 décembre). À reprendre quand ELECAM publiera les listes corrigées.",
+    "Municipales, Tonga MRC : le tribunal administratif de Bafoussam aurait rejeté le recours du RDPC en audience publique le 19 décembre (liste maintenue, confirmée par l'avocat du MRC le 22), mais un « extrait du plumitif » signé le 23 décembre la dirait disqualifiée ; le MRC parle de falsification, le tribunal n'a pas réagi (cameroun24, 23 décembre ; La Nouvelle Expression du 24 selon la revue de presse de Le Bled Parle). Laissée en place.",
+    "Municipales, région du Sud : le président d'UNIVERS dit que le tribunal administratif d'Ebolowa lui a donné gain de cause (dossiers refusés à l'antenne de Sangmélima) et que ses listes « vont rentrer en lice » (propos cités par Cameroon Tribune, 22 décembre). Communes non citées, aucune confirmation : non ajoutées.",
+    "Municipales, PSG : liste de MAROUA II « réhabilitée » selon le parti (page Facebook de Nourane Foster) ; annonce du parti seule, non ajoutée."
   ]
 }
