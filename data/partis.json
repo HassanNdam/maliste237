@@ -457,5 +457,11 @@
   "logo": null,
   "confiance": "basse",
   "source_logo": null
+ },
+ "CAMEROUN-UNI": {
+  "nom": "Cameroun Uni",
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
  }
 }
