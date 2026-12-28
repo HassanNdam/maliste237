@@ -463,5 +463,11 @@
   "logo": null,
   "confiance": "basse",
   "source_logo": null
+ },
+ "UPR": {
+  "nom": "Union pour la République",
+  "logo": null,
+  "confiance": "basse",
+  "source_logo": null
  }
 }

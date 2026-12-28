@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-27",
+  "maj": "2026-12-28",
   "note": "Listes retirées des données après la publication d'ELECAM du 8 décembre 2026, par décision de justice ou parce que le document d'ELECAM les imprime en double (voir anomalies-elecam.md). Une décision du Conseil constitutionnel s'applique dès sa lecture en audience publique (loi n° 2004/004, art. 4) ; aucune n'est encore publiée sur conseilconstitutionnel.cm. Les tribunaux administratifs ne publient pas leurs jugements : ils sont connus par la presse, et l'appel devant la Chambre administrative de la Cour suprême peut rétablir une liste. Les noms de circonscription et de commune sont écrits comme dans les fichiers de données. Appliquer avec : python outils/appliquer_recours.py",
   "listes": [
     {
@@ -1108,10 +1108,33 @@
           "en": "Reinstated by the Constitutional Council on 22 December 2026, with an ineligible candidate replaced. Candidate names coming soon."
         }
       }
+    },
+    {
+      "election": "municipales",
+      "action": "ajouter",
+      "decision": "rétablie par le tribunal administratif de Maroua le 21 décembre 2026 selon Cameroon Tribune (quotidien officiel) : l'article du 22 décembre (« Maroua: Fortunes diverses ») cite l'UPR parmi les partis ayant obtenu des décisions favorables, celui du 28 décembre (« Union pour la République: Mobilisation à Mindif ») rapporte sa réhabilitation par le tribunal le 21 décembre et ses préparatifs des municipales à Mindif ; l'UPR n'avait aucune liste acceptée par ELECAM ; appel possible ; noms pas encore publiés",
+      "date": "2026-12-21",
+      "sources": [
+        "https://www.cameroon-tribune.cm/article.html/83991/fr.html/union-pour-la-republique-mobilisation-mindif",
+        "https://www.cameroon-tribune.cm/article.html/83807/fr.html/maroua-fortunes-diverses"
+      ],
+      "liste": {
+        "region": "EXTRÊME-NORD",
+        "departement": "MAYO-KANI",
+        "commune": "Mindif",
+        "sieges": 35,
+        "parti": "UPR",
+        "candidats": [],
+        "pages": [],
+        "source": {
+          "fr": "Rétablie par le tribunal administratif de Maroua le 21 décembre 2026. Noms des candidats bientôt publiés.",
+          "en": "Reinstated by the Maroua Administrative Court on 21 December 2026. Candidate names coming soon."
+        }
+      }
     }
   ],
   "a_surveiller": [
-    "Législatives : Cameroon Tribune a publié le 25 décembre le tableau des verdicts du Conseil constitutionnel (66 affaires lisibles sans abonnement, la suite est réservée aux abonnés). Décidés : Mbam-et-Kim JOUVENCE-JCP maintenue (affaire 24), Mayo-Tsanaga-Est UNIVERS rejet confirmé (57), HAUT-NKAM : désistement de l'UMS contre MRC et UPP (43) et du MPC contre UPP (51). Toujours sans décision publiée lisible : HAUT-NKAM MRC (recours du RDPC), MAYO-SAVA UDC, MENOUA KUMZSE, MRC, PADDEC et UPC, Diamaré-Ouest UNIVERS (vox237 les affiche en délibéré au 27 décembre). L'UDC dit avoir eu « gain de cause pour les quatre cas » aux législatives (Cameroon Tribune, 25 décembre, article « Le contentieux, et maintenant ? ») : propos du parti. Le site du Conseil n'a publié aucune décision.",
+    "Législatives : Cameroon Tribune a publié le 25 décembre le tableau des verdicts du Conseil constitutionnel (66 affaires lisibles sans abonnement, la suite est réservée aux abonnés). Décidés : Mbam-et-Kim JOUVENCE-JCP maintenue (affaire 24), Mayo-Tsanaga-Est UNIVERS rejet confirmé (57), HAUT-NKAM : désistement de l'UMS contre MRC et UPP (43) et du MPC contre UPP (51). Toujours sans décision publiée lisible : HAUT-NKAM MRC (recours du RDPC), MAYO-SAVA UDC, MENOUA KUMZSE, MRC, PADDEC et UPC, Diamaré-Ouest UNIVERS (vox237 les affiche en délibéré au 28 décembre). L'UDC dit avoir eu « gain de cause pour les quatre cas » aux législatives (Cameroon Tribune, 25 décembre, article « Le contentieux, et maintenant ? ») : propos du parti. Le site du Conseil n'a publié aucune décision.",
     "Corrections ordonnées par le Conseil constitutionnel, « à faire par Elecam » (Cameroon Tribune, 25 décembre) : ordre des candidats UNDP au Mayo-Kani-Nord (affaire 2), RDPC au HAUT-NKAM (3 et 22), au MFOUNDI (10), au Mayo-Banyo (16) et au Wouri-Centre (29), RP au Diamaré-Centre (49), modification de la liste UHFIC au Mayo-Danay-Sud (61). Listes laissées dans l'ordre publié par ELECAM le 8 décembre jusqu'à la publication de l'ordre corrigé.",
     "MDR rétabli au Mayo-Kani-Sud selon cameroun24 (recours 48), au Mayo-Kani-Nord selon vox237 : non ajouté tant que le lieu n'est pas sûr. Le tableau de Cameroon Tribune du 25 décembre ne cite pas le MDR dans ses 66 premières affaires.",
     "Municipales, MRC rétabli selon le parti (Mamadou Mota), RFI (non confirmé) ou vox237, non ajouté : Mogode, MAROUA III, MOZOGO (commune de Mayo-Moskota), Mora, Njinikom, DOUALA IV, Wina, Yagoua (Yagoua : vox237 et cameroun24 du 21 décembre, d'après le compte rendu de l'avocat du collectif Sylvain Souop, proche du parti ; Maroua II en attente selon vox237). Cameroon Tribune du 22 décembre parle de décisions favorables au MRC à Maroua sans citer de commune.",
@@ -1119,20 +1142,21 @@
     "Municipales : UNDP à Doukoula (RFI seul), non ajouté. (Le « Cameroun Uni » rétabli cité par koaci est la liste législative du NDE, ajoutée le 27 décembre.)",
     "Municipales, DOUALA I MRC : écartée selon vox237 et Boris Bertolt (Facebook : tribunal administratif de Douala-Bonanjo), aucun article de presse trouvé. Laissée en place.",
     "Municipales, DOUALA III MRC : écartée selon vox237 et Boris Bertolt (Facebook), mais le recours du RDPC (Yves Abama) a été rejeté selon la presse. Laissée en place.",
-    "Chambre administrative de la Cour suprême : 7 appels reçus au 22 décembre (surtout région de l'Est), aucune décision (Cameroon Tribune). Selon Cameroon Tribune du 25 décembre, plusieurs partis déboutés l'ont saisie ou vont la saisir (PCRN pour ses listes du Centre ; UDC pour deux listes municipales de l'Extrême-Nord). Toujours aucune décision trouvée au 27 décembre. Les 5 listes MRC retirées à l'Ouest et la liste ACC de Pette peuvent revenir en appel.",
+    "Chambre administrative de la Cour suprême : 7 appels reçus au 22 décembre (surtout région de l'Est), aucune décision (Cameroon Tribune). Selon Cameroon Tribune du 25 décembre, plusieurs partis déboutés l'ont saisie ou vont la saisir (PCRN pour ses listes du Centre ; UDC pour deux listes municipales de l'Extrême-Nord). Toujours aucune décision trouvée au 28 décembre. Les 5 listes MRC retirées à l'Ouest et la liste ACC de Pette peuvent revenir en appel.",
     "FPD : liste du Diamaré-Centre rétablie par le Conseil le 18 décembre alors que le parti est suspendu par le MINAT ; ELECAM dit se conformer aux décisions de justice (Cameroon Tribune, 22 décembre).",
     "Têtes de liste annoncées par la presse pour des listes rétablies (à vérifier quand les noms seront publiés) : Abdouraman Hamadou Babba (PS, Bénoué-Ouest), Rachel Yaoudam (UNDP, Mayo-Tsanaga-Nord), Mamadou Mota (MRC, MAYO-SAVA), Éric Tadmon ou Rosange Jiemeni (MRC, NDE), Simon Nlemba (MRC, SANAGA-MARITIME).",
     "Législatives, Diamaré-Nord RP : écartée selon une seule source (cameroun24), recours rejeté selon vox237. Laissée en place.",
     "Municipales, MAROUA III FDP : si c'est le FPD suspendu par le MINAT, la liste pourrait être contestée. Laissée en place.",
-    "Noms des listes « Noms bientôt publiés » : toujours rien de publié au 27 décembre (ELECAM, site du Conseil constitutionnel).",
+    "Noms des listes « Noms bientôt publiés » : toujours rien de publié au 28 décembre (ELECAM, site du Conseil constitutionnel).",
     "Bilan provisoire du MRC (camer.be, 23 décembre) : listes rétablies à Njinikom, Bamenda 1er, Mogode, MOZOGO et dans le Mayo-Sava ; seul le Mayo-Sava (législatives) est confirmé et affiché.",
-    "Municipales, Monatélé PADDEC : le parti annonce sa liste en compétition (communiqué et carte du PADDEC, situation au 22 décembre 2026) ; recours contre le rejet d'ELECAM (candidats mineurs) plaidé au tribunal administratif de Yaoundé (Cameroon Tribune du 11 décembre, camer.be du 13 décembre). camer.be (16 décembre) écrit que le tribunal a « réhabilité » le 14 décembre les listes de Sauver le Cameroun et du PADDEC, sans citer la commune. Ni Cameroon Tribune ni deux sources ne nomment Monatélé au 27 décembre : non ajoutée.",
+    "Municipales, Monatélé PADDEC : le parti annonce sa liste en compétition (communiqué et carte du PADDEC, situation au 22 décembre 2026) ; recours contre le rejet d'ELECAM (candidats mineurs) plaidé au tribunal administratif de Yaoundé (Cameroon Tribune du 11 décembre, camer.be du 13 décembre). camer.be (16 décembre) écrit que le tribunal a « réhabilité » le 14 décembre les listes de Sauver le Cameroun et du PADDEC, sans citer la commune. Ni Cameroon Tribune ni deux sources ne nomment Monatélé au 28 décembre : non ajoutée.",
     "Législatives, MENOUA : selon 237online (23 décembre, article d'opinion sur le député RDPC), le Conseil constitutionnel a éliminé les listes MRC, KUMZSE, UPC et PADDEC « pour des questions de parité ». Seule source, motif différent de celui du recours du RDPC (composante sociologique, exclusion des Mbo), vox237 toujours en délibéré, et le PADDEC se disait en compétition le 22 décembre : listes laissées en place jusqu'à une seconde source.",
     "Municipales, tribunal administratif de Bafoussam : sept noms de candidats à corriger par ELECAM (erreurs matérielles), communes non citées (Cameroon Tribune, 22 décembre). À reprendre quand ELECAM publiera les listes corrigées.",
     "Municipales, Tonga MRC : le tribunal administratif de Bafoussam aurait rejeté le recours du RDPC en audience publique le 19 décembre (liste maintenue, confirmée par l'avocat du MRC le 22), mais un « extrait du plumitif » signé le 23 décembre la dirait disqualifiée ; le MRC parle de falsification, le tribunal n'a pas réagi (cameroun24, 23 décembre ; La Nouvelle Expression du 24 selon la revue de presse de Le Bled Parle). Laissée en place.",
     "Municipales, région du Sud : le président d'UNIVERS dit que le tribunal administratif d'Ebolowa lui a donné gain de cause (dossiers refusés à l'antenne de Sangmélima) et que ses listes « vont rentrer en lice » (propos cités par Cameroon Tribune, 22 décembre). Communes non citées, aucune confirmation : non ajoutées.",
     "Municipales, PSG : liste de MAROUA II « réhabilitée » selon le parti (page Facebook de Nourane Foster) ; annonce du parti seule, non ajoutée.",
     "Législatives, Wouri : le tableau de Cameroon Tribune (affaire 35) écrit « liste du MRC à Wouri-Centre » écartée sur recours du RDPC, alors que l'affaire 46 rejette le recours du PDC contre la liste MRC du Wouri-Centre et que vox237 et cameroun24 situent la liste écartée (Nintcheu) au Wouri-Est. Données inchangées : Wouri-Est MRC retirée, Wouri-Centre MRC maintenue.",
-    "Parti « Cameroun Uni » (liste législative du NDE, tête de liste Paul ou Pierre Tchuandjio/Tchouandjio selon la presse) : sigle officiel inconnu, affiché « CAMEROUN-UNI » comme sur vox237 ; à corriger si le parti ou ELECAM publie son sigle."
+    "Parti « Cameroun Uni » (liste législative du NDE, tête de liste Paul ou Pierre Tchuandjio/Tchouandjio selon la presse) : sigle officiel inconnu, affiché « CAMEROUN-UNI » comme sur vox237 ; à corriger si le parti ou ELECAM publie son sigle.",
+    "Municipales, UPR (Union pour la République) : liste de Mindif ajoutée le 28 décembre avec « Noms bientôt publiés », d'après Cameroon Tribune (22 et 28 décembre : réhabilitation par le tribunal administratif de Maroua le 21 décembre ; la commune n'est nommée que par le titre et le sujet de l'article du 28, « Mobilisation à Mindif », le texte lisible sans abonnement parlant de la « réhabilitation du parti »). Nom complet du parti et sigle à confirmer. Le 22 décembre, Cameroon Tribune écrivait que l'UPR avait obtenu gain de cause « dans certaines communes » : d'autres listes UPR peuvent exister, aucune autre commune n'est citée. Le MFP, le FPD et le MDC figurent aussi parmi les partis ayant gagné à Maroua, sans commune citée."
   ]
 }
